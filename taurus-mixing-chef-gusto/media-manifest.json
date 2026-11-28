@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T14:49:48.986771Z",
+  "sourcePage": "https://www.euro.com.pl/roboty-wieloczynnosciowe/taurus-mixing-chef-gusto.bhtml",
+  "slug": "taurus-mixing-chef-gusto",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/5/197520245089/f099c035c10e833b44056b4cb4eb56a9/taurus-mixing-chef-gusto,197520245089_5.jpg",
+      "width": 823,
+      "height": 823,
+      "bytes": 85310,
+      "sha256": "9e1c3fc7a7b54364225294ae052dbdc2661463a9097cc1daa63665b3a219c5a3"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "detail",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/5/197520245089/916ee5ca6b20e0f88da6f450d455c677/taurus-mixing-chef-gusto,197520245089_5.jpg",
+      "width": 823,
+      "height": 365,
+      "bytes": 28601,
+      "sha256": "3d91cebbc0a0ecfa8ae185f0eb5e945933b9a14220851cf45034365b4f7d29d1"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/5/197520245089/940df11be0c3bc70de3098b81d75e1c9/taurus-mixing-chef-gusto,197520245089_5.jpg",
+      "width": 823,
+      "height": 823,
+      "bytes": 85059,
+      "sha256": "4b4fb84a1e746a6b6d84faa5ed991f4dc544277e400f2c92ad2792aa7e4454b4"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "detail",
+      "order": 4,
+      "sourceUrl": "https://f00.esfr.pl/foto/5/197520245089/e297dd4b89c2a867091e55c1a5f7a4c2/taurus-mixing-chef-gusto,197520245089_5.jpg",
+      "width": 823,
+      "height": 823,
+      "bytes": 79610,
+      "sha256": "635485827bc9f0315a8c93c4f1067abead807302f27a4d00c25d1d34c4d32244"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "detail",
+      "order": 5,
+      "sourceUrl": "https://f00.esfr.pl/foto/5/197520245089/51012cf5bf72d708b4fc48f4d66f8ab8/taurus-mixing-chef-gusto,197520245089_5.jpg",
+      "width": 823,
+      "height": 823,
+      "bytes": 76497,
+      "sha256": "591f5b8e34375c874356dc2d1222bac82d5bf41d9253702af2e5a35665e113ad"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://f00.esfr.pl/foto/5/197520245089/106b53e7b0bba956462db64cd07e8cc7/taurus-mixing-chef-gusto,197520245089_5.jpg",
+      "width": 823,
+      "height": 823,
+      "bytes": 118109,
+      "sha256": "10b287c06f121d5a7a264d78617c0eb24c8112cd53c48c9af6f29b50fe6628b3"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://f00.esfr.pl/foto/5/197520245089/9a26a35188fceeadd22204ddfa1d2184/taurus-mixing-chef-gusto,197520245089_5.jpg",
+      "width": 823,
+      "height": 823,
+      "bytes": 109522,
+      "sha256": "7a54cf55f6a908d4fcccf3141625ac301f47dac01af7a4b2f9cdce22dfd61b2e"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://f00.esfr.pl/foto/5/197520245089/44fed0b012f4ee357e95d33b048f8558/taurus-mixing-chef-gusto,197520245089_5.jpg",
+      "width": 823,
+      "height": 823,
+      "bytes": 102237,
+      "sha256": "efcd1581eebfcd583bf93546c206b88808ff223d373e3f0766c0c26f23a7d5f2"
+    }
+  ],
+  "note": "Zdjęcia z karty Euro Mixing Chef Gusto (pobrał dyrygent 28.11 do _tmp/taurus-mixing-chef-gusto/euro/img, 823 px; nazwy źródłowe taurus-mixing-chef-gusto,197520245089). Karta producenta taurus-home.com = 403 (28.11). Kontaktówka: _tmp/taurus-mixing-chef-gusto/kontaktowka.jpg — na wszystkich zdjęciach ten sam miętowo-niebieski robot, napis „taurus MIXING CHEF GUSTO” na korpusie (zdjęcie 5). Logo Taurus: brak w repo, materiały/logo i Wikimedia Commons (tam tylko Taurus Armas — inna firma) → bez logo, GAPS."
+}
