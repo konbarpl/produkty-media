@@ -1,0 +1,131 @@
+{
+  "slug": "coway-mighty-ap-1512hh-bialy",
+  "sourceUrl": "https://www.amazon.pl/dp/B06ZY1JMNW",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-coway-plotno.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61G6exVczUL._AC_SL1500_.jpg",
+      "sourceAsin": "B06ZY1JMNW",
+      "width": 1200,
+      "height": 1500,
+      "bytes": 65590,
+      "sha256": "86ae5bb35e9033a291cf2cb0b74bb2b089fe985fd3e7c22779da6d21cc9e8d57"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81lP4p19GXL._AC_SL1500_.jpg",
+      "sourceAsin": "B06ZY1JMNW",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 268636,
+      "sha256": "1ecbcb8a96b78c1376fd6ad2c01e7caf71660f0b3c27bc430a7fbd2761a526b9"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71Ns4tyQTjL._AC_SL1500_.jpg",
+      "sourceAsin": "B06ZY1JMNW",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 171194,
+      "sha256": "9bfb0c21a51455f67db45c1e5bb0702737533c4b7def243d3f00eee311f662df"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81E31KObX-L._AC_SL1500_.jpg",
+      "sourceAsin": "B06ZY1JMNW",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 239095,
+      "sha256": "239ecc1322271991512bd5c72cbc7893bc97bcbcd3e9160cdf971d8f3d8dfd71"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71rg1li0P9L._AC_SL1500_.jpg",
+      "sourceAsin": "B06ZY1JMNW",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 182321,
+      "sha256": "2fe14f9b2b64d99df63ddb2240288d17df8c4bf1761e6ab09adb4345e0f06edd"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81kFGLMyg-L._AC_SL1500_.jpg",
+      "sourceAsin": "B06ZY1JMNW",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 184533,
+      "sha256": "395a23908abac5371666d9b1ddf8ec06ec9329b6f5a191e51f605957012ef925"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://m.media-amazon.com/images/I/714Ohq6T0rL._AC_SL1500_.jpg",
+      "sourceAsin": "B06ZY1JMNW",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 180538,
+      "sha256": "6e827909d66a413fc00c2ad8a9d955c645ada7ccfeafd03f6351ad83f4859d61"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81JsZV9zmZL._AC_SL1500_.jpg",
+      "sourceAsin": "B06ZY1JMNW",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 318902,
+      "sha256": "e871082885dfacd113e759863f40660ab0990cffd24d43c15c21720d7ebddad7"
+    },
+    {
+      "file": "logo-coway-plotno.png",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "https://coway.se/wp-content/uploads/2023/03/coway-new-logo-2020.webp",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.3,
+      "bytes": 26701,
+      "sha256": "8b4dbdd5692ce2b87da6db2cd32d14b18783cee912ba470f96e1da137e83a7f1"
+    }
+  ],
+  "excluded": [
+    {
+      "file": "produkt-05.jpg",
+      "reason": "Dwa kolory produktu; oferta dotyczy białego."
+    },
+    {
+      "file": "produkt-10.jpg",
+      "reason": "Niespójne osie wymiarów względem instrukcji producenta."
+    }
+  ],
+  "visualVerification": {
+    "checkedAt": "2026-11-28T20:50:15.926072+00:00",
+    "evidence": "claude\\erli-research\\_tmp\\t106-2026-11-28\\coway\\coway-mighty-ap-1512hh-bialy-contact.jpg",
+    "result": "PASS: wybrane zdjęcia poprawnego modelu i koloru; pierwsze pełny produkt na białym tle; logo na końcu; obrazów nie retuszowano."
+  }
+}
