@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T15:06:04.751592Z",
+  "sourcePage": "https://www.euro.com.pl/roboty-wieloczynnosciowe/lovio-home-veggieslice-lvsve001bk-200w.bhtml",
+  "slug": "lovio-home-veggieslice-lvsve001bk",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-lovio-home-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/4/195504269993/df59bfda1f863351e3d36433877a8e25/lovio-home-veggieslice-lvsve001bk-200w,195504269993_5.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 319152,
+      "sha256": "dc6dd1d07043e5246bdfe8ca1684d70e792dbb8d2fcea5a3a311320c3c5e4540"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/4/195504269993/69702a306461b6a5cd44e5c6f0680658/lovio-home-veggieslice-lvsve001bk-200w,195504269993_5.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 158690,
+      "sha256": "472c1068028b050f4065b690fa3db65234a3d20edac0d7c56a2635c9724c5ed5"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://lovio-home.com/wp-content/uploads/2026/11/lovio-veggieslice-szatkownica.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 50256,
+      "sha256": "df549978ec115105378f7b9a34a3750712d3a94498090aba891925a863445dec",
+      "note": "przeskalowane z 445x445 (LANCZOS) — karta producenta ma tylko taki rozmiar"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://lovio-home.com/wp-content/uploads/2026/11/lovio-veggieslice-szesc-tarcz.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 128044,
+      "sha256": "732c813d249858c30d1ee906c6700d5a32062a7c0cbd260cf5a38399ad17d7a8",
+      "note": "przeskalowane z 445x445 (LANCZOS) — karta producenta ma tylko taki rozmiar"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://lovio-home.com/wp-content/uploads/2026/11/lovio-veggieslice-tarcie-rzodkiewki.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 146741,
+      "sha256": "d47a3d24251b0526f3c329ead0b1ae8b573dd297cc984d124036318751f07569",
+      "note": "przeskalowane z 445x445 (LANCZOS) — karta producenta ma tylko taki rozmiar"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://lovio-home.com/wp-content/uploads/2026/11/lovio-veggieslice-tarcie-ziemniakow.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 153695,
+      "sha256": "92decd67be613132f57ebd3ff4d0faba5319d95d932d915168808e755d3c0233",
+      "note": "przeskalowane z 445x445 (LANCZOS) — karta producenta ma tylko taki rozmiar"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://lovio-home.com/wp-content/uploads/2026/11/lovio-veggieslice-przygotowanie-warzyw.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 156441,
+      "sha256": "f55e0b74698df52f21077e35b8a95b6e5dc9d58d1e922d710e31ecf8f26d8f31",
+      "note": "przeskalowane z 445x445 (LANCZOS) — karta producenta ma tylko taki rozmiar"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://lovio-home.com/wp-content/uploads/2026/11/lovio-veggieslice-w-kuchni.webp",
+      "width": 1533,
+      "height": 1026,
+      "bytes": 278164,
+      "sha256": "6b8f65999f1d76c603580a22e2e1f5632846d1f2ab58a03b09dc27300215e3a9"
+    },
+    {
+      "file": "logo-lovio-home-plotno.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "kopia z produkty-media/lovio-home-chefclassic-lvstm04cr/logo-lovio-home-plotno.jpg (lovio-home.com footer-logo.png → logo_plotno.py --napraw, 1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15723,
+      "sha256": "f7911d4630dfc7481637b4297e366fa1832eff7a65faa15d2a5d4e0082cf22af",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "01–02 = packshoty karty Euro LVSVE001BK (pobrał dyrygent 28.11, 1600 px; 01 = komplet: szatkownica, 6 tarcz, osłona, popychacz). 03–08 = karta producenta https://lovio-home.com/szatkownica-do-warzyw-lovio-veggieslice-lvsve001bk/ (pliki lovio-veggieslice-*; 03–07 oryginał 445 px → 1000 px, 08 1533 px). 07 = to samo ujęcie co euro_03 — wzięte z karty producenta, bo wersja Euro ma nadrukowany znacznik „AI” sklepu (nie usuwamy go). Kontaktówka: _tmp/lovio-home-veggieslice-lvsve001bk/kontaktowka_zrodla.jpg — wszędzie czarno-srebrna szatkownica z napisem lovio. Logo Lovio Home na końcu."
+}
