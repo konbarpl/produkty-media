@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T15:09:04.794728Z",
+  "sourcePage": "https://www.euro.com.pl/roboty-wieloczynnosciowe/concept-es1000.bhtml",
+  "slug": "concept-es1000",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-concept-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/1/197708879705/b71c0c33ece92152828d2ce4afaf20b9/concept-es1000,197708879705_5.jpg",
+      "sourceFile": "_tmp/concept-es1000/euro/img/euro_01.jpg",
+      "width": 1276,
+      "height": 1277,
+      "bytes": 121814,
+      "sha256": "abceb3727fb12573aa955fe12f2675ac2bf2ab35b5950d5a7168734df5e7525e"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/1/197708879705/6d7e3f74ae3b19939a2ae52c8555be32/concept-es1000,197708879705_5.jpg",
+      "sourceFile": "_tmp/concept-es1000/euro/img/euro_02.jpg",
+      "width": 811,
+      "height": 1024,
+      "bytes": 46903,
+      "sha256": "630a784b8d37d606f92b27a641e0d0233a089d3151681aa1592864682b3c09b8"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "detail",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/1/197708879705/aed6287d04213838e8f03ebca213bf27/concept-es1000,197708879705_5.jpg",
+      "sourceFile": "_tmp/concept-es1000/euro/img/euro_03.jpg",
+      "width": 1200,
+      "height": 622,
+      "bytes": 70522,
+      "sha256": "fd07964626861780b172b60f66023fcbf0f1d5f82944972a475ba8be6dd118c5"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "detail",
+      "order": 4,
+      "sourceUrl": "https://f00.esfr.pl/foto/1/197708879705/4397cc2b287b2c6bb642ca3cb02d6fa8/concept-es1000,197708879705_5.jpg",
+      "sourceFile": "_tmp/concept-es1000/euro/img/euro_04.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 62506,
+      "sha256": "c480a1d40ee3762863990c3f361da2a66c7906655f993d545b39d2274fc4a40a"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "detail",
+      "order": 5,
+      "sourceUrl": "https://f00.esfr.pl/foto/1/197708879705/b20bee8ca647abc865968fb17044a4da/concept-es1000,197708879705_5.jpg",
+      "sourceFile": "_tmp/concept-es1000/euro/img/euro_06.jpg",
+      "width": 800,
+      "height": 800,
+      "bytes": 58591,
+      "sha256": "11e95400760036a0683de2ba0a1fd16cc0f86603b1bf4e65c8c617ef27dc2914"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "detail",
+      "order": 6,
+      "sourceUrl": "https://f00.esfr.pl/foto/1/197708879705/425ea777afaf38cf3ea347bd78708aa6/concept-es1000,197708879705_5.jpg",
+      "sourceFile": "_tmp/concept-es1000/euro/img/euro_05.jpg",
+      "width": 940,
+      "height": 1024,
+      "bytes": 45367,
+      "sha256": "ca8db0397109d4be9bf27f39af2b7e86d854be7b61f8cb720889c93e836fb91d"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "detail",
+      "order": 7,
+      "sourceUrl": "https://f00.esfr.pl/foto/1/197708879705/34e1ec62578aef367243ab39fa8dc5d4/concept-es1000,197708879705_5.jpg",
+      "sourceFile": "_tmp/concept-es1000/euro/img/euro_07.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 110131,
+      "sha256": "292a3cbe4724e0666222b8c00244f27fe769986d38d106e5c2915405dfd356cd"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "detail",
+      "order": 8,
+      "sourceUrl": "https://f00.esfr.pl/foto/1/197708879705/279b2a1a74f69b70ecfa74f2447c339e/concept-es1000,197708879705_5.jpg",
+      "sourceFile": "_tmp/concept-es1000/euro/img/euro_08.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 114793,
+      "sha256": "6b2cff056e3fa1efa7beab66a15ef320e766fc41e5c6b7f535f56407c4585ce8"
+    },
+    {
+      "file": "logo-concept-plotno.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "dropshipping/materiały/logo/concept-logo-male-1200x300.jpg (to samo logo co produkty-media/concept-rm6000/logo-concept-plotno.jpg)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15360,
+      "sha256": "56ce6332aa93b2a10108e2e74f311f1da6035e4ab0f6beb67358f332742a9ba5",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "01–08 z karty Euro ES1000 (pobrał dyrygent 28.11 do _tmp/concept-es1000/euro/img; nazwy źródłowe concept-es1000,197708879705). Kolejność: packshot z kompletem 5+1, urządzenie, tarcze, tarcza do frytek, infografika 5+1 (euro_06, płótno 800x800), korpus, 2x opakowanie z napisem ES1000. Kontaktówka: _tmp/concept-es1000/kontaktowka.jpg. Logo Concept na końcu."
+}
