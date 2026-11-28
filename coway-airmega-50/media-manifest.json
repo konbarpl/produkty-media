@@ -1,0 +1,135 @@
+{
+  "slug": "coway-airmega-50",
+  "sourceUrl": "https://www.amazon.pl/dp/B0DZD4X7F1",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-11.jpg",
+    "logo-coway-plotno.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61wwCO4MoxL._AC_SL1500_.jpg",
+      "sourceAsin": "B0DZD4X7F1",
+      "width": 539,
+      "height": 1065,
+      "bytes": 104079,
+      "sha256": "c93796edb199f1c9b32972bf7ec5446ad5d1172d7a56526f6d0419c771a56e39"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71mD1474tbL._AC_SL1500_.jpg",
+      "sourceAsin": "B0DZD4X7F1",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 248398,
+      "sha256": "d168fb55675d577ff020fa10279485284b518a4968fc0f3c3d48d4b0ca0bf331"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71eYFkjdy9L._AC_SL1500_.jpg",
+      "sourceAsin": "B0DZD4X7F1",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 171770,
+      "sha256": "03c85b1f084e045cce20d9d8767bdc00baa940a13137b7ae8af9e5c38ca2faaf"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71f4lzXhSiL._AC_SL1500_.jpg",
+      "sourceAsin": "B0DZD4X7F1",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 202680,
+      "sha256": "1d608b65c509b2fbadf45097b91c63f2a931d14b797c20c4abd559debb3a92ff"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71xPTAvILlL._AC_SL1500_.jpg",
+      "sourceAsin": "B0DZD4X7F1",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 195487,
+      "sha256": "b9568b23068cbbb2705c30d8d8b9cf405333e54dfe167f5cf46eeb137546051b"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://m.media-amazon.com/images/I/719EjamXPtL._AC_SL1500_.jpg",
+      "sourceAsin": "B0DZD4X7F1",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 200488,
+      "sha256": "a6176358438cb1e54c30481f2166a8d7cfaeaace81d2bb2a1a89f920fff4babd"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71ZtPVRLvKL._AC_SL1500_.jpg",
+      "sourceAsin": "B0DZD4X7F1",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 222358,
+      "sha256": "3c20e97e2f5fdbcc92391b585f4aa0be65382f9028b87a8a1e96a2902c195164"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61lQ82e7xgL._AC_SL1186_.jpg",
+      "sourceAsin": "B0DZD4X7F1",
+      "width": 729,
+      "height": 1129,
+      "bytes": 112199,
+      "sha256": "543a4a843ada94719b802eb7f9153a3a2d659f7f97cedb2f8fcfee2db161b387"
+    },
+    {
+      "file": "logo-coway-plotno.png",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "https://coway.se/wp-content/uploads/2023/03/coway-new-logo-2020.webp",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.3,
+      "bytes": 26701,
+      "sha256": "8b4dbdd5692ce2b87da6db2cd32d14b18783cee912ba470f96e1da137e83a7f1"
+    }
+  ],
+  "excluded": [
+    {
+      "file": "produkt-03.jpg",
+      "reason": "Deklaracja o bakteriach."
+    },
+    {
+      "file": "produkt-04.jpg",
+      "reason": "Deklaracja o wirusach."
+    },
+    {
+      "file": "produkt-10.jpg",
+      "reason": "Porównanie z innym modelem Airmega100."
+    }
+  ],
+  "visualVerification": {
+    "checkedAt": "2026-11-28T20:50:15.936454+00:00",
+    "evidence": "claude\\erli-research\\_tmp\\t106-2026-11-28\\coway\\coway-airmega-50-contact.jpg",
+    "result": "PASS: wybrane zdjęcia poprawnego modelu i koloru; pierwsze pełny produkt na białym tle; logo na końcu; obrazów nie retuszowano."
+  }
+}
