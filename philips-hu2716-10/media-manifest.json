@@ -1,0 +1,150 @@
+{
+  "slug": "philips-hu2716-10",
+  "sourceUrl": "https://www.amazon.pl/dp/B08LW4K16N",
+  "galleryOrder": [
+    "official-01.jpg",
+    "official-02.jpg",
+    "produkt-08.jpg",
+    "produkt-11.jpg",
+    "official-04.jpg",
+    "official-05.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "official-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f14a9e12_778e_41f4_807b5036de83016a?wid=1500&hei=1500&fmt=jpeg&qlt=90",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 52602,
+      "sha256": "4e302d8a9aed735040683365c279faebde9f05dae810e2e34b014aa5b8b2bd9b",
+      "pixelSha256": "f48459cd4c7bcedfb3db92ad2266de37324bc042134e3f3b2fe6a3230bb50740",
+      "sourceAsin": "B08LW4K16N"
+    },
+    {
+      "file": "official-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_db1cc6be_a686_424d_86339546bf13aaf5?wid=1500&hei=1500&fmt=jpeg&qlt=90",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 88957,
+      "sha256": "d152e64c3533f64a70117373347acf8df7268fb86bf3ae14d58d8679ed12d403",
+      "pixelSha256": "0abec772715130f087e28d3a65354ba0ba6bab13f59637a63e33f518b14c3ceb",
+      "sourceAsin": "B08LW4K16N"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/712-jM+hYlL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 171292,
+      "sha256": "c9c2c22436a9c30c1917180b248f0d5fdc627b8e0a39f7270b69a527b8f326a5",
+      "pixelSha256": "f8ae853681e8b148fca4dedb4fd42036ee57da8c6d88d4b5b7615f091895aceb",
+      "sourceAsin": "B08LW4K16N"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71ONV+iex-L._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 221291,
+      "sha256": "6733930d30d17aa6e107c030cc87a25a7ce624aa7a7e83349c9a12bf57c21c8e",
+      "pixelSha256": "04d48bd6185a1ac60efbce7aa149053bb72770b20d0169e327f3b09759bc2b90",
+      "sourceAsin": "B08LW4K16N"
+    },
+    {
+      "file": "official-04.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_9cc1642b_2060_4b65_b065db4e7c5c2f7d?wid=1500&hei=1500&fmt=jpeg&qlt=90",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 110349,
+      "sha256": "2cdfdb91b3e4058e4c8e1ef91f4b5c18a01d603231992f759f3e6b00c5a6431d",
+      "pixelSha256": "081077ecfe6938fa5036c40e7a4cc370991b7f9234f9689f1977bfd4c2a57d43",
+      "sourceAsin": "B08LW4K16N"
+    },
+    {
+      "file": "official-05.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_dbb28e3a_e31e_4412_953d7b2576440bd3?wid=1500&hei=1500&fmt=jpeg&qlt=90",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 83817,
+      "sha256": "d4018c730fdd489955d8da7baa4c036be501732d87bf7bde6bd76201d24a26f2",
+      "pixelSha256": "e3adc2408831c0be31ccb58490e8332feeaae650261e4a09015a4aeed975f2fe",
+      "sourceAsin": "B08LW4K16N"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 7,
+      "sourceUrl": "C:\\Users\\konra\\Documents\\claude code\\dropshipping\\materiały\\logo\\philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "pixelSha256": "1d5888ba13c7053dad52777e2a73d2a69976496731bb14f34a0bc35f6cc636d5",
+      "inkRatio": 0.3
+    }
+  ],
+  "excluded": [
+    {
+      "file": "produkt-01.jpg",
+      "reason": "Zastąpione wyraźnymi oficjalnymi ujęciami z przodu i pod kątem."
+    },
+    {
+      "file": "produkt-02.jpg",
+      "reason": "Deklaracje o bakteriach."
+    },
+    {
+      "file": "produkt-03.jpg",
+      "reason": "Deklaracje o bakteriach."
+    },
+    {
+      "file": "produkt-04.jpg",
+      "reason": "Deklaracje o bakteriach."
+    },
+    {
+      "file": "produkt-05.jpg",
+      "reason": "Powtórzenie ujęcia; wybrano oficjalne zdjęcia aranżacyjne."
+    },
+    {
+      "file": "produkt-06.jpg",
+      "reason": "Nieuprawniona deklaracja bezpieczeństwa dla niemowląt."
+    },
+    {
+      "file": "produkt-07.jpg",
+      "reason": "Deklaracje dotyczące wirusów."
+    },
+    {
+      "file": "produkt-09.jpg",
+      "reason": "Deklaracja 30 dB niezgodna z aktualną specyfikacją min. 33 dB."
+    },
+    {
+      "file": "produkt-10.jpg",
+      "reason": "Deklaracja 11 W niezgodna z instrukcją i specyfikacją 17 W."
+    },
+    {
+      "file": "official-03.jpg",
+      "reason": "Zbędna ilustracja porównawcza z cząstkami; pominięto."
+    }
+  ],
+  "visualVerification": {
+    "checkedAt": "2026-11-28T21:11:19.644103+00:00",
+    "evidence": [
+      "claude\\erli-research\\_tmp\\t106-2026-11-28\\philips-hu\\philips-hu2716-10-contact.jpg",
+      "claude\\erli-research\\_tmp\\t106-2026-11-28\\philips-hu\\hu2716-official-contact.jpg"
+    ],
+    "result": "PASS: prawidłowy model i kolor; pełny produkt w pierwszym ujęciu; logo na końcu. Wybrane obrazy obejrzano; bez retuszu i bez deklaracji zdrowotnych.",
+    "duplicatePixels": false
+  }
+}
