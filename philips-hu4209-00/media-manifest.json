@@ -1,0 +1,116 @@
+{
+  "slug": "philips-hu4209-00",
+  "sourceUrl": "https://www.amazon.pl/dp/B0FTMN5Y89",
+  "galleryOrder": [
+    "official-main.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "official-main.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_353dd55e_3f99_4d35_a357c9efcf22589b?wid=1500&hei=1500&fmt=jpeg&qlt=90",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 116373,
+      "sha256": "4b335f8c941e9d74840be8392552fe4960e256d73ea2ca67aebbe372e7b6d0f7",
+      "pixelSha256": "bc3ef9d17a8f0a6f44146d5965511c166b057b133893640474c3e399055d3ad3",
+      "sourceAsin": "B0FTMN5Y89"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61iQEic-jcL._AC_SL1000_.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 90804,
+      "sha256": "500a7275305c7d3dcaf7ca221be25dcb3a37622cfd0505f480197de8fc7bfc5d",
+      "pixelSha256": "6b312da110f559d2a7af61fdf15f47cff325189c06f80d6b256ebf388613682b",
+      "sourceAsin": "B0FTMN5Y89"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61sNJqdPt+L._AC_SL1000_.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 65354,
+      "sha256": "76a26402eb01bf94fde2ddd02612fd1c4eb4e0107b45ca3a87ec23169b20fed7",
+      "pixelSha256": "501abeaf9899e0e9bc98db0b954f970e3488764c50d4f7ca1b381144c3753441",
+      "sourceAsin": "B0FTMN5Y89"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/51pQJk8+qGL._AC_SL1000_.jpg",
+      "width": 684,
+      "height": 828,
+      "bytes": 34811,
+      "sha256": "8407eda1abcea9101ce451f603e6506b1039ba42a5003c3f8fa1fb7f848bcf9d",
+      "pixelSha256": "fa9e6310470091f7e17f7ec0a31c84d4eb6a3f2aaa1a1d66fdfcbaba79941775",
+      "sourceAsin": "B0FTMN5Y89"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://m.media-amazon.com/images/I/51V11sZRJPL._AC_SL1000_.jpg",
+      "width": 769,
+      "height": 842,
+      "bytes": 54328,
+      "sha256": "5fc0de7bf035d74eafc07ccd1592c0a9bed4fee4c498e0a046e0b38d5b980b7e",
+      "pixelSha256": "9ffaf65aaf9ac09ade389d05f83e16c50ddddf16430d7c57776d6236edeb338d",
+      "sourceAsin": "B0FTMN5Y89"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "C:\\Users\\konra\\Documents\\claude code\\dropshipping\\materiały\\logo\\philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "pixelSha256": "1d5888ba13c7053dad52777e2a73d2a69976496731bb14f34a0bc35f6cc636d5",
+      "inkRatio": 0.3
+    }
+  ],
+  "excluded": [
+    {
+      "file": "produkt-01.jpg",
+      "reason": "Powtórzenie głównego ujęcia; użyto większego pliku producenta."
+    },
+    {
+      "file": "produkt-02.jpg",
+      "reason": "Deklaracje zdrowotne."
+    },
+    {
+      "file": "produkt-03.jpg",
+      "reason": "Czas pracy 21 h bez jednoznacznego trybu."
+    },
+    {
+      "file": "produkt-04.jpg",
+      "reason": "Deklaracje o bakteriach."
+    },
+    {
+      "file": "produkt-09.jpg",
+      "reason": "Grafika nagrody i powtórzenie produktu."
+    }
+  ],
+  "visualVerification": {
+    "checkedAt": "2026-11-28T21:11:19.439856+00:00",
+    "evidence": [
+      "claude\\erli-research\\_tmp\\t106-2026-11-28\\philips-hu\\philips-hu4209-00-contact.jpg"
+    ],
+    "result": "PASS: prawidłowy model i kolor; pełny produkt w pierwszym ujęciu; logo na końcu. Wybrane obrazy obejrzano; bez retuszu i bez deklaracji zdrowotnych.",
+    "duplicatePixels": false
+  }
+}
