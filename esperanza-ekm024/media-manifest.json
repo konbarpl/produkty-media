@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T14:56:45.546612Z",
+  "sourcePage": "https://www.euro.com.pl/roboty-wieloczynnosciowe/esperanza-ekm024-800w.bhtml",
+  "slug": "esperanza-ekm024",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "logo-esperanza.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/5/195503981841/c0ef04a420cb36ae59458d443a078e3d/esperanza-ekm024-800w,195503981841_5.jpg",
+      "width": 703,
+      "height": 600,
+      "bytes": 44743,
+      "sha256": "19497ee19141a952fce8d4585bac6f2c56a43346dfb567a2a0cb4bfd042e4925"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "detail",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/5/195503981841/f67875f16a39efa5207d21479d767e75/esperanza-ekm024-800w,195503981841_5.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 43301,
+      "sha256": "1c0234a3b3df4685bd669d504c28945bb5b9a6d2a8fd1d92db44723d560e3dca"
+    },
+    {
+      "file": "logo-esperanza.jpg",
+      "kind": "logo",
+      "order": 3,
+      "sourceUrl": "https://esperanza.pl/gfx/1360065809.9399.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13840,
+      "sha256": "4c3277bda7e888c163adf472ccf250e894467503882aba2776ad0d38f02064c2",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "Zdjęcia 01–02 z karty Euro EKM024 (pobrał dyrygent 28.11 do _tmp/esperanza-ekm024/euro/img, 703x600 i 600x600; nazwy źródłowe esperanza-ekm024-800w,195503981841). Obejrzane wzrokowo: biało-szary robot planetarny z napisem „esperanza” na głowicy, stalowa misa, hak, trzepaczka, mieszadło płaskie. esperanza.pl: wyszukiwarka „EKM024” = 0 wyników (28.11) — brak karty producenta, brak dodatkowych zdjęć. Logo: wordmark ze strony esperanza.pl (gfx/1360065809.9399.png, biały z cieniem) przebarwiony na ciemnoszary i złożony na płótnie 1200x300 (logo_plotno.py --napraw)."
+}
