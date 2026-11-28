@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T15:02:56.995103Z",
+  "sourcePage": "https://www.euro.com.pl/roboty-wieloczynnosciowe/esperanza-ekm026.bhtml",
+  "slug": "esperanza-ekm026",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "logo-esperanza.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/3/195503991913/4316fbd519d2ebbf990b88501840a718/esperanza-ekm026,195503991913_5.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 47430,
+      "sha256": "2da50f2396a4676cb6e8d272dd037a53fa4f6b8e8f0d5fcc5f4914ef854eb23f"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "detail",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/3/195503991913/8be94b89447f64a47ca1ca5fe40308ec/esperanza-ekm026,195503991913_5.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 54465,
+      "sha256": "6348fa03bfe40cfaece614d6cdb8e725ee00e829161cbd5d31ecd97ac14447ef"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "detail",
+      "order": 3,
+      "sourceUrl": "https://esperanza.pl/gfx/big/1553506460.4137.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 160955,
+      "sha256": "0d90c309e7ba013ae298d8b59a6dca2e0d6281ac532ea5d6f1645b87f2e75d2d"
+    },
+    {
+      "file": "logo-esperanza.jpg",
+      "kind": "logo",
+      "order": 4,
+      "sourceUrl": "produkty-media/esperanza-ekm024/logo-esperanza.jpg (wordmark esperanza.pl gfx/1360065809.9399.png na płótnie 1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13840,
+      "sha256": "4c3277bda7e888c163adf472ccf250e894467503882aba2776ad0d38f02064c2",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "01–02 z karty Euro EKM026 (pobrał dyrygent 28.11 do _tmp/esperanza-ekm026/euro/img, 600x600; nazwy źródłowe esperanza-ekm026,195503991913). 03 = opakowanie „ELECTRIC GRATER CAPRESE” z karty producenta https://esperanza.pl/esperanza-szatkownica-elektryczna-caprese,452,1875.html (Symbol produktu: EKM026). Pozostałe 2 zdjęcia karty producenta = te same ujęcia co Euro (różnica pikselowa 0,3/255) — nie dublowane. Kontaktówka: _tmp/esperanza-ekm026/esperanza_pl/kontaktowka.jpg. Logo: kopia z folderu esperanza-ekm024 (ta sama marka)."
+}
