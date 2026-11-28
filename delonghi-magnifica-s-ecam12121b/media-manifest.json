@@ -1,10 +1,16 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T14:50:00Z",
+  "generatedAt": "2026-11-28T16:15:00Z",
   "sourcePage": "https://www.delonghi.com/pl-pl/p/magnifica-s-magnifica-s-automatic-coffee-maker-ecam12.121.b/ECAM12.121.B.html (strona 404; packshot z osadzonych danych katalogowych wariantu ECAM12.121.B, alt: Magnifica S Automatic coffee maker ECAM12.121.B)",
   "slug": "delonghi-magnifica-s-ecam12121b",
   "galleryOrder": [
     "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
     "logo-delonghi-male.jpg"
   ],
   "files": [
@@ -19,9 +25,81 @@
       "sha256": "0880afedc145f91fd04daf107786b74070eb710ec731aefeb227858716782ffd"
     },
     {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/7/196504805169/f9b6c9113f03e1dff1ea532dc6afe7c5/delonghi-magnifica-s-ecam12121b,196504805169_5.jpg",
+      "sourceCard": "https://www.euro.com.pl/ekspresy-cisnieniowe/delonghi-magnifica-s-ecam12121b.bhtml",
+      "localSource": "euro_02.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 130189,
+      "sha256": "7f2e2b1cfa69819f26dd10af5102f642d869913dd46e73721d7adac1658fddc6"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/7/196504805169/b59fe79827232eb90601164f172c76e5/delonghi-magnifica-s-ecam12121b,196504805169_5.jpg",
+      "sourceCard": "https://www.euro.com.pl/ekspresy-cisnieniowe/delonghi-magnifica-s-ecam12121b.bhtml",
+      "localSource": "euro_04.jpg",
+      "width": 1600,
+      "height": 1523,
+      "bytes": 362565,
+      "sha256": "d6dce1a5c0979b7cd540e9bc8acc5e33a463f3661fb07605badebfb6f83b381d"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://f00.esfr.pl/foto/7/196504805169/9b4e3f57110c3231cba3ffb58e0c7af5/delonghi-magnifica-s-ecam12121b,196504805169_5.jpg",
+      "sourceCard": "https://www.euro.com.pl/ekspresy-cisnieniowe/delonghi-magnifica-s-ecam12121b.bhtml",
+      "localSource": "euro_07.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 539840,
+      "sha256": "d7262251dc8b7fafe5101a7635700ac0c2ff98eaa28acc3124750ec6018d5463"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://f00.esfr.pl/foto/7/196504805169/f414c8b36aa04765946c3c6488d70458/delonghi-magnifica-s-ecam12121b,196504805169_5.jpg",
+      "sourceCard": "https://www.euro.com.pl/ekspresy-cisnieniowe/delonghi-magnifica-s-ecam12121b.bhtml",
+      "localSource": "euro_03.jpg",
+      "width": 1600,
+      "height": 1501,
+      "bytes": 253322,
+      "sha256": "d743650a257b8c56e493991c14adda538fe789717cc031b7418e4422007732f9"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://f00.esfr.pl/foto/7/196504805169/768f9951c21104c31bc7e8eba5ba8bb8/delonghi-magnifica-s-ecam12121b,196504805169_5.jpg",
+      "sourceCard": "https://www.euro.com.pl/ekspresy-cisnieniowe/delonghi-magnifica-s-ecam12121b.bhtml",
+      "localSource": "euro_06.jpg",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 297394,
+      "sha256": "f40c3b02f9c72a5b7f97b389a5907bb28955eacb8326b6aaff8da9b6faa71a97"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://f00.esfr.pl/foto/7/196504805169/87288ce2e3f6c68ce125a6d623b5465a/delonghi-magnifica-s-ecam12121b,196504805169_5.jpg",
+      "sourceCard": "https://www.euro.com.pl/ekspresy-cisnieniowe/delonghi-magnifica-s-ecam12121b.bhtml",
+      "localSource": "euro_05.jpg",
+      "width": 1067,
+      "height": 1600,
+      "bytes": 244086,
+      "sha256": "105ef3460935f75c04abac63271c28955fdaab4857eddebc3c37576d666f812d"
+    },
+    {
       "file": "logo-delonghi-male.jpg",
       "kind": "logo",
-      "order": 2,
+      "order": 8,
       "sourceUrl": "repo mediow: delonghi-ecam22-112-b/logo-delonghi-male.jpg",
       "width": 1200,
       "height": 300,
@@ -29,5 +107,6 @@
       "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
       "inkRatio": 0.301
     }
-  ]
+  ],
+  "euroGalleryNote": "28.11 T104: dolozone zdjecia z karty Euro (euro_02..07, przeskalowane do 1600 px); euro_01 odrzucone jako duplikat produkt-01 (ten sam packshot 272916)."
 }
