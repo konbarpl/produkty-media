@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T21:16:17.726934+00:00",
+  "slug": "philips-ac0710-10",
+  "sourcePage": "https://www.amazon.pl/dp/B0H6JF1PC8",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "philips-logo-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/I/51znkpX5uML._AC_SL1000_.jpg",
+      "sourceMhtml": "C:\\Users\\konra\\Downloads\\nowe nawilżacze i oczyszaczcze powietrza amazon\\Oczyszczacz powietrza Philips PureProtect Lite serii 700 Ultra-cichy _ Wychwytuje alergeny, kurz, wirusy, zapachy, inteligentny domowy oczyszczacz HEPA, aplikacja Air+, energoos.mhtml",
+      "mhtmlImageIdConfirmed": true,
+      "width": 634,
+      "height": 832,
+      "bytes": 45959,
+      "sha256": "c094f05c5c29ef51aa8153b8fd4d42647ad17c3a77502487bf3824692a4d0263",
+      "pixelSha256": "c10b3e6496d12eeeb9b88a37632fb1d433c011efc5ec5343e952b77adaf2ddad"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61uAhaSyP+L._AC_SL1000_.jpg",
+      "sourceMhtml": "C:\\Users\\konra\\Downloads\\nowe nawilżacze i oczyszaczcze powietrza amazon\\Oczyszczacz powietrza Philips PureProtect Lite serii 700 Ultra-cichy _ Wychwytuje alergeny, kurz, wirusy, zapachy, inteligentny domowy oczyszczacz HEPA, aplikacja Air+, energoos.mhtml",
+      "mhtmlImageIdConfirmed": true,
+      "width": 1000,
+      "height": 1000,
+      "bytes": 74561,
+      "sha256": "fe556f9115c0366aef437d902bde3ab232a89590bddf444fbf294f9ecec779ba",
+      "pixelSha256": "8bbca59a36bcce64e72e3d8516221120c271a33d5f0c0b80eabe70d1afb4bb1e"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/616szTaXZFL._AC_SL1000_.jpg",
+      "sourceMhtml": "C:\\Users\\konra\\Downloads\\nowe nawilżacze i oczyszaczcze powietrza amazon\\Oczyszczacz powietrza Philips PureProtect Lite serii 700 Ultra-cichy _ Wychwytuje alergeny, kurz, wirusy, zapachy, inteligentny domowy oczyszczacz HEPA, aplikacja Air+, energoos.mhtml",
+      "mhtmlImageIdConfirmed": true,
+      "width": 1000,
+      "height": 1000,
+      "bytes": 127492,
+      "sha256": "0142398c7f85bfa368f0ce635cb4ebc09aa97f095cd7403deba49505258a0fb6",
+      "pixelSha256": "c94b0b3d77b2f5ec3d8c7e5c3c218e653b0b902ff68378e2331d57c9a2714274"
+    },
+    {
+      "file": "philips-logo-plotno-v2.png",
+      "kind": "logo",
+      "order": 4,
+      "sourceFile": "C:\\Users\\konra\\Documents\\claude code\\dropshipping\\materiały\\logo\\philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.3,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "sourceUrl": "C:\\Users\\konra\\Documents\\claude code\\dropshipping\\materiały\\logo\\philips-logo-plotno-v2.png"
+    }
+  ],
+  "review": {
+    "contactSheet": "C:\\Users\\konra\\Documents\\claude code\\claude\\erli-research\\_tmp\\t106-2026-11-28\\philips-switchbot\\philips-ac0710-10-contact.jpg",
+    "mainImage": "Product on white background; phone demonstrates app and is not included.",
+    "excluded": "Unconfirmed images; biological-health claims; conflicting figures; unverified comparison claims."
+  }
+}
