@@ -1,0 +1,116 @@
+{
+  "slug": "philips-hu1509-00",
+  "sourceUrl": "https://www.amazon.pl/dp/B0DDJMMLQ6",
+  "galleryOrder": [
+    "produkt-09.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/I/41i9M8HFVbL._AC_SL1080_.jpg",
+      "width": 520,
+      "height": 836,
+      "bytes": 16286,
+      "sha256": "3e944720721201aa4ed1ee7cb8be5cfaa8f91995acc49512f69c84486c54e67a",
+      "pixelSha256": "61c34e152f46f17a8501314371d6ff200b30430c641f08a6930e2a195826fdc1",
+      "sourceAsin": "B0DDJMMLQ6"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61cWDnv9KXL._AC_SL1080_.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 92624,
+      "sha256": "4d891fd5f73a87192e9e24004e40703df8c4889e9fedaf5208da68814717c142",
+      "pixelSha256": "6e76dd7f042a7979f54d7a029cd455a3205e0a4a58689b9cf539efb3451f9572",
+      "sourceAsin": "B0DDJMMLQ6"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61WSpL+NjVL._AC_SL1080_.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 80412,
+      "sha256": "2f51080613ea4171b0349b548e664ec00fe38ea733f7f55feb837302d5355d2c",
+      "pixelSha256": "c94c2487b20ce5aecf4c3f69502b0181a4e86d957ad80685084e6a06068c0d22",
+      "sourceAsin": "B0DDJMMLQ6"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/51ctLW3Am2L._AC_SL1080_.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 59912,
+      "sha256": "25739db539b85c9d861a15da487a8a2c3f0574860d5f65b211cf40572a39069d",
+      "pixelSha256": "f5f77ceb4e766bea2e30f7cbde07f2f81ff28513da695a60fa28667fe537583a",
+      "sourceAsin": "B0DDJMMLQ6"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61EtCr0dXhL._AC_SL1080_.jpg",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 80316,
+      "sha256": "569882954ce9789a3d1d36488598c3951c4a5337513a0ced030f7c219a020504",
+      "pixelSha256": "4c7aa5e8498f755fe0bc7e86dceb0bbfc1ed055f73c076b2ce41d16269385e0b",
+      "sourceAsin": "B0DDJMMLQ6"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "C:\\Users\\konra\\Documents\\claude code\\dropshipping\\materiały\\logo\\philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "pixelSha256": "1d5888ba13c7053dad52777e2a73d2a69976496731bb14f34a0bc35f6cc636d5",
+      "inkRatio": 0.3
+    }
+  ],
+  "excluded": [
+    {
+      "file": "produkt-01.jpg",
+      "reason": "Dodatkowa kompozycja produktu z telefonem; wybrano czyste główne ujęcie."
+    },
+    {
+      "file": "produkt-02.jpg",
+      "reason": "Deklaracje zdrowotne."
+    },
+    {
+      "file": "produkt-03.jpg",
+      "reason": "Czas pracy 32 h bez jednoznacznego trybu."
+    },
+    {
+      "file": "produkt-08.jpg",
+      "reason": "Grafika nagrody."
+    },
+    {
+      "file": "produkt-10.jpg",
+      "reason": "Wysokość 30,8 cm rozbieżna z oficjalną specyfikacją 30,6 cm."
+    }
+  ],
+  "visualVerification": {
+    "checkedAt": "2026-11-28T21:11:19.498735+00:00",
+    "evidence": [
+      "claude\\erli-research\\_tmp\\t106-2026-11-28\\philips-hu\\philips-hu1509-00-contact.jpg"
+    ],
+    "result": "PASS: prawidłowy model i kolor; pełny produkt w pierwszym ujęciu; logo na końcu. Wybrane obrazy obejrzano; bez retuszu i bez deklaracji zdrowotnych.",
+    "duplicatePixels": false
+  }
+}
