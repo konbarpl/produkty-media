@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T15:04:37.891048Z",
+  "sourcePage": "https://www.euro.com.pl/roboty-wieloczynnosciowe/concept-rm6010.bhtml",
+  "slug": "concept-rm6010",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "logo-concept-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/4/197708882825/fb1c0011301a25279498e4ce07635bda/concept-rm6010,197708882825_5.jpg",
+      "width": 680,
+      "height": 600,
+      "bytes": 68485,
+      "sha256": "b63319fedbb214ffdcb4198701d42336ba12a7485eb1f1832e4a5d61a61b6b39"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/4/197708882825/2c1f6ff195ba75ee578e840acdfc00dd/concept-rm6010,197708882825_5.jpg",
+      "width": 1200,
+      "height": 1334,
+      "bytes": 144023,
+      "sha256": "2feb20b5fd868fb8c592dc7ae4c28ac1667f276e8002d8c6f8032bbc804f8c1f"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/4/197708882825/225119521c1175d53968f3c9f709d30/concept-rm6010,197708882825_5.jpg",
+      "width": 1200,
+      "height": 1328,
+      "bytes": 145679,
+      "sha256": "bdf5c8f832312e45c2ed2469c1911df381d8835ba38c3a6c457ac9cfa2308e65"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://f00.esfr.pl/foto/4/197708882825/9a15406d4b75265b519b4ecbab7da40/concept-rm6010,197708882825_5.jpg",
+      "width": 1200,
+      "height": 1336,
+      "bytes": 156070,
+      "sha256": "95e8180e9b916493401fba52a8b5d5aeaa0dba2803b09b67fc2aa9f2d58de79d"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://f00.esfr.pl/foto/4/197708882825/2580d7b94c5fac035fba0bb4cbf917d0/concept-rm6010,197708882825_5.jpg",
+      "width": 1092,
+      "height": 1200,
+      "bytes": 111820,
+      "sha256": "974a6fb492d0b2c1f6d9bb429aa7f52da0287958f0367370b1f026a8fb76ba91"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://f00.esfr.pl/foto/4/197708882825/ddb92cc03606e28b189200ba7fb679c3/concept-rm6010,197708882825_5.jpg",
+      "width": 1200,
+      "height": 1002,
+      "bytes": 112851,
+      "sha256": "4278817d7a24cee982aa8dbee5a1d910c45f694f8ee696f36b3c5448d2c6c4cf"
+    },
+    {
+      "file": "logo-concept-plotno.jpg",
+      "kind": "logo",
+      "order": 7,
+      "sourceUrl": "dropshipping/materiały/logo/concept-logo-male-1200x300.jpg (to samo płótno co concept-rm6000; źródło: Wikimedia Commons „Jindřich Valenta - Concept.png”)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15360,
+      "sha256": "56ce6332aa93b2a10108e2e74f311f1da6035e4ab0f6beb67358f332742a9ba5",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "Zdjęcia z karty Euro RM6010 (pobrał dyrygent 28.11 do _tmp/concept-rm6010/euro/img; nazwy źródłowe concept-rm6010,197708882825). Karta producenta concept.cz = 404 (28.11). Kontaktówka: _tmp/concept-rm6010/kontaktowka.jpg — na wszystkich 6 zdjęciach ten sam robot Concept z napisem DOUGH EXPERT, grafitowy korpus ze srebrną głowicą, stalowa misa; brak blendera, maszynki i szatkownicy (akcesoria RM6000 nie weszły). Logo Concept na końcu."
+}
