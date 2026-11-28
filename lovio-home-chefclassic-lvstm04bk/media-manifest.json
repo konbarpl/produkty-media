@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T14:58:57.568529Z",
+  "sourcePage": "https://www.euro.com.pl/roboty-wieloczynnosciowe/lovio-home-chefclassic-lvstm04bk-2000w.bhtml",
+  "slug": "lovio-home-chefclassic-lvstm04bk",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "logo-lovio-home-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/195504271385/5983eb2bbe1a175f602145bd9911203/lovio-home-chefclassic-lvstm04bk-2000w,195504271385_5.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 230967,
+      "sha256": "ddb9cb0d14978eb10c0996b583a11dbfdb999d7e87a7927ba47b0c4f5fcc83b1"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/195504271385/a0312268e011c8d964249a42c3365cd2/lovio-home-chefclassic-lvstm04bk-2000w,195504271385_5.jpg",
+      "width": 1600,
+      "height": 1383,
+      "bytes": 175024,
+      "sha256": "7351c6fa529b7ca773ee2198f3b599746c3b4724d18877d744955231e6855586"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/195504271385/2e9f4a2490a60a2e5d00c768830af02f/lovio-home-chefclassic-lvstm04bk-2000w,195504271385_5.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 349108,
+      "sha256": "d5a9dbf22c2d12e96a5df8ff30f6914c4b5ac62c0d9603c8b66df4089f1e9656"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://lovio-home.com/wp-content/uploads/2026/11/lovio-chefclassic-lvstm04bk-kuchnia.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 148658,
+      "sha256": "0929898d47256fecfbab5f0e5168378a02a3ea90c67071678063339863e3a3c0",
+      "note": "przeskalowane z 445x445 (LANCZOS) — karta producenta ma tylko taki rozmiar"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://lovio-home.com/wp-content/uploads/2026/11/lovio-chefclassic-lvstm04bk-misa.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 166974,
+      "sha256": "e72da051e28652ce8e6cc9b3bd611b6f18807c4c99da09525bea0e3cd2fef155",
+      "note": "przeskalowane z 445x445 (LANCZOS) — karta producenta ma tylko taki rozmiar"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://lovio-home.com/wp-content/uploads/2026/11/lovio-chefclassic-lvstm04bk-silnik.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 141489,
+      "sha256": "0e95014783de499ecd30bc70d7c3d62f1f115063aaf43f345dd8c58787d54135",
+      "note": "przeskalowane z 445x445 (LANCZOS) — karta producenta ma tylko taki rozmiar"
+    },
+    {
+      "file": "logo-lovio-home-plotno.jpg",
+      "kind": "logo",
+      "order": 7,
+      "sourceUrl": "kopia produkty-media/lovio-home-chefclassic-lvstm04cr/logo-lovio-home-plotno.jpg (źródło: https://lovio-home.com/wp-content/themes/Lovio-home/img/footer-logo.png → logo_plotno.py --napraw 1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15723,
+      "sha256": "f7911d4630dfc7481637b4297e366fa1832eff7a65faa15d2a5d4e0082cf22af",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "01–03 = zdjęcia karty Euro LVSTM04BK (pobrał dyrygent 28.11, 1600 px; 01 packshot z misą, pokrywą i trzema końcówkami, 02 packshot, 03 lifestyle kuchnia z oznaczeniem Euro „AI” w lewym górnym rogu — jak u CR). 04–06 = lifestyle z karty producenta https://lovio-home.com/mikser-planetarny-lovio-chefclassic-czarny-lvstm04bk/ (nazwy plików lovio-chefclassic-lvstm04bk-kuchnia/misa/silnik; oryginał 445 px, przeskalowane do 1000 px). Pozostałe 2 zdjęcia karty producenta (czarny, koncowki) = te same ujęcia co Euro 02/01 w niższej rozdzielczości — pominięte. Kontaktówka: _tmp/lovio-home-chefclassic-lvstm04bk/kontaktowka.jpg — wszędzie czarny korpus z chromowanymi detalami i napisem lovio. Logo Lovio Home na końcu."
+}
