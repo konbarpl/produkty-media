@@ -1,0 +1,40 @@
+{
+  "slug": "ninja-max-pro-af180eusd",
+  "sourceUrl": "https://www.amazon.pl/dp/B0GSS73FLQ",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/611OJrNueAL._AC_SL1500_.jpg",
+      "sourcePage": "https://www.amazon.pl/dp/B0GSS73FLQ",
+      "originalFile": "originals/ninja-max-pro-af180eusd/01.jpg",
+      "originalSha256": "248e999358215e99d8c1aca2124b124dadfb00b5da5e20436cd9c3e2d8ca295a",
+      "width": 1311,
+      "height": 1500,
+      "bytes": 126236,
+      "sha256": "b5767e23a0014c8121f6b714df85f07ef9c2e340dcb4ef0e55a730c755c3a7e5"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 2,
+      "sourceUrl": "C:\\Users\\konra\\Documents\\claude code\\dropshipping\\materiały\\logo\\ninja.jpg",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.3,
+      "bytes": 17273,
+      "sha256": "10ac4f1c8ce2c55f46cd1c491b06fa3330cc186adcd7961df1a73c2337023f3a"
+    }
+  ],
+  "excluded": "Amazon02–12 to reklama marki, inne urządzenia albo duplikat o niskiej rozdzielczości. Pozostaje dokładny wariant AF180EUSD obraz01.",
+  "visualVerification": {
+    "status": "PASS",
+    "date": "2026-11-28",
+    "method": "Ogląd kontaktówek, zgodność modelu i koloru; białe tło zdjęcia1; brak twierdzeń o gwarancji w wybranych mediach."
+  }
+}
