@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T14:52:50.920959Z",
+  "sourcePage": "https://www.euro.com.pl/roboty-wieloczynnosciowe/lovio-home-chefclassic-lvstm04cr-2000w.bhtml",
+  "slug": "lovio-home-chefclassic-lvstm04cr",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "logo-lovio-home-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/7/195504273113/706cbdc33c9aba1690adc4bf0192e8db/lovio-home-chefclassic-lvstm04cr-2000w,195504273113_5.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 215375,
+      "sha256": "3a1db52868cd575b8db7c5e1c6493dbec1aa2a0dc00a38d41eb949449c69c6ab"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/7/195504273113/62658e2e0b39fc82c2ec02d0cc46f8a9/lovio-home-chefclassic-lvstm04cr-2000w,195504273113_5.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 181903,
+      "sha256": "83b55f24818e0eada0c2b68ab44b1cd6e71844cac37baf7801590ca7b2cfc746"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/7/195504273113/56fc31239871fe5c326129ea5e569342/lovio-home-chefclassic-lvstm04cr-2000w,195504273113_5.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 348766,
+      "sha256": "57483abf5cde1adba2486b7ede50d2a79397216858f08babf9519366cd800d37"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://lovio-home.com/wp-content/uploads/2026/11/lovio-chefclassic-lvstm04cr-misa-z-ciastem.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 120800,
+      "sha256": "e47e0de46a277d5e79c08e52d2530e7fb06e10ac746e019e4c0bf74be2463524",
+      "note": "przeskalowane z 445x445 (LANCZOS) — karta producenta ma tylko taki rozmiar"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://lovio-home.com/wp-content/uploads/2026/11/lovio-chefclassic-lvstm04cr-pieczenie.webp",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 152950,
+      "sha256": "60e587544f0685ca5b6423ce4ae2bf9da972d18c40a89db9f99ded4d12b70148",
+      "note": "przeskalowane z 445x445 (LANCZOS) — karta producenta ma tylko taki rozmiar"
+    },
+    {
+      "file": "logo-lovio-home-plotno.jpg",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "https://lovio-home.com/wp-content/themes/Lovio-home/img/footer-logo.png → logo_plotno.py --napraw (1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15723,
+      "sha256": "f7911d4630dfc7481637b4297e366fa1832eff7a65faa15d2a5d4e0082cf22af",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "01–03 = zdjęcia karty Euro LVSTM04CR (pobrał dyrygent 28.11, 1600 px; 01 packshot z misą, pokrywą i trzema końcówkami). 04–05 = lifestyle z karty producenta https://lovio-home.com/mikser-planetarny-lovio-chefclassic-kremowy-lvstm04cr/ (nazwy plików lovio-chefclassic-lvstm04cr-*; oryginał 445 px, przeskalowane do 1000 px). Pozostałe 3 zdjęcia karty producenta (produkt, wyposazenie, konstrukcja-retro) = te same ujęcia co Euro 02/01/03 w niższej rozdzielczości — pominięte. Kontaktówka: _tmp/lovio-home-chefclassic-lvstm04cr/kontaktowka.jpg — wszędzie kremowy robot z napisem lovio. Logo Lovio Home na końcu."
+}
