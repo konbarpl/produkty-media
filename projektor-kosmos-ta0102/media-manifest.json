@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T20:19:11.609Z",
+  "sourcePage": "https://jokomisiada.pl/product-pol-19902-Kosmiczny-projektor-rzutnik-do-wyswietlania-rysowania-TA0102.html",
+  "slug": "projektor-kosmos-ta0102",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "logo-jokomisiada-plotno.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://jokomisiada.pl/hpeciai/85b207c7398868552b72db7df3f41bb6/pol_pl_Regulowany-Projektor-Rzutnik-KOSMOS-wyswietlanie-rysowanie-TA0102-19902_1.jpg",
+      "width": 750,
+      "bytes": 219648,
+      "sha256": "3d5a29941a3b13ba83345f3200422ac1bc2d700e7af8116dbb6a393b5d1047a4"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://jokomisiada.pl/hpeciai/eecbce0cb79cd10cb6f87be6564c0245/pol_pl_Regulowany-Projektor-Rzutnik-KOSMOS-wyswietlanie-rysowanie-TA0102-19902_2.jpg",
+      "width": 1000,
+      "bytes": 89395,
+      "sha256": "bed7a7b30809cfcbf5f909948bc7349567e9dbee7476dd47b74f347519c9f044"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://jokomisiada.pl/hpeciai/adb2c7f04bc125e69d824128c5fc4c64/pol_pl_Regulowany-Projektor-Rzutnik-KOSMOS-wyswietlanie-rysowanie-TA0102-19902_3.jpg",
+      "width": 1000,
+      "bytes": 106125,
+      "sha256": "fcf8c616da9ff9f0662a1b5b6136ceb5a53a2a5cda9a7572c4d3a9edb49a1bdf"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://jokomisiada.pl/hpeciai/05a8680322f994d5e032b13f1a35d962/pol_pl_Regulowany-Projektor-Rzutnik-KOSMOS-wyswietlanie-rysowanie-TA0102-19902_4.jpg",
+      "width": 1000,
+      "bytes": 91312,
+      "sha256": "c9f5013f1835c45de49c7433d9eb35b9fb37e023cf7d426c1b89456574c650fe"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://jokomisiada.pl/hpeciai/8a0caa47a03989a26d8a9d0f435fb9b0/pol_pl_Regulowany-Projektor-Rzutnik-KOSMOS-wyswietlanie-rysowanie-TA0102-19902_5.jpg",
+      "width": 1000,
+      "bytes": 93801,
+      "sha256": "725179d29492e75d62dfe06269d4484970e13ed225fcc6b71ae8dc397a588510"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://jokomisiada.pl/hpeciai/d5e03e9164d4db299841f5a43dfb1859/pol_pl_Regulowany-Projektor-Rzutnik-KOSMOS-wyswietlanie-rysowanie-TA0102-19902_6.jpg",
+      "width": 1000,
+      "bytes": 269448,
+      "sha256": "789af9d5c5ce59301344a399beee7364ffcd66f50091c6750af40231e7529eb2"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://jokomisiada.pl/hpeciai/0d028b59b59e9e0f227de4bddf727b5a/pol_pl_Regulowany-Projektor-Rzutnik-KOSMOS-wyswietlanie-rysowanie-TA0102-19902_7.jpg",
+      "width": 1000,
+      "bytes": 127386,
+      "sha256": "dbcf43698662622044e328f070a7d26fb440dfbec1427596fc7b62a313e1b7f9"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://jokomisiada.pl/hpeciai/8107d56822b58b42415482618bef2d4d/pol_pl_Regulowany-Projektor-Rzutnik-KOSMOS-wyswietlanie-rysowanie-TA0102-19902_8.jpg",
+      "width": 1000,
+      "bytes": 123976,
+      "sha256": "847d0974ce2411bedfc0ca4bb54667281d256de7106413cf5ba5c79d6883297e"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://jokomisiada.pl/hpeciai/912b0e6d42e410c66d59b397bf1db914/pol_pl_Regulowany-Projektor-Rzutnik-KOSMOS-wyswietlanie-rysowanie-TA0102-19902_9.jpg",
+      "width": 1000,
+      "bytes": 176693,
+      "sha256": "9c384f4074b4029e9019d984dbb8147144c991bd49a99d63e2e177c34a98059e"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://jokomisiada.pl/hpeciai/7d42ae0bdec049c9c346aad95598fb7d/pol_pl_Regulowany-Projektor-Rzutnik-KOSMOS-wyswietlanie-rysowanie-TA0102-19902_10.jpg",
+      "width": 1000,
+      "bytes": 126175,
+      "sha256": "7ef003866adb3bf38d6ebabe04d4bce0fe42a1173563e7cf85677b75dd88a3aa"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://jokomisiada.pl/hpeciai/32c89f10d1faae48a5262d0d62a27a2f/pol_pl_Regulowany-Projektor-Rzutnik-KOSMOS-wyswietlanie-rysowanie-TA0102-19902_11.jpg",
+      "width": 1000,
+      "bytes": 257048,
+      "sha256": "7d492a3c7c153cb56cccdd93d2ab3bae6630bddb5375c74ae2d8f692ed4cd6aa"
+    },
+    {
+      "file": "logo-jokomisiada-plotno.png",
+      "kind": "logo",
+      "order": 12,
+      "sourceUrl": "https://jokomisiada.pl/data/gfx/mask/pol/logo_1_big.png",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.3,
+      "bytes": 36064,
+      "sha256": "84d0f9142bccdb4a98cb070f6124529b896f83024b6ac9e8d7ed6961a3dea57c"
+    }
+  ],
+  "dropped": 0,
+  "visualVerification": {
+    "checkedAt": "2026-11-28T20:22:39.259Z",
+    "evidence": "claude\\erli-research\\_tmp\\t106-2026-11-28\\ta0102\\contact.jpg",
+    "result": "11/11 zdjęć przedstawia ten sam zestaw. Pierwsze: pełny zestaw na białym tle. Logo na końcu."
+  }
+}
