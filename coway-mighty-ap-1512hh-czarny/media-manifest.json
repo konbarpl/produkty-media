@@ -1,0 +1,111 @@
+{
+  "slug": "coway-mighty-ap-1512hh-czarny",
+  "sourceUrl": "https://www.amazon.pl/dp/B071SLZRRV",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-09.jpg",
+    "logo-coway-plotno.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61RS6JKL0bL._AC_SL1500_.jpg",
+      "sourceAsin": "B071SLZRRV",
+      "width": 1254,
+      "height": 1500,
+      "bytes": 95801,
+      "sha256": "aed4bdcfa6cca141a6692ee45e536d1ab4485d83d0427d935c1b93f4599c0098"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71aaRlzlgUL._AC_SL1500_.jpg",
+      "sourceAsin": "B071SLZRRV",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 184111,
+      "sha256": "41afca9b5e7321083adba777cb4faef8fdaf9e6ea5d894928519fb8ba114191d"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81ikaOrilWL._AC_SL1500_.jpg",
+      "sourceAsin": "B071SLZRRV",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 215483,
+      "sha256": "943ec70e6cf69ecea57182fdb26973002bdb4e554f3574ff926325ba87475b1d"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81h-XQnGQsL._AC_SL1500_.jpg",
+      "sourceAsin": "B071SLZRRV",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 199288,
+      "sha256": "c6a1f9007212f6df8b04d612a370b0dc4ce6189c7e36ed33174dff45cfbda124"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://m.media-amazon.com/images/I/816PEGlC7nL._AC_SL1500_.jpg",
+      "sourceAsin": "B071SLZRRV",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 201760,
+      "sha256": "67b336febce15fa6de033139b54bc11ed9bd748ab219de12a94373d0e889aa26"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81nVTT7qS5L._AC_SL1500_.jpg",
+      "sourceAsin": "B071SLZRRV",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 207668,
+      "sha256": "203a569b073dbfbfdaf65b57483ba465ddff49858ba8d3ecec5bf95bbeb625e0"
+    },
+    {
+      "file": "logo-coway-plotno.png",
+      "kind": "logo",
+      "order": 7,
+      "sourceUrl": "https://coway.se/wp-content/uploads/2023/03/coway-new-logo-2020.webp",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.3,
+      "bytes": 26701,
+      "sha256": "8b4dbdd5692ce2b87da6db2cd32d14b18783cee912ba470f96e1da137e83a7f1"
+    }
+  ],
+  "excluded": [
+    {
+      "file": "produkt-03.jpg",
+      "reason": "Niepoprawny tekst maszynowy na ilustracji."
+    },
+    {
+      "file": "produkt-04.jpg",
+      "reason": "Deklaracje o bakteriach i zarazkach."
+    },
+    {
+      "file": "produkt-08.jpg",
+      "reason": "Dwa kolory produktu; oferta dotyczy czarnego."
+    }
+  ],
+  "visualVerification": {
+    "checkedAt": "2026-11-28T20:50:15.915137+00:00",
+    "evidence": "claude\\erli-research\\_tmp\\t106-2026-11-28\\coway\\coway-mighty-ap-1512hh-czarny-contact.jpg",
+    "result": "PASS: wybrane zdjęcia poprawnego modelu i koloru; pierwsze pełny produkt na białym tle; logo na końcu; obrazów nie retuszowano."
+  }
+}
