@@ -11,7 +11,6 @@
     "produkt-05.jpg",
     "produkt-06.jpg",
     "produkt-07.jpg",
-    "produkt-08.jpg",
     "produkt-09.jpg",
     "opis-01.jpg",
     "opis-02.jpg",
@@ -23,7 +22,6 @@
     "opis-08.jpg",
     "opis-09.jpg",
     "opis-10.jpg",
-    "opis-11.jpg",
     "logo-xiaomi-plotno-v2.jpg"
   ],
   "files": [
@@ -98,19 +96,9 @@
       "sha256": "ad665f4973b74859d22273028ff83f82c7e61a0ad99b9ca9988cb73f851a5f01"
     },
     {
-      "file": "produkt-08.jpg",
-      "kind": "product",
-      "order": 8,
-      "sourceUrl": "https://f00.esfr.pl/foto/4/195420825329/13c158375e3ae4a0f39039c835f6c57/xiaomi-robot-vacuum-6,195420825329_5.jpg",
-      "width": 1600,
-      "height": 900,
-      "bytes": 151100,
-      "sha256": "cccc73107679fd2cb31dc68113e1f1756aedd893806bdaf664ad7391736e1585"
-    },
-    {
       "file": "produkt-09.jpg",
       "kind": "product",
-      "order": 9,
+      "order": 8,
       "sourceUrl": "https://f00.esfr.pl/foto/4/195420825329/d45ce645ec03130ea5ba96be58cf67ab/xiaomi-robot-vacuum-6,195420825329_5.jpg",
       "width": 1600,
       "height": 1600,
@@ -120,7 +108,7 @@
     {
       "file": "opis-01.jpg",
       "kind": "description",
-      "order": 10,
+      "order": 9,
       "sourceUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/pc1_name_bg.jpg",
       "width": 1600,
       "height": 844,
@@ -130,7 +118,7 @@
     {
       "file": "opis-02.jpg",
       "kind": "description",
-      "order": 11,
+      "order": 10,
       "sourceUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/icon-screen02-2.png",
       "width": 886,
       "height": 897,
@@ -140,7 +128,7 @@
     {
       "file": "opis-03.jpg",
       "kind": "description",
-      "order": 12,
+      "order": 11,
       "sourceUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/icon-screen02-1.png",
       "width": 887,
       "height": 896,
@@ -150,7 +138,7 @@
     {
       "file": "opis-04.jpg",
       "kind": "description",
-      "order": 13,
+      "order": 12,
       "sourceUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/icon-screen02-5.png",
       "width": 887,
       "height": 896,
@@ -160,7 +148,7 @@
     {
       "file": "opis-05.jpg",
       "kind": "description",
-      "order": 14,
+      "order": 13,
       "sourceUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/pc2_climbing_pic.png",
       "width": 885,
       "height": 898,
@@ -170,7 +158,7 @@
     {
       "file": "opis-06.jpg",
       "kind": "description",
-      "order": 15,
+      "order": 14,
       "sourceUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/bg-screen09.png",
       "width": 1600,
       "height": 1094,
@@ -180,7 +168,7 @@
     {
       "file": "opis-07.jpg",
       "kind": "description",
-      "order": 16,
+      "order": 15,
       "sourceUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/bg-screen12.png",
       "width": 1600,
       "height": 798,
@@ -190,7 +178,7 @@
     {
       "file": "opis-08.jpg",
       "kind": "description",
-      "order": 17,
+      "order": 16,
       "sourceUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/bg-screen04.png",
       "width": 1600,
       "height": 825,
@@ -200,7 +188,7 @@
     {
       "file": "opis-09.jpg",
       "kind": "description",
-      "order": 18,
+      "order": 17,
       "sourceUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/icon-screen02-6.png",
       "width": 887,
       "height": 1232,
@@ -210,7 +198,7 @@
     {
       "file": "opis-10.jpg",
       "kind": "description",
-      "order": 19,
+      "order": 18,
       "sourceUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/bg-screen15.png",
       "width": 1600,
       "height": 675,
@@ -218,19 +206,9 @@
       "sha256": "91eafffd73b9faecca5f329e59bc367576cc27ab28cfda48f35d7c19f283e361"
     },
     {
-      "file": "opis-11.jpg",
-      "kind": "description",
-      "order": 20,
-      "sourceUrl": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/icon-screen06-2.png",
-      "width": 883,
-      "height": 972,
-      "bytes": 32522,
-      "sha256": "0ee72dd6bbf71da99235254c897f9102488330516396535f0663c72f905df17b"
-    },
-    {
       "file": "logo-xiaomi-plotno-v2.jpg",
       "kind": "logo",
-      "order": 21,
+      "order": 19,
       "sourceUrl": "kopia z repo mediow: xiaomi-robot-vacuum-6-max/logo-xiaomi-plotno-v2.jpg",
       "note": "logo marki na koniec galerii",
       "width": 1200,
@@ -240,5 +218,16 @@
       "inkRatio": 0.301
     }
   ],
-  "dropped": []
+  "dropped": [
+    {
+      "source": "https://f00.esfr.pl/foto/4/195420825329/13c158375e3ae4a0f39039c835f6c57/xiaomi-robot-vacuum-6,195420825329_5.jpg",
+      "file": "produkt-08.jpg",
+      "reason": "zdjecie samego komponentu (szczotka) — drobnica, poza galeria (gotchas: komponenty pomijamy); plik zostaje w repo"
+    },
+    {
+      "source": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-robot-vacuum-6/pc/icon-screen06-2.png",
+      "file": "opis-11.jpg",
+      "reason": "zdjecie samego komponentu (szczotka) — drobnica, poza galeria (gotchas: komponenty pomijamy); plik zostaje w repo"
+    }
+  ]
 }
