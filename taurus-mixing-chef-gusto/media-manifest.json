@@ -11,7 +11,8 @@
     "produkt-05.jpg",
     "produkt-06.jpg",
     "produkt-07.jpg",
-    "produkt-08.jpg"
+    "produkt-08.jpg",
+    "logo-taurus-plotno.jpg"
   ],
   "files": [
     {
@@ -93,7 +94,18 @@
       "height": 823,
       "bytes": 102237,
       "sha256": "efcd1581eebfcd583bf93546c206b88808ff223d373e3f0766c0c26f23a7d5f2"
+    },
+    {
+      "file": "logo-taurus-plotno.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "https://taurus-home.com/cdn/shop/files/LOGO_TAURUS_VECTOR_1.svg (naglowek taurus-home.com) -> logo_taurus_1600.png -> logo_plotno.py --napraw (1200x300, znak 30%)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 12597,
+      "sha256": "75a92af3856999aa1ff525a5cec8a3042948cbf2c191ec14fd8cf40d8162e1e6",
+      "inkRatio": 0.3
     }
   ],
-  "note": "Zdjęcia z karty Euro Mixing Chef Gusto (pobrał dyrygent 28.11 do _tmp/taurus-mixing-chef-gusto/euro/img, 823 px; nazwy źródłowe taurus-mixing-chef-gusto,197520245089). Karta producenta taurus-home.com = 403 (28.11). Kontaktówka: _tmp/taurus-mixing-chef-gusto/kontaktowka.jpg — na wszystkich zdjęciach ten sam miętowo-niebieski robot, napis „taurus MIXING CHEF GUSTO” na korpusie (zdjęcie 5). Logo Taurus: brak w repo, materiały/logo i Wikimedia Commons (tam tylko Taurus Armas — inna firma) → bez logo, GAPS."
+  "note": "Zdjęcia z karty Euro Mixing Chef Gusto (pobrał dyrygent 28.11 do _tmp/taurus-mixing-chef-gusto/euro/img, 823 px; nazwy źródłowe taurus-mixing-chef-gusto,197520245089). Karta producenta taurus-home.com = 403 (28.11). Kontaktówka: _tmp/taurus-mixing-chef-gusto/kontaktowka.jpg — na wszystkich zdjęciach ten sam miętowo-niebieski robot, napis „taurus MIXING CHEF GUSTO” na korpusie (zdjęcie 5). Logo Taurus (28.11, poprawka ETAPU 1): oficjalny SVG z nagłówka taurus-home.com → płótno 1200x300 logo_plotno.py, na końcu galerii."
 }
