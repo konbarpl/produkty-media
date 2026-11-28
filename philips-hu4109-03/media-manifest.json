@@ -1,0 +1,108 @@
+{
+  "slug": "philips-hu4109-03",
+  "sourceUrl": "https://www.amazon.pl/dp/B0GXX7WY5Q",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/I/513Hq2QOexL._AC_SL1000_.jpg",
+      "width": 735,
+      "height": 815,
+      "bytes": 36296,
+      "sha256": "2cb88237c7521aafbd877d08a36a4fe797a5f9e4ec0c23488b020e0fdfd4d6c8",
+      "pixelSha256": "be1c0b5f7897a2ebf26d7cdb4d2796abb75262d2c280cdc59f2c1cfe9647ce4c",
+      "sourceAsin": "B0GXX7WY5Q"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/51pXcjL9O6L._AC_SL1000_.jpg",
+      "width": 684,
+      "height": 829,
+      "bytes": 33952,
+      "sha256": "abbd81ee5120ebbd3f7ac04697101f11b7d71493ea6dc6b69de4796279a6f3eb",
+      "pixelSha256": "a7c2c0b2cebe8fa9b67a9725438628bafe5419a0c6899297ad06c84a3f14225d",
+      "sourceAsin": "B0GXX7WY5Q"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61r7pxENwKL._AC_SL1000_.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 90259,
+      "sha256": "ab4af493bec70f3d6f9a061da0e8ccb9422241271e3344855660da827da2418a",
+      "pixelSha256": "6d8994babe8989d67f1c7d52e9424a2eaea319d36acb54d11b51fc1330c1324d",
+      "sourceAsin": "B0GXX7WY5Q"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61Bx4fgu8yL._AC_SL1000_.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 70012,
+      "sha256": "a93e0da0b996b4f91305dba234587ceb875e5d169cca488167995bb4c7cda9fa",
+      "pixelSha256": "e600b966cbbf8e532e4c0962195bc31e5ccbe3febe521156acd5bb815be96fff",
+      "sourceAsin": "B0GXX7WY5Q"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://m.media-amazon.com/images/I/51zjYibI67L._AC_SL1000_.jpg",
+      "width": 769,
+      "height": 842,
+      "bytes": 52769,
+      "sha256": "efb11850e832fb92cc7f0f31441a8a846adde6e27a816f843f89223095801689",
+      "pixelSha256": "dbcfce1ca80325e79f34608eab94bee3cb4c31fb0dd8d9146238823ee4bf3f20",
+      "sourceAsin": "B0GXX7WY5Q"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "C:\\Users\\konra\\Documents\\claude code\\dropshipping\\materiały\\logo\\philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "pixelSha256": "1d5888ba13c7053dad52777e2a73d2a69976496731bb14f34a0bc35f6cc636d5",
+      "inkRatio": 0.3
+    }
+  ],
+  "excluded": [
+    {
+      "file": "produkt-03.jpg",
+      "reason": "Deklaracje zdrowotne."
+    },
+    {
+      "file": "produkt-04.jpg",
+      "reason": "Czas pracy 21 h bez jednoznacznego trybu."
+    },
+    {
+      "file": "produkt-05.jpg",
+      "reason": "Deklaracje o bakteriach."
+    }
+  ],
+  "visualVerification": {
+    "checkedAt": "2026-11-28T21:11:19.368892+00:00",
+    "evidence": [
+      "claude\\erli-research\\_tmp\\t106-2026-11-28\\philips-hu\\philips-hu4109-03-contact.jpg"
+    ],
+    "result": "PASS: prawidłowy model i kolor; pełny produkt w pierwszym ujęciu; logo na końcu. Wybrane obrazy obejrzano; bez retuszu i bez deklaracji zdrowotnych.",
+    "duplicatePixels": false
+  }
+}
