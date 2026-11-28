@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T14:47:14.661210Z",
+  "sourcePage": "https://www.euro.com.pl/roboty-wieloczynnosciowe/concept-rm6000.bhtml",
+  "slug": "concept-rm6000",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "logo-concept-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/197708893033/f05cab06cd41e2bc1ce61c6107b23a0a/concept-rm6000,197708893033_5.jpg",
+      "width": 790,
+      "height": 600,
+      "bytes": 78985,
+      "sha256": "1b99cdacf948943298f90c6ec41ed06c463337225f619c9f948d9f643ad75bc6"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/197708893033/702fc65766aae1010a6b2fd550892b7d/concept-rm6000,197708893033_5.jpg",
+      "width": 1200,
+      "height": 1361,
+      "bytes": 152649,
+      "sha256": "45a15a1f2fdc31fafba68ee55c9e6dbd958ce7bf735868ce23b17adb9597b998"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/197708893033/f7824a05ab9ccc333cba3fdae18bef74/concept-rm6000,197708893033_5.jpg",
+      "width": 1200,
+      "height": 1367,
+      "bytes": 160491,
+      "sha256": "367a22bdf48b62709ed9677f7a7d0e595c4b54e807433a3418ac95a943aa9109"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/197708893033/4b837adf1885cc1d61f818201b3c7edf/concept-rm6000,197708893033_5.jpg",
+      "width": 1087,
+      "height": 1200,
+      "bytes": 117608,
+      "sha256": "56f5d1e30e322f64a8b00ae50e75e94b7640a6de52dcd55c13d0653808750611"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "detail",
+      "order": 5,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/197708893033/d4c0eb082ca4f79d199232d46313a954/concept-rm6000,197708893033_5.jpg",
+      "width": 889,
+      "height": 1200,
+      "bytes": 103741,
+      "sha256": "f1fd9a7dcba16821348d02d1d1abf8cc893c2d5c5d7a66fafed9b73c9f47a11e"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "detail",
+      "order": 6,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/197708893033/7c2d287999e21a38acf8d49a0c96803/concept-rm6000,197708893033_5.jpg",
+      "width": 1200,
+      "height": 1369,
+      "bytes": 148510,
+      "sha256": "9c3ff09ce29765124b631a74b825b44488c50829c2eeab28ac7bf7c5e492313a"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "detail",
+      "order": 7,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/197708893033/9741aa634594bb67b3788f4047867504/concept-rm6000,197708893033_5.jpg",
+      "width": 1200,
+      "height": 1357,
+      "bytes": 155108,
+      "sha256": "bfe03830448c012c8851e62d1c8e1d4c502aa569bda524e9e4bb03b010840942"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/197708893033/51886542f369f07d985d4e722c4b56b2/concept-rm6000,197708893033_5.jpg",
+      "width": 1200,
+      "height": 1014,
+      "bytes": 118441,
+      "sha256": "7324fdc9dca2f3d3cddf3e6a981bfae4b1e24d12b13318cf42072aa7e200a441"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "detail",
+      "order": 9,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/197708893033/48a33b1f44790d0606ab93e0ca7c30b3/concept-rm6000,197708893033_5.jpg",
+      "width": 886,
+      "height": 1200,
+      "bytes": 126097,
+      "sha256": "60cee757d3d47e94f01f5650fb7ff40c980f52afd81ab7f1c59bcf45a6dab843"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "detail",
+      "order": 10,
+      "sourceUrl": "https://f00.esfr.pl/foto/9/197708893033/1331ecc9699654cdb5b1b2c1844ec91f/concept-rm6000,197708893033_5.jpg",
+      "width": 1200,
+      "height": 689,
+      "bytes": 65113,
+      "sha256": "c184886665ad6a023f155cee437f484947cc473d42a92e3c1cffc7471a685f83"
+    },
+    {
+      "file": "logo-concept-plotno.jpg",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jind%C5%99ich_Valenta_-_Concept.png → wycięty znak „concept” → logo_plotno.py --napraw (1200x300, znak 30%)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15360,
+      "sha256": "56ce6332aa93b2a10108e2e74f311f1da6035e4ab0f6beb67358f332742a9ba5",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "Zdjęcia z karty Euro RM6000 (pobrał dyrygent 28.11 do _tmp/concept-rm6000/euro/img; nazwy źródłowe concept-rm6000,197708893033). Karta producenta concept.cz = 404 (28.11). Kontaktówka: _tmp/concept-rm6000/kontaktowka.jpg — na wszystkich zdjęciach ten sam robot Concept z napisem DOUGH EXPERT, grafitowy korpus ze srebrną głowicą. Logo Concept na końcu."
+}
