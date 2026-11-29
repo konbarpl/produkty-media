@@ -1,0 +1,124 @@
+{
+  "slug": "mova-p70-pro-ultra",
+  "sourceUrl": "https://www.amazon.pl/dp/B0GVV2SRGV",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-mova-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://de.mova.tech/cdn/shop/files/p70pu-prodoct-black-03.png?width=2000",
+      "sourcePage": "https://de.mova.tech/products/p70-pro-ultra-saugroboter-schwarz",
+      "originalFile": "originals/mova-official/02.png",
+      "originalSha256": "8ccff967704aba20afabd6b974af9aedf72ad495f839be645317b337ac5e3761",
+      "width": 800,
+      "height": 800,
+      "bytes": 45945,
+      "sha256": "64eaecf469a62ef07b794377e70cbc854b2a611d018ef412e14be6a8bf776b5d"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://de.mova.tech/cdn/shop/files/p70pu-prodoct-black-01.png?width=2000",
+      "sourcePage": "https://de.mova.tech/products/p70-pro-ultra-saugroboter-schwarz",
+      "originalFile": "originals/mova-official/03.png",
+      "originalSha256": "548dc0fe18fdad55468885029b79d9a2df57c0b358b4c0e3dd6dac6dfad25b29",
+      "width": 800,
+      "height": 800,
+      "bytes": 63808,
+      "sha256": "991d122991bcc7f64c14f4cd48fbb17627993d1c9a79c3b43fa08ba9bf19c434"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://de.mova.tech/cdn/shop/files/p70pu-prodoct-black-02.png?width=2000",
+      "sourcePage": "https://de.mova.tech/products/p70-pro-ultra-saugroboter-schwarz",
+      "originalFile": "originals/mova-official/04.png",
+      "originalSha256": "c578d7eddf43c62b705caa22c29617991c04153c659b0abb3a78a110aae4fe45",
+      "width": 800,
+      "height": 800,
+      "bytes": 46975,
+      "sha256": "5dd9a5af4b3c35f5f0990099117c2363518b7720ad62c5e944a777620f388d5d"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://de.mova.tech/cdn/shop/files/p70pu-prodoct-black-04.png?width=2000",
+      "sourcePage": "https://de.mova.tech/products/p70-pro-ultra-saugroboter-schwarz",
+      "originalFile": "originals/mova-official/05.png",
+      "originalSha256": "c424dc05fed9de8c70a78a745c556619f719be15829e1f01d8e8ce1e0071e2ab",
+      "width": 800,
+      "height": 800,
+      "bytes": 50034,
+      "sha256": "b4c531e9c4ebb92ccf4ab389bf0aab9cb6fab075f4d980e159c4c375cf7934a5"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://de.mova.tech/cdn/shop/files/p70pu-prodoct-black-07.png?width=2000",
+      "sourcePage": "https://de.mova.tech/products/p70-pro-ultra-saugroboter-schwarz",
+      "originalFile": "originals/mova-official/06.png",
+      "originalSha256": "90bbd66aa799c975d9285268ca1f227cc1720f43898752f2788a731d1cf6500d",
+      "width": 800,
+      "height": 800,
+      "bytes": 48997,
+      "sha256": "7ed2563ed3367f6f868048880d3fdb6e1fe913d93dd9444a48a82a9c4a02dd64"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://de.mova.tech/cdn/shop/files/p70pu-prodoct-black-06.png?width=2000",
+      "sourcePage": "https://de.mova.tech/products/p70-pro-ultra-saugroboter-schwarz",
+      "originalFile": "originals/mova-official/07.png",
+      "originalSha256": "956786d356d453f70461f0cff4409d004af2674384cf38602525048b3b847cb2",
+      "width": 800,
+      "height": 800,
+      "bytes": 42137,
+      "sha256": "8a83761cdfe3b38f097abece826302dc0a75dfa6011c4b1caec7fb259a53de1e"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://de.mova.tech/cdn/shop/files/p70pu-prodoct-black-05.png?width=2000",
+      "sourcePage": "https://de.mova.tech/products/p70-pro-ultra-saugroboter-schwarz",
+      "originalFile": "originals/mova-official/08.png",
+      "originalSha256": "4e2c7d9fd9ee6f1a9d8fcbc8b130223c4cf4450b651db74e25a448364feaff82",
+      "width": 800,
+      "height": 800,
+      "bytes": 145395,
+      "sha256": "e8049fae4d887fc4006f710cb568131d62af145e8ba843a32fdf3fb361d8803c"
+    },
+    {
+      "file": "logo-mova-plotno.jpg",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "C:\\Users\\konra\\Documents\\claude code\\dropshipping\\materiały\\logo\\mova LOGO.jpg",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.3,
+      "bytes": 15207,
+      "sha256": "55e4c069eaad2971d22992f6299328e9db00c71e7c6649f826fa3d8bf71cda86"
+    }
+  ],
+  "excluded": "Cała galeria Amazon: packshot z gwarancją, reklamy sezonowe i inne modele; oficjalny obraz01 również ma nadruk gwarancji. Wybrano czarne P70 oficjalne02–08.",
+  "visualVerification": {
+    "status": "PASS",
+    "date": "2026-11-28",
+    "method": "Ogląd kontaktówek, zgodność modelu i koloru; białe tło zdjęcia1; brak twierdzeń o gwarancji w wybranych mediach."
+  }
+}
