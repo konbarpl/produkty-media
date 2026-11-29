@@ -1,0 +1,134 @@
+{
+  "slug": "philips-ste1040-20",
+  "sourceUrl": "https://www.amazon.pl/dp/B0CYCLQJ44",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/I/41lorSemAZL._AC_SL1500_.jpg",
+      "width": 399,
+      "height": 1330,
+      "bytes": 22655,
+      "sha256": "26a3a51cee4af18f319614e6df6893ece689586f5a72717b1cbe969288fb110e",
+      "pixelSha256": "81633f34965918ef57a6ce96f66bdc9c72699075e57b255f091b631f936c70d2"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/41WpDhx6JVL._AC_.jpg",
+      "width": 700,
+      "height": 405,
+      "bytes": 23101,
+      "sha256": "9aa70156dbb7fbdee13d4a76f774abca0d26552b32b2d9fce3cab9ad2b91e906",
+      "pixelSha256": "662346202ba45c611e4f8e4c429673169ea6a0333d6383e2a36c9618713a591e"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71PebFEIYhL._AC_SL1500_.jpg",
+      "width": 1428,
+      "height": 1415,
+      "bytes": 186885,
+      "sha256": "43e4f862116d219a0b97b46bc9bdb33b06586ce92478942b9709924dfd35bce6",
+      "pixelSha256": "90fdb00669b6ad5395d42037b184880ba92a6bd5856ba07746d2e81a3b94fbe3"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61QSKW65KdL._AC_SL1500_.jpg",
+      "width": 1428,
+      "height": 1420,
+      "bytes": 90652,
+      "sha256": "beb712cc37dd02f49d5a2ef4e29ad003fa009c39863e9cc4494fb3a0ad6d87de",
+      "pixelSha256": "7a8addbf0a3aad5ba138362be03032a354d696d9c7a21c0f7780d306233b7daf"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71NjvnIiLbL._AC_SL1500_.jpg",
+      "width": 1428,
+      "height": 1403,
+      "bytes": 121980,
+      "sha256": "6939e754cba4634c232e4f701aef4729a32336c91489e994cb9ee001d07543ee",
+      "pixelSha256": "547587186b75a818b576712ecdeaafbf8c2726b65c56919ec9f6f4faa4b5f597"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61b4qE53G8L._AC_SL1500_.jpg",
+      "width": 1429,
+      "height": 1422,
+      "bytes": 100993,
+      "sha256": "2f2df48c3555086fd6ad2418e9b1d0b49762af15b4e942d3da9a01798deecd97",
+      "pixelSha256": "4ecc77eeabd1171ed0e86873ea9739d5351774de8221d372c03603e4c4fadae1"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://m.media-amazon.com/images/I/611Q9eQLy4L._AC_SL1500_.jpg",
+      "width": 1429,
+      "height": 1422,
+      "bytes": 119703,
+      "sha256": "7abbfb0adccbe83d75768f44d73f1b82cab8d7a0b7b2eec72db80156a58b2c12",
+      "pixelSha256": "fb9609acd266426203045fba1a206cd3e009ea8f145d68577d1d5da97501c2ed"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://m.media-amazon.com/images/I/41Fx-GZ+QPL._AC_SL1500_.jpg",
+      "width": 278,
+      "height": 1307,
+      "bytes": 18343,
+      "sha256": "e76bd0021131b3caf73655e86383f92b7aff1caae3ebd024030cb651b73b3381",
+      "pixelSha256": "bc3942d4b401df1fc6e6d7fa2f48d89f3523d4ecc0a0eb835a773298dffa2ec9"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "C:\\Users\\konra\\Documents\\claude code\\dropshipping\\materiały\\logo\\philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "pixelSha256": "1d5888ba13c7053dad52777e2a73d2a69976496731bb14f34a0bc35f6cc636d5",
+      "inkRatio": 0.3
+    }
+  ],
+  "excluded": [
+    {
+      "file": "produkt-07.jpg",
+      "reason": "Zakazane deklaracje o bakteriach i roztoczach."
+    },
+    {
+      "file": "produkt-10.jpg",
+      "reason": "Pominięto grafikę z zaokrąglonymi wymiarami i inną orientacją osi niż karta producenta; nie przypisywano osi na domysł."
+    }
+  ],
+  "visualVerification": {
+    "result": "PASS: wskazane obrazy przedstawiają właściwy zestaw, odrzucono nieodpowiednie grafiki; logo na końcu. Nie retuszowano zdjęć.",
+    "evidence": "claude\\erli-research\\_tmp\\t106-2026-11-28\\ste-za\\philips-ste1040-20-contact.jpg",
+    "checkedAt": "2026-11-28T21:32:04.987251+00:00",
+    "duplicatePixels": false,
+    "mainImage": "Oryginalny obraz produktu na białym tle."
+  }
+}
