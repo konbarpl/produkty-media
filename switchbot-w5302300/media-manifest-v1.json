@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-28T21:16:17.726934+00:00",
+  "slug": "switchbot-w5302300",
+  "sourcePage": "https://www.amazon.pl/dp/B0DG5QLWP6",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-07.jpg",
+    "logo-switchbot-plotno.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61g96yVYRQL._AC_SL1500_.jpg",
+      "sourceMhtml": "C:\\Users\\konra\\Downloads\\nowe nawilżacze i oczyszaczcze powietrza amazon\\SwitchBot Oczyszczacz powietrza do domu do 360 m², oczyszczacz powietrza HEPA z trybem dla zwierząt domowych, nadaje się do prania, aromaterapia, oświetlenie 10 RGB, oczyszcza zapac.mhtml",
+      "mhtmlImageIdConfirmed": true,
+      "width": 1364,
+      "height": 1500,
+      "bytes": 111404,
+      "sha256": "9065843ce6db2ca1fb11becfd635eae28970cfb2641c761adb1566a0ef941cd4",
+      "pixelSha256": "b8950200cd30a8f96af69eec61e2f8b8b288284abd593a44d7502b8995596b97"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71QyoZdJA5L._AC_SL1500_.jpg",
+      "sourceMhtml": "C:\\Users\\konra\\Downloads\\nowe nawilżacze i oczyszaczcze powietrza amazon\\SwitchBot Oczyszczacz powietrza do domu do 360 m², oczyszczacz powietrza HEPA z trybem dla zwierząt domowych, nadaje się do prania, aromaterapia, oświetlenie 10 RGB, oczyszcza zapac.mhtml",
+      "mhtmlImageIdConfirmed": true,
+      "width": 1233,
+      "height": 1500,
+      "bytes": 165829,
+      "sha256": "cc512f64fc2d11a76ada52e45525b1fb25272488c57c7e3d02ae2b9e89feb6e4",
+      "pixelSha256": "fe58f5ae237f338f0cadc5f2a78a437580bd14b1f923a749b827a93a8407990a"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71sGWNeLZkL._AC_SL1402_.jpg",
+      "sourceMhtml": "C:\\Users\\konra\\Downloads\\nowe nawilżacze i oczyszaczcze powietrza amazon\\SwitchBot Oczyszczacz powietrza do domu do 360 m², oczyszczacz powietrza HEPA z trybem dla zwierząt domowych, nadaje się do prania, aromaterapia, oświetlenie 10 RGB, oczyszcza zapac.mhtml",
+      "mhtmlImageIdConfirmed": true,
+      "width": 1122,
+      "height": 1402,
+      "bytes": 195981,
+      "sha256": "74e68337a462c178906d56f8308b26d0892037b5781bd017e930144cbf7c6d57",
+      "pixelSha256": "1afd60542ffcf2929b73e13147b07dd9389c0edadab8828e9a60a9ac8afd4f69"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71ZjwIhvk5L._AC_SL1500_.jpg",
+      "sourceMhtml": "C:\\Users\\konra\\Downloads\\nowe nawilżacze i oczyszaczcze powietrza amazon\\SwitchBot Oczyszczacz powietrza do domu do 360 m², oczyszczacz powietrza HEPA z trybem dla zwierząt domowych, nadaje się do prania, aromaterapia, oświetlenie 10 RGB, oczyszcza zapac.mhtml",
+      "mhtmlImageIdConfirmed": true,
+      "width": 1200,
+      "height": 1500,
+      "bytes": 107683,
+      "sha256": "d3852fd110dbd4d552ceb3b45f57f16441ea79edfdb850fd8391e662f57c998b",
+      "pixelSha256": "44392659389c25ffbdbc0362fede0251b642cd32b35095cd56c5f4d004e882bf"
+    },
+    {
+      "file": "logo-switchbot-plotno.png",
+      "kind": "logo",
+      "order": 5,
+      "sourceFile": "C:\\Users\\konra\\Documents\\claude code\\claude\\erli-research\\_tmp\\t106-2026-11-28\\philips-switchbot\\logo-switchbot-plotno.png",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.245,
+      "bytes": 7946,
+      "sha256": "63dc2007b4757fedcb080b5c0ce66a7389ec8fc772f1750977137d91dc762f64",
+      "sourceUrl": "C:\\Users\\konra\\Documents\\claude code\\claude\\erli-research\\_tmp\\t106-2026-11-28\\philips-switchbot\\logo-switchbot-plotno.png"
+    }
+  ],
+  "review": {
+    "contactSheet": "C:\\Users\\konra\\Documents\\claude code\\claude\\erli-research\\_tmp\\t106-2026-11-28\\philips-switchbot\\switchbot-w5302300-contact.jpg",
+    "mainImage": "Product on white background; phone demonstrates app and is not included.",
+    "excluded": "Unconfirmed images; biological-health claims; conflicting figures; unverified comparison claims."
+  }
+}
