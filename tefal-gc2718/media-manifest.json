@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T16:25:49.578Z",
+  "sourcePage": "https://www.amazon.pl/dp/B0D9WCWZRV",
+  "slug": "tefal-gc2718",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61-bb74l7LL._AC_SL1500_.jpg",
+      "width": 1500,
+      "bytes": 76702,
+      "sha256": "c1191ab0b57f6620daffa2d91e8391d859fc801a1742d56950d221afc9b55705"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61UbKT3t66L._AC_SL1500_.jpg",
+      "width": 1500,
+      "bytes": 75980,
+      "sha256": "7a5285a69243c0ea61cc3e3259642777a0d0f5a6d10f908bc39b37393b13857d"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/61s3Rr+vdCL._AC_SL1500_.jpg",
+      "width": 1356,
+      "bytes": 64090,
+      "sha256": "a138723d2c06820c94d71fd287869d61e23bfc9b7495348fb29a53cd553fd695"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/815LDaMlHCL._AC_SL1500_.jpg",
+      "width": 1500,
+      "bytes": 298757,
+      "sha256": "e47a17e60f87d711b4a53b3c07583694489137ddef648c14472706868357d33f"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81tgI-M-PYL._AC_SL1500_.jpg",
+      "width": 1500,
+      "bytes": 307290,
+      "sha256": "f8efd5ff00c757f60b6d6b40224500022c247ab7b8e4abd1b2a686df2a48de87"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81x2s71HocL._AC_SL1500_.jpg",
+      "width": 1500,
+      "bytes": 284241,
+      "sha256": "f83d6d0ae36b350de951fc0d71e1a72ce1ba9bdeace742013c78546c8e2e72df"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://m.media-amazon.com/images/I/71k4h8158IL._AC_SL1500_.jpg",
+      "width": 1500,
+      "bytes": 80338,
+      "sha256": "354970126f1f3ffd5782f21b54b23f05fc8d169512e892e11dadde1208a2040d"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "kopia z repo mediow: tefal-x-clean-7-pro-gf5846/logo-tefal-plotno-v2.png (plotno 1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ],
+  "dropped": 0
+}
