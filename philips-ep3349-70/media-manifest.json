@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/EP3349_70.assets",
+  "slug": "philips-ep3349-70",
+  "kod": "EP3349/70",
+  "ean": "5906063216318",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_daf77b25_3261_4af4_8bdbe3981c9e143c?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "APP F EP3349_70_01 — packshot z przodu z latte macchiato (MINIATURKA)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 265361,
+      "sha256": "6fc66aebba37211441b4a35965c34bda1fca8378634635a44be0f14d828c9a45"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f3be6a94_4e99_428a_a16e4aa23ab2900c?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "RTP RFT EP3349_70_03 — ujęcie 3/4 z karafką LatteGo",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 243289,
+      "sha256": "da30b0669b9a9f4a6cf1e592767dec2f4c123efb27b39c0c6600075dcc905d6e"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_07027349_ed86_4eaf_8233b60e821a2b69?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "A2P A2 EP3349_70_04 — ujęcie 3/4 z drugiej strony",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 277187,
+      "sha256": "a0d7c29325bd5078ea86a5f8e4ecbfade673c07780210c508cac644873682cd1"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_77f38f98_2210_40b4_9e8d16a45c663923?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "A1P A1 EP3349_70_02 — packshot z przodu bez filiżanki",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 283586,
+      "sha256": "a6cb955bbb12a11f21075f714dafc375d11408e216a39d34674225687d76e3a9"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_8d1a6751_fbb0_4e41_a05b3e098c7ef503?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "U1P CO_2023_EP3300LG_PIS1_IntuitiveDisplay — panel dotykowy",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 320251,
+      "sha256": "58d6b602748dc345cda831bc8b3784da8a13a4efd16552516e6aa9197615e4a1"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_5858c784_3757_400b_afb6d4b9394071ff?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL CO_2023_EP3300LG_FIM_6DeliciousDrinks — sześć napojów (przycięte białe pasy)",
+      "width": 1500,
+      "height": 843,
+      "bytes": 146762,
+      "sha256": "a102b5ab3d73a2a4e47c75792f72bd324d28327eb78359c1766b448aa457590e"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_41be3924_6f99_4009_a92604a56ca8bba5?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL CO_2023_Ceramic Grinder — młynek ceramiczny (przycięte białe pasy)",
+      "width": 1500,
+      "height": 843,
+      "bytes": 135017,
+      "sha256": "96badac18ff458520166fb64b8703132d8833fa7e301af6c2821a6e56b64b509"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_d1d918a9_36bd_4800_988f885382cc791d?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL CO_23_LG3300_LatteGo_easy_to_clean — mycie LatteGo pod kranem (przycięte białe pasy)",
+      "width": 1500,
+      "height": 851,
+      "bytes": 214916,
+      "sha256": "bc67d6410b79856d8f5c9a32bf8d51fa3d399fee1dfcfc5933c061df219c55a3"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_b2c46d00_de09_400d_a5ac991ca31bb19f?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL CO_23_LG3300_Aquaclean — zbiornik z filtrem AquaClean (przycięte białe pasy)",
+      "width": 1500,
+      "height": 849,
+      "bytes": 128425,
+      "sha256": "8c5584dd145b4f30f8b067f777974e8cb647669474b6cf2333907a3649d61848"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "note": "logo marki Philips — płótno v2 (jedyny dopuszczony plik)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ],
+  "odrzucone": "A6P/U2P/U3P (CO_2023_EP3300CMF_PIS2/PIS5, EP3300LG_PIS2) i FIL PIS3 — lifestyle z ekspresem o szampańskim froncie (inny kolor niż czarny EP3349/70); FIL undefined — inny kolor + plakietka Quiet Mark; FIL EP2330_14 — inny CTN; FIL Coffee+ App — ekspres bez WiFi, ryzyko mylącej sugestii sterowania z aplikacji"
+}
