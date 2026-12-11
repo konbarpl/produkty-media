@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:17:14.951848Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-domu/osuszacze-powietrza/osuszacz-xiaomi-smart-dehumidifier-lite",
+  "slug": "xiaomi-smart-dehumidifier-lite",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "produkt-13.jpg",
+    "produkt-14.jpg",
+    "produkt-15.jpg",
+    "produkt-16.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "logo-xiaomi-plotno-v2.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Front.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 39902,
+      "sha256": "bd787de3e990fd490ba282adb4e8abe013f2d23746da1c1d500a924f3d6abc3e",
+      "note": "Media Expert packshot front na bialym tle (nr 1); bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Front-smartphone.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 54402,
+      "sha256": "d5154cd8aa1bccdcd8dab36fbec6008322a4540dfc85459986e73d14d5c5d8d0",
+      "note": "Media Expert front z telefonem (aplikacja Mi Home); bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Front-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 31927,
+      "sha256": "871e8322a4a2cff0bbdf905aad3e5e8b109fd0a7159c2778dcffd72d92b526bf",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Front-2.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Bok.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 53616,
+      "sha256": "cbafc9175005fa3fa7e60eb834911a4c01105e7269f94de341cb755c8283373d",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Bok.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Bok-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 55075,
+      "sha256": "136332048357e3c329d5bebee0e1be78e00918aeaf2d5939eb02e130457b3ec8",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Bok-2.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Skos.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 75409,
+      "sha256": "b45fcfae2862caa78db7a30b0c55df64f7c981e86278530d725abeb6d6d71994",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Skos.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Skos-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 78028,
+      "sha256": "d597af70e91126c6ec1b39b12eb5de573c1a21b446f06ffa055d359104de4cd6",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Skos-2.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Tyl.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 92365,
+      "sha256": "ec69731a442bece09514c27d868c5e4a0d453925b1733541f46ddcf17613915a",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Tyl.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Tyl-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 95848,
+      "sha256": "0ac7398a70bf359d7eeb4ea74677f6a65c1089af2a3e495b2721f990d5d62a73",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Tyl-2.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Gora.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 128815,
+      "sha256": "003acd330f26544627c70f889ed5b3531d1baaf775abc3631725fd69fde84d05",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Gora.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Spod.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 185974,
+      "sha256": "b70716f80d645672ceaab28182a58570a3c0f42c61234a645d5819d3dc402f0a",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Spod.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Filtr.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 213980,
+      "sha256": "c1f8060916c43fb8cc6fdb094b6a88fee01373fc4a56f5ae7b4c51fc6d7f4fb4",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Filtr.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-13.jpg",
+      "kind": "product",
+      "order": 13,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Zoom.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 158936,
+      "sha256": "bee8bc3728b6445ce694c1afe0f0a3fe7a176cbf78266548df1f31144868c857",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Zoom.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-14.jpg",
+      "kind": "product",
+      "order": 14,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Zoom-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 158111,
+      "sha256": "fb209f8837bdc6955572ceed650ca429c0435e29103b4bbcf42672ba41dd7a37",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Zoom-2.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-15.jpg",
+      "kind": "product",
+      "order": 15,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Zoom-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 106714,
+      "sha256": "b62117c42979bce0e7a14d6adbc99d11351bba1a226755789aa235e24195ebb1",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Zoom-3.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "produkt-16.jpg",
+      "kind": "product",
+      "order": 16,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Zoom-4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 117278,
+      "sha256": "cf1d47dce7e1ca9c7825c6fac5fd890506dda2d8f8a742f91a5ed6b57cf48479",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Zoom-4.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 17,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Lifestyle-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 259866,
+      "sha256": "cf0428d82b2bfca4c67465489dba4abb2b491e08f28d385ef6da1ed69bacf61e",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Lifestyle-2.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 18,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Lifestyle-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 318333,
+      "sha256": "d7f9765899b2839942fca7884bfcc6810070069da8056335c6c9d7c090702a4c",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Lifestyle-3.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 19,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Lifestyle-4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 193307,
+      "sha256": "8a43d311e51325592b76541152fe85e2939d19a43ea9343253b8f24b2517eb61",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Lifestyle-4.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "dimensions",
+      "order": 20,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/71/7100768/Osuszacz-XIAOMI-Smart-Dehumidifier-wymiary.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 79965,
+      "sha256": "722b0b8ec45acc5c30a45b0e2bdb1ef4611068f9b415a7959b900827462cd127",
+      "note": "Media Expert Osuszacz-XIAOMI-Smart-Dehumidifier-wymiary.jpg; bramka wzrokowa 11.12 (kontaktowka) OK"
+    },
+    {
+      "file": "logo-xiaomi-plotno-v2.jpg",
+      "kind": "logo",
+      "order": 21,
+      "sourceUrl": "repo mediow: xiaomi-mijia-truclean-5-pro/logo-xiaomi-plotno-v2.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13464,
+      "sha256": "11cc949d0808bcc05bd8ae1ea55e1d638cdb2c761462fbc41c56501942da0be0",
+      "note": "logo Xiaomi plotno v2 (wiedza/reference_logo_marek.md), obejrzane 11.12 - biale tlo",
+      "inkRatio": 0.301
+    }
+  ],
+  "rejected": [
+    {
+      "source": "17.jpg Osuszacz-XIAOMI-Smart-Dehumidifier-Lite-Lifestyle.jpg",
+      "reason": "dwa urzadzenia, drugie inny wariant (niebieski zbiornik)"
+    }
+  ]
+}
