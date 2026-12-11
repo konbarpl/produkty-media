@@ -9,10 +9,6 @@
     "produkt-05.jpg",
     "produkt-06.jpg",
     "produkt-02.jpg",
-    "produkt-07.jpg",
-    "produkt-09.jpg",
-    "produkt-10.jpg",
-    "produkt-08.jpg",
     "produkt-03.jpg",
     "logo-philips-plotno-v2.png"
   ],
@@ -158,5 +154,6 @@
       "order": 11,
       "inkRatio": 0.3
     }
-  ]
+  ],
+  "sourceNote": "Zdjecia galerii = 6 obrazow zapisanych w MHTML Konrada z 10.12 (assignedMhtml); produkt-07..10 pobrane z zywej karty tego samego ASIN (curl 11.12), poza galeria do decyzji dyrygenta."
 }
