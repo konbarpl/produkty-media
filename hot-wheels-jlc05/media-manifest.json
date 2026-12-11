@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T16:50:28.576500Z",
+  "sourcePage": "https://www.amazon.pl/dp/B0DR3ZFQC6 (galeria hiRes + A+ producenta; tylko zdjęcia Mega Loop Garage JLC05; odrzucone banery ogólne marki i zdjęcie innego zestawu Monster Trucks)",
+  "slug": "hot-wheels-jlc05",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "opis-06.jpg",
+    "logo-hot-wheels.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81TTmTdIa2L._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1384,
+      "bytes": 282935,
+      "sha256": "897858075445f9421ef2759ba5d2e4f75e62ba6071a7e859d2f8142cf6c73af2"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81wSqdabQSL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1473,
+      "bytes": 310971,
+      "sha256": "64223af42e691b2f4a504d50eb07f0e166b216339f121ded0ccc07ae85684656"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81okEPmn4bL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 244389,
+      "sha256": "269dea2954fa46100d4163c0e54d9135b38cf3be84cee35645b0f91e8bd5b06b"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/813mlwSwl6L._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 206214,
+      "sha256": "3f5c401cea87b33a55bb6af562b2ec28e3d56692b9ffa4dafcf2407b6c63e594"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81hbNBJMfhL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 217169,
+      "sha256": "a97f90eeb304c3afba34c6b65341d30446327999006d0eb77d6fabc38106a71c"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81JH4ydozmL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 987,
+      "bytes": 353386,
+      "sha256": "f7e5fe2b42184657e1686562bb18935c223e543445b8003d945ec6c045a323c3"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "description",
+      "order": 7,
+      "sourceUrl": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/92d29649-773e-4305-b9d3-d4b88c0c9dac.__CR0,0,600,600_PT0_SX600_V1___.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 73138,
+      "sha256": "c71303bcee973f0e71168f9f6a38be084b350bc3d2b6b35af28ba0032a6b1933"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "description",
+      "order": 8,
+      "sourceUrl": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/84fbba00-41ff-4a29-9809-5c3b71ab8d99.__CR0,0,600,600_PT0_SX600_V1___.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 59285,
+      "sha256": "f83626997a6163902847167dc4898127d0a85bc95cba165621cc7ea48866b159"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "description",
+      "order": 9,
+      "sourceUrl": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/52e8b108-4fcf-4e81-a35d-cd28f638be4c.__CR0,0,600,600_PT0_SX600_V1___.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 75620,
+      "sha256": "73d8dcf3ab9c6559eb0d704e95c0365b9cebcf4f883411667f2a31f632d9c0ee"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "description",
+      "order": 10,
+      "sourceUrl": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/6c9be576-0d94-429d-871c-8ec08d4ba649.__CR0,0,600,600_PT0_SX600_V1___.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 63738,
+      "sha256": "5e369e92321aab9b4a29f1834971d36523aae4cb703178a154c1d0efaaf387cf"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "description",
+      "order": 11,
+      "sourceUrl": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/e5b8865e-c8fe-440d-bec8-0349b14a820b.__CR0,0,600,600_PT0_SX600_V1___.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 68380,
+      "sha256": "5b846883738a1ee334a55d859bdd2e9f63ad06a1d2e6c13b4aaa36f7c03a6250"
+    },
+    {
+      "file": "opis-06.jpg",
+      "kind": "description",
+      "order": 12,
+      "sourceUrl": "https://m.media-amazon.com/images/S/aplus-media-library-service-media/0390efd2-7996-46d1-8bc5-7b07cc884471.__CR0,0,600,600_PT0_SX600_V1___.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 61209,
+      "sha256": "8bebb225f6a2fe4fa7196f74f1abb6382d5bd794d93a21f1ff15cb7e200c6e4d"
+    },
+    {
+      "file": "logo-hot-wheels.jpg",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "dropshipping/materiały/logo/HOT WHEELS LOGO.jpeg (płótno 1200x300 logo_plotno.py --napraw)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 20655,
+      "sha256": "5b4437a2f8111a381a353b9024c568f013004653b7d9fb3c2838e084176009b2",
+      "inkRatio": 0.3
+    }
+  ]
+}
