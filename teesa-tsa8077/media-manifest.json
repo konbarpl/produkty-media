@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-domu/osuszacze-powietrza/osuszacz-teesa-tsa8077",
+  "slug": "teesa-tsa8077",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/7713017/Osuszacz-TEESA-TSA8077-1.jpg",
+      "sourceLocal": "foto/01.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 60099,
+      "sha256": "8b88f20a050c553d2a3e260b1b6fc0a060b0d378f8721fc9336aa4f9f9471b12"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/7713017/Osuszacz-TEESA-TSA8077-2.jpg",
+      "sourceLocal": "foto/02.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 65483,
+      "sha256": "40cf708536eeccfaa4cce54b16e45c2cbdb8702a18066123854e8dcaab1bad07"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/7713017/Osuszacz-TEESA-TSA8077-3.jpg",
+      "sourceLocal": "foto/03.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 30019,
+      "sha256": "7e6dc3411b04868afbec5c42b2cfd7019f9f0a6639cd7826b4562fb08d045182"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/7713017/Osuszacz-TEESA-TSA8077-4.jpg",
+      "sourceLocal": "foto/04.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 40279,
+      "sha256": "4d8cbce0ea493c3cea717cb0dbb3386dcf1fb41f22308413a3276d3801c0a371"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/7713017/Osuszacz-TEESA-TSA8077-5.jpg",
+      "sourceLocal": "foto/05.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 128043,
+      "sha256": "fed9a4772c7a75c1990a2e70b95236d30a1610643a3713602c4232d89a8f08e3"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/7713017/Osuszacz-TEESA-TSA8077-6.jpg",
+      "sourceLocal": "foto/06.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 130400,
+      "sha256": "e33dd803b6c0eb81fd10405f9005df832748b78a849b7624617829be77e4a18b"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/7713017/Osuszacz-TEESA-TSA8077-7.jpg",
+      "sourceLocal": "foto/07.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 159390,
+      "sha256": "b253e830166c1ff7539963ad4078c65242c42f7c1f1569b871e2dec5ab8997db"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/7713017/Osuszacz-TEESA-TSA8077-8.jpg",
+      "sourceLocal": "foto/08.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 143136,
+      "sha256": "09da91698335624a95314f49a3f96b3dc00b26ffc65858deb28d150fce692522"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/7713017/Osuszacz-TEESA-TSA8077-9.jpg",
+      "sourceLocal": "foto/09.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 351275,
+      "sha256": "e0e211f16321f50c96faa007a67bfd18319c2ace671adecc930ce991ccd4da95"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/7713017/Osuszacz-TEESA-TSA8077-wymiary.jpg",
+      "sourceLocal": "foto/10.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 85526,
+      "sha256": "bdd303261c9e9474558675f613c1efd124c670c28245a31446ce4036f19a48c7"
+    }
+  ],
+  "note": "Bramka wzrokowa 11.12 (wykonawca, kontaktowka): 10/10 TSA8077 bialy, packshot bialy = produkt-01; brak napisow o gwarancji/cenach/znakow ME. Logo Teesa: brak w materialy/logo i na Wikimedia Commons -> galeria bez logo (GAPS)."
+}
