@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11",
+  "slug": "philips-brc343-00",
+  "sourcePage": "https://www.amazon.pl/dp/B0H2F7BD9S",
+  "sourceNote": "Galeria z zapisanej przez Konrada karty Amazon (MHTML 10.12, data-old-hires 6 zdjec); zywy amazon.pl NIE otwierany. Pominiete 717UcoFT3UL (napis o 100-dniowej gwarancji zwrotu pieniedzy Philips) - do decyzji Konrada. Miniatury 41*/51* = te same kadry w 500 px (duplikaty).",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/71fbu04qr9L._AC_SL1500_.jpg",
+      "width": 1480,
+      "height": 1500,
+      "bytes": 155184,
+      "sha256": "b04663e04208f54a9efb0852268096c8e3838023489a6a3b9d5d9f8085fcf39e",
+      "pixelSha256": "8a383bd4552cb88176d15f3ed4896bf247690d6303059661b45ece950010f288",
+      "order": 1,
+      "sourcePage": "https://www.amazon.pl/dp/B0H2F7BD9S"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/71cxOPtlTpL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 125756,
+      "sha256": "cfcd2b60a8d38f062b58b684dfbd475d51d2b9869148b0f36d2d4436a1b09e05",
+      "pixelSha256": "db360e0bd2ce61ded443f75a3389410a26553a92e9101b1d28d1d6229941f4ab",
+      "order": 2,
+      "sourcePage": "https://www.amazon.pl/dp/B0H2F7BD9S"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/81l2sh8qNAL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 204628,
+      "sha256": "9274f64cc6e4b9757a991b8585e5e1e3c455e425b5d02e527123fab7538a2e7c",
+      "pixelSha256": "37830abd25cb56d63deb2d4f5dc3bb91c6eeb1b64fb25e293a6e8fc767b6b95f",
+      "order": 3,
+      "sourcePage": "https://www.amazon.pl/dp/B0H2F7BD9S"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/81ZIA2Iq7YL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 281663,
+      "sha256": "565b8feacc38268149b25ea338fd3bb1b9153bb5d955c13e46768ccde9c319aa",
+      "pixelSha256": "161967b2ed8d1f95b39a22e99bc30ee01b263b455839815ad0f92b665c4b7ecc",
+      "order": 4,
+      "sourcePage": "https://www.amazon.pl/dp/B0H2F7BD9S"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/71Q%2BSHXLWbL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 151127,
+      "sha256": "48a2b3b5dac69f4711522ace6a7d7e2bdbd3d939aa8fa31da027023bf90c3aeb",
+      "pixelSha256": "b288b768e25ec8fb78ac492d6ef1931988a89c901ad6880e7478d1012326fafb",
+      "order": 5,
+      "sourcePage": "https://www.amazon.pl/dp/B0H2F7BD9S"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "pixelSha256": "1d5888ba13c7053dad52777e2a73d2a69976496731bb14f34a0bc35f6cc636d5",
+      "order": 6,
+      "sourcePage": "https://www.amazon.pl/dp/B0H2F7BD9S",
+      "inkRatio": 0.3
+    }
+  ]
+}
