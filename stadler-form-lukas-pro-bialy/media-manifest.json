@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:55:48.553541Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-domu/osuszacze-powietrza/osuszacz-powietrza-stadler-form-lukas-pro",
+  "slug": "stadler-form-lukas-pro-bialy",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "logo-producenta.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/13/13194835/Osuszacz-STADLER-FORM-Lukas-Pro-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 37375,
+      "sha256": "0dcdf448b831f6e2d2609b563b50d451d84f69e70be27f52985541f70fa9dfe7"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/13/13194835/Osuszacz-STADLER-FORM-Lukas-Pro-1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 66287,
+      "sha256": "010a5d3012fd7da0bcca12d1e47c386b9bbeccd45e10a6f65580731d96e30f80"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/13/13194835/Osuszacz-STADLER-FORM-Lukas-Pro-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 384044,
+      "sha256": "878fe6a8036fd529c444506abe2808ace8807fff8b3305ecaac2e8d0cbbcbc1d"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/13/13194835/Osuszacz-STADLER-FORM-Lukas-Pro-4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 136551,
+      "sha256": "240f9aaec54f20409741ec5703d11ccf784b0ed29fb52de018e01e0b7f1e7765"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/13/13194835/Osuszacz-STADLER-FORM-Lukas-Pro-5.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 165157,
+      "sha256": "a8d57492cf115dbf3f81eaa8c0821c8da0fd2f9eb565b5e72aab80fbf1e3ff50"
+    },
+    {
+      "file": "logo-producenta.jpg",
+      "kind": "logo",
+      "order": 1,
+      "sourceUrl": "local:dropshipping/produkty listy/produkty-media/stadler-form-theo-bialy/logo-producenta.jpg (plotno 1200x300 z materiały/logo/STADLER FORM LOGO.jpg, bramka OK 11.12)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 16605,
+      "sha256": "cf97b81bcf28984a6075244e7bd61825590ee905589dfac5880864cb16dc2dff",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0,
+  "note": "Zdjęcia z karty Media Expert (pobrane przez pomocnika g124 11.12.2026). Bramka tożsamości wzrokowa wykonawcy: 5/5 Lukas Pro biały (pliki ME 'Osuszacz-STADLER-FORM-Lukas-Pro-1..5'). produkt-01 = packshot na białym tle (źródło 02, front), produkt-02 = źródło 01 (front ze smartfonem z aplikacją), opis-01 salon, opis-02 widok z góry na panel, opis-03 pralnia/suszenie prania. Logo Stadler Form na końcu (płótno z folderu theo-bialy, dopisek dyrygenta)."
+}
