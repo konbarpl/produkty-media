@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T16:25:12.685Z",
+  "sourcePage": "https://www.bosch-home.pl/lista-produktow/TCG3323 (galeria media3.bsh-group.com, tylko pliki z kodem TCG3323; pliki TCG3322 odrzucone)",
+  "slug": "bosch-tcg3323",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "opis-01.jpg",
+    "logo-bosch.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/21500615_TCG3323_STP_def.jpg",
+      "width": 1600,
+      "bytes": 73300,
+      "sha256": "d69c9b2c1fbbd64aa8de99d9a5d9c2606811c15a3a9d2abb49dcdab072f4467d"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/22041328_TCG3323_Proposal_Top_F39_def.jpg",
+      "width": 1600,
+      "bytes": 55763,
+      "sha256": "2b39cf6616dc880b51c973be3218f8177a3dcfc09c59acd1d500641ca7b5728b"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/22041322_TCG3323_ContactGrill_title_v02_F39_def.jpg",
+      "width": 1599,
+      "bytes": 77313,
+      "sha256": "6df4f36f97a2ec6128e12e3b5045fc877db8a184e6361e412a1432c2b1330f0a"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/22041324_TCG3323_Proposal_Insert_Table-top_F39_def.jpg",
+      "width": 1599,
+      "bytes": 131751,
+      "sha256": "d81739e2e95c989f7619d19ac858c6758e494d6d76e4af2f1b1f1c86e7a0f1f6"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/22041329_TCG3323_Proposal_Insert_RS_F39_def.jpg",
+      "width": 1600,
+      "bytes": 381259,
+      "sha256": "9bbd4c968cc4c0d2a4a319eeebb945f006f0538a2b2573d1490e4ffa7f0f19b6"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/22041326_TCG3323_Proposal_Insert_Plates_v2_F39_def.jpg",
+      "width": 1599,
+      "bytes": 243182,
+      "sha256": "fb68c7cbf52a45bc253f99716ada109a21aa400d70641e1108cf0933a17b10f3"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/22041320_TCG3323_ContactGrill_cable_storage_F39_def.jpg",
+      "width": 1600,
+      "bytes": 65106,
+      "sha256": "59cfcc2c5a05d290aa05bf32f1488bce2a7d04d88f882051ae99eaa1def545ba"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/22041330_TCG3323_Visual_Kitchen_2022_v02_F39_def.jpg",
+      "width": 1600,
+      "bytes": 159796,
+      "sha256": "f657bcd384b7b08bf3a43059f9661f5210068112d47db266d801c3224cff1b69"
+    },
+    {
+      "file": "logo-bosch.png",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "repo mediów: air-fryer-bosch-serie-6-maf671c0/logo-producenta.png (logo Bosch, płótno 1200x300 OK)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23061,
+      "sha256": "4989ef93f793d75bf8ad1efe151180dce74f20a2bb69916df86f77150a88a166",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
