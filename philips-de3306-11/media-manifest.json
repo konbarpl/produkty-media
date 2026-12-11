@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:17:02.175367Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-domu/osuszacze-powietrza/osuszacz-powietrza-philips-de3306-11",
+  "slug": "philips-de3306-11",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/76/7606621/Osuszacz-powietrza-PHILIPS-DE3306-11-1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 49007,
+      "sha256": "3e887f5673c448d88cb04ac61423943a42c729985786bf61931062043a6b1896"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/76/7606621/Osuszacz-powietrza-PHILIPS-DE3306-11-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 63246,
+      "sha256": "105b9b867416c7866b30025a02443b950dbb54ad533a8a5d8fc887d588b5ec08"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/76/7606621/Osuszacz-powietrza-PHILIPS-DE3306-11-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 50790,
+      "sha256": "357641b0d2a8d0b83b16cc9d23559d5a044ba0e785f2f8b33a839b7f751644e3"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/76/7606621/Osuszacz-powietrza-PHILIPS-DE3306-11-4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 247023,
+      "sha256": "41140a60282365e0521f5149c20c0498466ba388f97883570edc28027b0ca092"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/76/7606621/Osuszacz-powietrza-PHILIPS-DE3306-11-5.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 172704,
+      "sha256": "9560700e2f339cfb0b610b4677809bd501583f09e922ea96bd55cab9f7a96542"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/76/7606621/Osuszacz-powietrza-PHILIPS-DE3306-11-6.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 173271,
+      "sha256": "0336b9eefb3afee5e0dab4db728e05d24c2acbfd89c16dabd8518d5d6ae7f012"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/76/7606621/Osuszacz-powietrza-PHILIPS-DE3306-11-7.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 171753,
+      "sha256": "8600e69376bb1cfd2d06fd3c1bb4593a2130894b03bda241dc6deabafa12eb9c"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/76/7606621/Osuszacz-powietrza-PHILIPS-DE3306-11-8.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 174207,
+      "sha256": "94a23c99bd526c09d5ada5458ae76f9ecfb9be17ac2f8f4cf2612f27a21463ac"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/76/7606621/Osuszacz-powietrza-PHILIPS-DE3306-11-9.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 130201,
+      "sha256": "7980250fdd96cb7101cbdf70a0f4cb81493d0dea6a927a550dcd96d253038f97"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/76/7606621/Osuszacz-powietrza-PHILIPS-DE3306-11-10_1_.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 169479,
+      "sha256": "9b8d1a5572fd068f30b3f683ced0967d9108945c57fba6580fe12be892956e71"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/76/7606621/Osuszacz-powietrza-PHILIPS-DE3306-11-11.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 106200,
+      "sha256": "b63827acf1773aa80528471255a54d89cfda15a95476aad6101c70f1a34426d1"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 12,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png (jedyne dozwolone logo Philips)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "Zdjęcia z karty Media Expert DE3306/11 (pobrał pomocnik g124 11.12 do _tmp/g124-osuszacze-2026-12-11/philips-de3306-11/foto). Bramka wzrokowa wykonawcy 11.12: wszystkie 11 to ten sam osuszacz Philips DE3306/11 (biały korpus, szary panel górny, niebieski pierścień), bez napisów o gwarancji/cenach/znaków sklepu. 01 = packshot na białym tle. Logo Philips na końcu."
+}
