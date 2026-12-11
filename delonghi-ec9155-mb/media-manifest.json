@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T18:20:21.982175Z",
+  "sourcePage": "https://www.sferis.pl/ekspres-cisnieniowy-delonghi-ec9155-mb-ex-2-i779457",
+  "slug": "delonghi-ec9155-mb",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/8b97e0/L5V292C0R0l0h1o7Z97129e4z7D9i756.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 157721,
+      "sha256": "a14db68313ac6e5a405d6a5ed518fb8b686718a99a36fee9b7a0122cb67dd4be"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/f4b746/O7X2A2S2a0i0E137H9g1G9M4u7D9E7n7.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 136947,
+      "sha256": "454fd882691688af5b8e2431b5348de0101d3b9a8a0d3d752d194c676a51f38d"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/cf1a4b/70U9u8t7l0m0W1C7s9n1y9B4P799a7N8.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 139260,
+      "sha256": "ec4a5677fc52b779d63fbf583736680705852c1193b89615b57a4356451ac723"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/1e727a/97Z1i0W2I0p071e7H9l1D99477g9z7u7.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 219763,
+      "sha256": "db0cd4015ce3d070be3c5064f5ac231ac704e3210fc3cb2766b484a585d0ce51"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/a465fb/Q5J4n0I8Z050Y1i719a1Q9X4w7O9c7h7.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 231198,
+      "sha256": "6cc3320eeed0f3556392030502b3eef06b6de135eb9ed4335b51eda37f13089e"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/8e4a4b/N9G855H800J0N1J7L9G129b4w7x9O718.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 203003,
+      "sha256": "d77269f8f8a625401f9db61578f2b069c1930f559181802b8822f1feffb4a76d"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/506690/M5Z2X2O1n0z0b1G7o9d1z9P4N7l9t7j9.jpg",
+      "width": 1200,
+      "height": 1198,
+      "bytes": 204133,
+      "sha256": "54a68ab83eb332fb68fe9ec182505bc9a7d7a2b33529870194a8db5b7849e869"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/9d31a5/H724m4x0M0o0M1j7W9V179S427A9M8o0.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 254091,
+      "sha256": "c6c162badb21cdd59614c0f3d5c7f1b459af3259b3dc58f53a83f0b01caf1600"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23588,
+      "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
+      "inkRatio": 0.301
+    }
+  ],
+  "note": "Zdjecia z galerii JSON-LD Sferis (wariant 1200x z HTML). Bramka tozsamosci wzrokiem: wszystkie 8 = La Specialista Arte EC9155.MB (stalowy front, czarna obudowa, manometr); zadne nie pokazuje innego koloru ani modelu, brak napisow sklepu. Kolejnosc: packshoty 1,2, akcesoria 6, detale 3,4,5, lifestyle 7,8. Logo na koncu."
+}
