@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-domu/osuszacze-powietrza/osuszacz-powietrza-dreame-dd20",
+  "slug": "dreame-dd20",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "produkt-13.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-1.jpg",
+      "sourceLocal": "foto/01.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 42595,
+      "sha256": "a9fdf15dd4a32f5ff6b11fd651a5f71989c15209546c40be998309ebd14d3ee7"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-2.jpg",
+      "sourceLocal": "foto/02.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 37252,
+      "sha256": "72096c004f95f61a9acf4d5eef55fe2321ff97eda515dfc23e9912d6058daead"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-3.jpg",
+      "sourceLocal": "foto/03.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 45122,
+      "sha256": "64e91dfbc4a9f46ffb301bd6d36688c3999676ce44a59231418d62130de06140"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-4.jpg",
+      "sourceLocal": "foto/04.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 40648,
+      "sha256": "8a8243d2a4e9141f64ee8de1657392af485c419c25e3e53740d2fe041382bdd5"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-5.jpg",
+      "sourceLocal": "foto/05.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 22092,
+      "sha256": "212bca0b383b93ae19db05e4cff3e57df74b6e8e3ae54c02af0f6ff900cdaa7e"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-lifestyle-1.jpg",
+      "sourceLocal": "foto/06.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 74135,
+      "sha256": "3bdadb16820adbddf4dd108f90f60bcfb8447d098e6dec4eca568d7445a16904"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-lifestyle-2.jpg",
+      "sourceLocal": "foto/07.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 53313,
+      "sha256": "20e6d8702fd92be6bfff4d07bccf78ed1047bfc485c3b3766d222512c8a0b3a1"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-lifestyle-3.jpg",
+      "sourceLocal": "foto/08.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 93472,
+      "sha256": "9abb81443aeab710df294eddb2a0ebc719a3629415be9187e1f7f3fe38e04174"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-lifestyle-4.jpg",
+      "sourceLocal": "foto/09.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 66810,
+      "sha256": "45285bcba6f00e3d9745036cbafd3b9f1cb8ae9719ae7d2612889af8ecb8f663"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-lifestyle-5.jpg",
+      "sourceLocal": "foto/10.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 157649,
+      "sha256": "f15992b0cf47ec6f6fdb868dff92f024696019d1a54dd5c118ea089286e06e67"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-lifestyle-6.jpg",
+      "sourceLocal": "foto/11.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 94588,
+      "sha256": "5b67c9df03308c560290df002a169fae1b6cb843ce9a31df4b2c575d2811a322"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-lifestyle-7.jpg",
+      "sourceLocal": "foto/12.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 77384,
+      "sha256": "1d04ce1b0951f4403571da954505a97fa5c68f7433128765237e48627d24e0b6"
+    },
+    {
+      "file": "produkt-13.jpg",
+      "kind": "product",
+      "order": 13,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/16/16064452/Osuszacz-DREAME-DD20-lifestyle-8.jpg",
+      "sourceLocal": "foto/13.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 66064,
+      "sha256": "c89d5586804003aeee5e816133b3ee13e6a3e227b90fd7800e8a5d1fffd069e9"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "kopia z produkty-media/dreame-ecceluxe-slim/logo-dreame-plotno.jpg (bramka logo_plotno.py OK 1200x300, znak 30%; obejrzane 11.12: czarny napis DREAME ze złotym łukiem na białym tle)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "G124 ETAP 1: zdjęcia z karty Media Expert (pobrane przez pomocnika, bramka tożsamości wzrokiem 11.12 — wszystkie 13 = DD20 biały, bez napisów o gwarancji/cenach/znaków sklepu). produkt-01 = packshot na białym tle; produkt-06..13 = zdjęcia z otoczeniem na białym marginesie 1500x1500 (bez kadrowania, jak fala 1). Flagi dHash pomocnika (05~02, 12~10) = fałszywe alarmy (inne kadry, inne sha1). Logo na końcu."
+}
