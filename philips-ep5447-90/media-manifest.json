@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:27:00.969Z",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/EP5447_90.assets",
+  "slug": "philips-ep5447-90",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "opis-06.jpg",
+    "opis-07.jpg",
+    "opis-08.jpg",
+    "logo-philips.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_d7dc7306_1905_4b0b_8aae0c7ad8c8bc4e?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "width": 1500,
+      "bytes": 165618,
+      "sha256": "664cd7a443d90ad9b6dc6a4b12411ca35c91b63799c8414f18e4fcaa21491187",
+      "note": "RTF_EP5447_90_01 packshot na bialym tle, czarny korpus z chromowanym frontem, LatteGo, szklanka latte — MINIATURKA"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_1545dc49_b839_46a9_a062f5f072bbb077?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "width": 1500,
+      "bytes": 170049,
+      "sha256": "8a439cb0e35f1cc58660e68af733a70c5a63d40ae4bf354232e42b50d4ac2802",
+      "note": "F_EP5447_90_03_v2 ujecie 3/4 z lewej"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_db957228_0c36_405c_ad26edfbe5f9d8fe?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "width": 1500,
+      "bytes": 182052,
+      "sha256": "6abeee58e59774b17db9a85563066549c3a8779c08c0066f42a959770ad18db6",
+      "note": "APS EP5447_90_04 ujecie 3/4 z prawej, zbiornik wody"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_00260228_55a6_4d14_a2652fe71003355c?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "width": 1500,
+      "bytes": 167205,
+      "sha256": "8ec2cbcef937a2261ce17793c99df2351e36f2515849dc56e82d325c8ce39ef5",
+      "note": "A1 EP5447_90_02 front bez szklanki"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_dd67238e_754e_4fbb_ad9c8c59c4b759c4?wid=1600&fmt=jpeg&qlt=92",
+      "width": 1600,
+      "bytes": 168004,
+      "sha256": "c207d4bdb07b3e92c7c4f011e310676393651bcfb27389fabd8769168bf46636",
+      "note": "Feature Coffee customizer - EP5447/90 (panel dotykowy)"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_2cafa7bf_c49b_4f0e_a2ca565f21fdc319?wid=1600&fmt=jpeg&qlt=92",
+      "width": 1600,
+      "bytes": 135980,
+      "sha256": "370541124cb5064e115be2fa02f5874ea37a5521875908a648326ec70c91c055",
+      "note": "LatteGo mycie pod kranem (generyczne serii, bez innego modelu)"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_b2c46d00_de09_400d_a5ac991ca31bb19f?wid=1600&fmt=jpeg&qlt=92",
+      "width": 1600,
+      "bytes": 94609,
+      "sha256": "5f6d91d45219572deb1712f30bb631619fd143d2320778c3e48b24d3022837bb",
+      "note": "filtr AquaClean w zbiorniku (generyczne)"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_1194d635_4d72_4a73_b9e6be849a9b9831?wid=1600&fmt=jpeg&qlt=92",
+      "width": 1600,
+      "bytes": 127065,
+      "sha256": "5304d9b6d9c6289a348a630a3bdb4a4f3c4cd57675fe8a29e06047664044d84c",
+      "note": "wyjmowany zespol zaparzajacy (generyczne)"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_344dd3af_0895_46a9_a174fe51d51b615a?wid=1600&fmt=jpeg&qlt=92",
+      "width": 1600,
+      "bytes": 505541,
+      "sha256": "8caa42781cd58d4eaa00d9ea28675de934f6c331308b81c7c8a853de3732f512",
+      "note": "pojemnik ziaren z pokretlem regulacji mielenia (generyczne)"
+    },
+    {
+      "file": "opis-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_24477589_5f12_4c73_9444ac04a4102081?wid=1600&fmt=jpeg&qlt=92",
+      "width": 1600,
+      "bytes": 112770,
+      "sha256": "cceae7ca830f50ee352a259997c1014188e8d52831c6b08e2efd08d768bce966",
+      "note": "ceramiczne zarna (generyczne)"
+    },
+    {
+      "file": "opis-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_230f2419_807b_4dfc_b125ba0a6165fc6c?wid=1600&fmt=jpeg&qlt=92",
+      "width": 1600,
+      "bytes": 97063,
+      "sha256": "000047e50c31c890cd2ea6603299aab4c69eb8f556254e7883624eac320ea3f5",
+      "note": "12 napojow — same napoje, bez urzadzenia"
+    },
+    {
+      "file": "opis-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_0b7bd137_9b7b_46c4_8e44433be5eefa1d?wid=1600&fmt=jpeg&qlt=92",
+      "width": 1600,
+      "bytes": 134057,
+      "sha256": "69ac3608f2769d418aeb14fe70e4fbd24673dd8092c842847848fccb11686e90",
+      "note": "lifestyle kobieta z espresso, bez urzadzenia"
+    },
+    {
+      "file": "logo-philips.png",
+      "kind": "logo",
+      "order": 99,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "note": "logo marki Philips — plotno v2 (jedyny dozwolony plik)",
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": [
+    {
+      "src": "vrs_a85ed667 (Feature EP5441/50)",
+      "reason": "inny model"
+    },
+    {
+      "src": "vrs_cad4646a (Feature EP2230/10)",
+      "reason": "inny model"
+    },
+    {
+      "src": "vrs_523f268c (bez opisu, gora ekspresu)",
+      "reason": "model nieweryfikowalny"
+    },
+    {
+      "src": "vrs_2465a1b7 (Premium machine, bez CTN)",
+      "reason": "model nieweryfikowalny"
+    },
+    {
+      "src": "vrs_be419437 (lifestyle mezczyzna)",
+      "reason": "nadmiarowy lifestyle"
+    }
+  ],
+  "kod": "EP5447/90",
+  "ean": "5906063207293",
+  "productPage": "https://www.philips.pl/c-p/EP5447_90"
+}
