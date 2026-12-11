@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/SM6480_00.assets",
+  "slug": "saeco-sm6480-00",
+  "kod": "SM6480/00",
+  "ean": "5906063272369",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-saeco-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f48271c7_ab7e_453d_8518919134b61bcc?wid=1200&hei=1200&fmt=jpg",
+      "note": "RTP — packshot 3/4 na białym tle, dwa latte macchiato (MINIATURKA)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 123146,
+      "sha256": "b60794ec4b35a76ed9b21fda729773560dbed4d984ffcc6d3eef688deddb1573"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_ada69444_5607_466a_8a53d53b0f0b7737?wid=1200&hei=1200&fmt=jpg",
+      "note": "A1P — packshot z przodu z pojemnikiem na mleko (rurka)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 123602,
+      "sha256": "c24bec2ea11968d47698822208cf3e4cf067cb4cb11158578bb3c4bf44ff38dc"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_b2afbb8d_60e4_492a_9649ee48ba436d4e?wid=1200&hei=1200&fmt=jpg",
+      "note": "A2P — ujęcie 3/4 z drugiej strony z pojemnikiem na mleko",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 131211,
+      "sha256": "8afa6315fa475d4536302e98cc2e96176965765be15c579bfc00c443ec1e79e1"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_6d527ff2_f9f6_49b5_b42b6c328c4475af?wid=1200&hei=1200&fmt=jpg",
+      "note": "A3P — packshot z przodu bez filiżanek",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 91867,
+      "sha256": "272dba7484b4789ab983531183a5bbec9f893c45d666aa334fc57a0849492faa"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_a007bb3f_048f_4448_931272637a383bba?wid=1200&hei=1200&fmt=jpg",
+      "note": "U1P — zbliżenie ekranu dotykowego z ikonami napojów i profilami",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 62045,
+      "sha256": "683cf16e13ddd971d8c2609b64a48610fdf550fa738c8da8fd46d94931890280"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f27c3fae_8490_48cd_a3e72fd219a45fc2?wid=1200&hei=1200&fmt=jpg",
+      "note": "U2P — wsypywanie ziaren do pojemnika z pokrywą (in use)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 102504,
+      "sha256": "5b6c67339acb5f5e35065c3fdf2736b589d0496e7b92f9bde863c260a8a2a351"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f48358fd_ba74_4380_990443ce5edead16?wid=1200&hei=1200&fmt=jpg",
+      "note": "MI1 — ekspres w kuchni z różnymi napojami (in use)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 108326,
+      "sha256": "5358fcb3f9fdefd94993851c625e2506c4ac37da13478cb76e79d9e91bb65faa"
+    },
+    {
+      "file": "logo-saeco-plotno.jpg",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "dropshipping/materiały/logo/saeco ekspresy logo.png (logo_plotno.py --napraw)",
+      "note": "logo marki Saeco na płótnie 1200x300",
+      "width": 1200,
+      "height": 300,
+      "bytes": 16978,
+      "sha256": "8eb1cc54a1e263cab8fb04d149e663d61e6c8bdb3a5afb9d38628f4698f62069",
+      "inkRatio": 0.3
+    }
+  ],
+  "odrzucone": {
+    "A6P": "duplikat RTP",
+    "D1P": "duplikat A1P",
+    "_FP": "duplikat A2P",
+    "U3P": "front ze stali — inny wariant koloru niż SM6480/00 (czarny)",
+    "D6P": "ludzie bez produktu",
+    "FIL": "grafiki funkcji wspólne dla serii (część opisana SM6580/00) — pominięte"
+  }
+}
