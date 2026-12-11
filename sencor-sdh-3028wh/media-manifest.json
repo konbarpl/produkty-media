@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11",
+  "sourcePage": "https://www.euro.com.pl/osuszacze-powietrza/sencor-sdh-3028wh-higrostat-6l-89m2.bhtml",
+  "slug": "sencor-sdh-3028wh",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "logo-sencor-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/159414494929/b5026ebbe5c2c5fcde683a48977e1c32/sencor-sdh-3028wh-higrostat-6l-89m2,159414494929_5.webp",
+      "sourceLocal": "foto/02.webp",
+      "conversion": "WebP → JPG (PIL, białe tło, quality 92)",
+      "note": "packshot na białym tle (przód/tył obudowy z logo SENCOR)",
+      "width": 1195,
+      "height": 2000,
+      "bytes": 173657,
+      "sha256": "ad35c2846a7949bdefdaafa2d665b93345364394f4c52737a30b11117d2b1ff1"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/159414494929/832d0ce1a8e619baf8f735a9952a0c2c/sencor-sdh-3028wh-higrostat-6l-89m2,159414494929_5.webp",
+      "sourceLocal": "foto/01.webp",
+      "conversion": "WebP → JPG (PIL, białe tło, quality 92)",
+      "note": "osuszacz z wyświetlaczem i ekranem aplikacji na telefonie",
+      "width": 1649,
+      "height": 2002,
+      "bytes": 241301,
+      "sha256": "0eb5137807552acaeee6b33229efc8d5f78ade388bffe95a18c9da229453feb5"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/159414494929/6e2fb736550165b7ad331b7939a907ff/sencor-sdh-3028wh-higrostat-6l-89m2,159414494929_5.webp",
+      "sourceLocal": "foto/03.webp",
+      "conversion": "WebP → JPG (PIL, białe tło, quality 92)",
+      "note": "opakowanie z osuszaczem (nadruk producenta na pudełku)",
+      "width": 1267,
+      "height": 2000,
+      "bytes": 415425,
+      "sha256": "5ead05313472d7368f41a2a48d111dca95c7ba5fcb9ecdd4ab1f8fa3a80bbce1"
+    },
+    {
+      "file": "logo-sencor-plotno.jpg",
+      "kind": "logo",
+      "order": 4,
+      "sourceUrl": "Wikimedia Commons: File:Sencor-logo.png (CC BY-SA 3.0, 850x142, 2012-03-19) → logo_plotno.py --napraw (1200x300, znak 30%); obejrzane 11.12: czarny wordmark SENCOR® na białym tle, zgodny ze znakiem na pudełku (zdjęcie 03)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 14579,
+      "sha256": "119509f276c217fa681d75fa29c001add7853a1aa651a4fd59ed67cabb2dbcdb",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "Zdjęcia z karty RTV Euro AGD SDH 3028WH (pobrał pomocnik G124 11.12 jako WebP; bramka tożsamości wzrokiem ponownie przez wykonawcę na _kontaktowka.jpg — wszystkie 3 = biały osuszacz Sencor SDH 3028WH, bez napisów o gwarancji/cenach/znaków sklepu). Konwersja WebP → JPG dla spójności z galeriami G124. Nr 1 = packshot na białym tle (źródło 02.webp). Logo Sencor (Wikimedia Commons, procedura wiedza/reference_logo_marek.md) na końcu."
+}
