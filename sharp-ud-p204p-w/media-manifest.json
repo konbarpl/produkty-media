@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T19:25:38.531618+01:00",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-domu/osuszacze-powietrza/osuszacz-sharp-ud-p204p-w",
+  "slug": "sharp-ud-p204p-w",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "logo-producenta.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-front-1.jpg",
+      "bytes": 57705,
+      "sha256": "ad816ef84310ccf621530427c94da221f969d62dea4d51c8d576615adf92b79f",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-front.jpg",
+      "bytes": 57656,
+      "sha256": "5ff0ad0b647d5fb3a0a8fa000d1e9360e96f377dd3962f633b7ddfd55a96f1b8",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-front-2.jpg",
+      "bytes": 101450,
+      "sha256": "d5908e54e59a2c87bbef1f82b475695121d5450a325a248bca228025184370bb",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-panel.jpg",
+      "bytes": 85196,
+      "sha256": "ba1c3444de97b39975e1f1a6266499720558f5134bc2da4db471dc50d65c4469",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-skos.jpg",
+      "bytes": 57000,
+      "sha256": "7ebb5be4d36c3a6cdc0d51d0c0513531bef9cf95064e6ba5dab99de009120a7b",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-wymiary.jpg",
+      "bytes": 66581,
+      "sha256": "e5491e7050bcd2f27e30fa741c0cedb2b216903d83ae72f231ddf4c328f0b2cb",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-front-wydajnosc.jpg",
+      "bytes": 74825,
+      "sha256": "9b1f00d79226c1b1f47dbc07455b5cfeb40aa5803d24efe7be8adc08a55812da",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-life.jpg",
+      "bytes": 171341,
+      "sha256": "fef6fb8ccda0f16987e06e52efa0036f050b30430897df3ce7753dff8fe56223",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-life-1.jpg",
+      "bytes": 106526,
+      "sha256": "8b31e4a14c9abd8a44e8dafcf452c3dec61384722ecbf8fa49f174c9a29ed50f",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-life-2.jpg",
+      "bytes": 167566,
+      "sha256": "6b89306ebe8fa987e248a4038da39ae7cc53ce8a22257b6db51bba7fb71c99ab",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-life-6.jpg",
+      "bytes": 113021,
+      "sha256": "e2c242c1a415f2c437f127c4fd61ff0bee35c663afdee288e1f6a94e0a5b3bc3",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/69/6951924/Osuszacz-SHARP-UD-P204P-W-life-7.jpg",
+      "bytes": 174816,
+      "sha256": "37c6da2ac4b8ba60692173e78e03fb96db869e140d65f82275f38939299daa51",
+      "width": 1500,
+      "height": 1500
+    },
+    {
+      "file": "logo-producenta.jpg",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "repo lokalne: dropshipping/materiały/logo/Sharp-logo.png -> logo_plotno.py --napraw 1200x300",
+      "bytes": 15034,
+      "sha256": "ed4ac933bcc72de566455968d998a7ac1c101cf8af3be824124637aaa2816a56",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "rejected": [
+    {
+      "file": "11.jpg",
+      "reason": "brak produktu na zdjeciu"
+    },
+    {
+      "file": "12.jpg",
+      "reason": "plik zrodla Osuszacz-SHARP-UD-P164P-W-life-4 = inny model (UD-P164P)"
+    },
+    {
+      "file": "13.jpg",
+      "reason": "plik zrodla Osuszacz-SHARP-UD-P164P-W-life-5 = inny model (UD-P164P)"
+    }
+  ]
+}
