@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T18:56:29.956Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/sprzatanie/odkurzacze-standardowe/odkurzacz-thomas-perfect-air-allergy-pure-turkusowo-bialy",
+  "slug": "thomas-perfect-air-allergy-pure",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "produkt-13.jpg",
+    "produkt-14.jpg",
+    "produkt-15.jpg",
+    "produkt-16.jpg",
+    "logo-thomas-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-zestaw-wersja-2.jpg",
+      "width": 1500,
+      "bytes": 206941,
+      "sha256": "34061183cc54627714b25a64d92f87ca5c88706e0bf33a93d93d0c3be3b476c8"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-front.jpg",
+      "width": 1500,
+      "bytes": 42189,
+      "sha256": "06d7abc94bef2d150acbd7487058dec88d3ca3ede3637b68f0a44625b344f15b"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-front-2.jpg",
+      "width": 1500,
+      "bytes": 170649,
+      "sha256": "1b172abfadbfc439f829d9932e596d7ac8812c28b5aa936bdd6a435feb8f63d7"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-bok.jpg",
+      "width": 1500,
+      "bytes": 163768,
+      "sha256": "8b00b9c8a12be4f189b7679a44012a7e9fe97ed4f846f80f4aff132115ebcc8e"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-filtr-wodny.jpg",
+      "width": 1500,
+      "bytes": 251460,
+      "sha256": "9080de6006dbdad9ce78146eac47a344b5954af9154efae187175fe014fcfbd4"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-parkiet-dywan.jpg",
+      "width": 1500,
+      "bytes": 152972,
+      "sha256": "d979f3b3088015e4a69a20ac922375f2ccbbb49bcfb707af1ba7434cdbcbcaf8"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-ssawka-do-materacy-1.jpg",
+      "width": 1500,
+      "bytes": 158429,
+      "sha256": "4297b3f87bf0aa2e6a3da52016b11ab52cabcb86184c39a720b3d1f7cfc1c2c6"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-szczelinowa-krotka.jpg",
+      "width": 1500,
+      "bytes": 32916,
+      "sha256": "fc819a2b9d17126eae764902bbac9bc757d57cf567f16ebe3688920950eba617"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-szczotka-do-mebli.jpg",
+      "width": 1500,
+      "bytes": 126360,
+      "sha256": "84575b77e5d8faf33becc7156621981984fa61793d925e4a9e91787de3551408"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-uchwyt-i-mechaniczna-regulacja-sily-ssania.jpg",
+      "width": 1500,
+      "bytes": 121401,
+      "sha256": "f457c3b4c0a72c862c818d1a6b8e01379df0ca7b325b303fc995a29c328fa554"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-filtr-zabezpieczajacy.jpg",
+      "width": 1500,
+      "bytes": 34915,
+      "sha256": "96b232adf88d09d48ea9b6073025b6705ed3f8fcbea9cc5f96bde0214f878563"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-filtr-wodny-wkladanie.jpg",
+      "width": 1500,
+      "bytes": 165568,
+      "sha256": "90b75b05c5c9d23bd74ba088d6749ba1d72c17d6113d130be7740e14633bf93b"
+    },
+    {
+      "file": "produkt-13.jpg",
+      "kind": "product",
+      "order": 13,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-otwarty-filtr-wodny.jpg",
+      "width": 1500,
+      "bytes": 158885,
+      "sha256": "3e85640a85ec9c368d07b2dc7b75754983124e363cc72bc7d6c9911a2086321b"
+    },
+    {
+      "file": "produkt-14.jpg",
+      "kind": "product",
+      "order": 14,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-filtr-wodny-oproznianie.jpg",
+      "width": 1500,
+      "bytes": 120276,
+      "sha256": "a8d7208e3ab49e3656b230ddb5b07e6bf9b16b6974c012f3e87fa232b8b8dd17"
+    },
+    {
+      "file": "produkt-15.jpg",
+      "kind": "product",
+      "order": 15,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-filtr-wodny-dzialanie-2.jpg",
+      "width": 1500,
+      "bytes": 63191,
+      "sha256": "0c9055638efd4b5e723468a60e93be88c230208ddfcafda91409a29943cd5a0c"
+    },
+    {
+      "file": "produkt-16.jpg",
+      "kind": "product",
+      "order": 16,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/86/861260/Odkurzacz-THOMAS-Perfect-Air-Allergy-Pure-filtr-wodny-dzialanie-3.jpg",
+      "width": 1500,
+      "bytes": 56240,
+      "sha256": "2d4e0226f9a286c9b67fcc0fb55c4b7cb39cb6fa8c6d9af1bf8f476cf35e969d"
+    },
+    {
+      "file": "logo-thomas-plotno.jpg",
+      "kind": "logo",
+      "order": 17,
+      "sourceUrl": "logo_plotno.py --napraw z produkty-media/thomas-aqua-allergy-family/logo-thomas-v2.jpg (źródło: https://thomas.info/wp-content/themes/thomas/assets/images/logo-footer.svg)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 16845,
+      "sha256": "060b6c209d773c5ac362ed22b22030f43737a407d0dcccd2764358ece4233bce",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
