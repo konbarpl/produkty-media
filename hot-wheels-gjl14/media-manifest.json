@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:19:47.579026Z",
+  "slug": "hot-wheels-gjl14",
+  "sourcePage": "https://www.amazon.pl/dp/B07Y94W69D (MHTML Konrada 10.12; galeria data-old-hires + A+ z alt GJL14; zywy amazon.pl NIE otwierany)",
+  "sourceNote": "Odrzucone: baner ogolny marki z innym zestawem, 2 banery 970x300, 2 kadry zdublowane z angielskim napisem.",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-hot-wheels.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/aplus-media-library-service-media/603ceaef-2986-4139-9617-56d8d03527f9.__CR0,0,2000,2000_PT0_SX1000_V1___.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 142851,
+      "sha256": "6077a43a837976c293603ffa5d8fc334a08a764a79d90e624218b318536608cf"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81q94ZM9zjL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1236,
+      "bytes": 302231,
+      "sha256": "72ae2b5c82324dc77535ebcab0f573724706ce1ad9301a0d731000d4a26ddb79"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81Mf2xin06L._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 269591,
+      "sha256": "8f80dd63e8c4d8a51dcce31c07b569ce636380862d8b6ade1c972e7027185ee4"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://m.media-amazon.com/images/I/81MZeItl5QL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1144,
+      "bytes": 304420,
+      "sha256": "d074424b6ed550b4d19acb39f18f3c1a66f7da2f8bca0b8fd1caaa5d7dc17ca5"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://m.media-amazon.com/images/I/914O2TcCLWL._AC_SL1500_.jpg",
+      "width": 1500,
+      "height": 1249,
+      "bytes": 475703,
+      "sha256": "07e1f2567850cc157f8a68397f9adc55b206c53a84f87f4d2e4bf0509252a21b"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "description",
+      "order": 6,
+      "sourceUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/aplus-media-library-service-media/76537bde-e913-4e65-be25-e29f7a0c81c4.__CR0,0,2000,2000_PT0_SX1000_V1___.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 191243,
+      "sha256": "95a8dcd55eeaed4b83d0a70bbe109fc71146e3bc40d6ad96e178ea430198f9d3"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "description",
+      "order": 7,
+      "sourceUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/aplus-media-library-service-media/da27dd9e-051e-4704-a6ba-5655d8b9373c.__CR0,0,2000,2000_PT0_SX1000_V1___.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 231562,
+      "sha256": "380ed1598484ce35cf6c82caec8feebc103d6b854ca2bca71680d9b94a751e89"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "description",
+      "order": 8,
+      "sourceUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/aplus-media-library-service-media/0a633ab5-c37a-44ee-8058-2c0c4e6e427b.__CR0,0,2000,2000_PT0_SX1000_V1___.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 226335,
+      "sha256": "e266883e57a5f1a9cf29466a1cc1fb419d2d22297cf118f8c5f69e8f5e48c8c0"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "description",
+      "order": 9,
+      "sourceUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/aplus-media-library-service-media/7c05e7d6-fdba-474e-b27f-4517526a6eaa.__CR0,0,2000,2000_PT0_SX1000_V1___.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 226861,
+      "sha256": "31dc0b33e86721804f8a3917c45b78964c31fdbde2e7b762f0f926e8b414ca18"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "description",
+      "order": 10,
+      "sourceUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/aplus-media-library-service-media/038d0bbb-65d9-4ae6-ae5b-abe2b3fc059f.__CR0,0,2000,2000_PT0_SX1000_V1___.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 229842,
+      "sha256": "7bcc2fdc376db220da85f11c2a618c74f7c7f5e3f1dcbcd1dd3856d9b52e0327"
+    },
+    {
+      "file": "logo-hot-wheels.jpg",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "repo mediow: hot-wheels-jlc05/logo-hot-wheels.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 20655,
+      "sha256": "5b4437a2f8111a381a353b9024c568f013004653b7d9fb3c2838e084176009b2",
+      "inkRatio": 0.3
+    }
+  ]
+}
