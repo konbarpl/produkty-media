@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T18:19:50.115168Z",
+  "sourcePage": "https://www.sferis.pl/ekspres-cisnieniowy-delonghi-ecam-350-15-b-i35013",
+  "slug": "delonghi-ecam350-15-b",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/9fb29e/54Q2o0J0L0T0a1B7f2p8K194D9f3a7d7.jpg",
+      "width": 1199,
+      "height": 1972,
+      "bytes": 268757,
+      "sha256": "41148e0fa86d6b8524ffbbaa712abe554b736f48153fbcf2cf0de5bd56aca385"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/bc2a6c/Y5H8g398E070R1071298s1g4A9c3E7o7.jpg",
+      "width": 1200,
+      "height": 1690,
+      "bytes": 237230,
+      "sha256": "763931413953fa4eda04cea886b6a69b3bc7d8ecb6f153c93eae90b40a9a1bbd"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/b167d5/S8V5z7R4W0v0b1J7V2Q841I4k9g3u7e8.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 143835,
+      "sha256": "65b95036ede3702cfc68a9b53b4cbd247cca1cc0ee71e4b0d35268f9a8805cee"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "detail",
+      "order": 4,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/f580d8/V2F7l3g8e0R0P1U7S2H8X1H4m9J3h7I9.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 153050,
+      "sha256": "587d96e1d355219d002b5cdf0b41a39d3c7ac342ac4a2263494d9bdc881e248e"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "detail",
+      "order": 5,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/a45383/T9J2Q2l6W0e0V1x7L2u8e1Y4x9j3L778.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 183867,
+      "sha256": "168cd9bfb1b91aceff990320aa570d844addc1a4f9e172a3036aeebc059de253"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/da4001/R7S6l395E0a0T1l7i2L8S104S9L3d7N9.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 201461,
+      "sha256": "8fb878fb61c310bb3cd0fe71759076114737c9dc23fcb340cb3bbfc14043f0b8"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 7,
+      "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23588,
+      "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
+      "inkRatio": 0.301
+    }
+  ],
+  "note": "Zdjecia z galerii JSON-LD Sferis (wariant 1200x). Bramka tozsamosci wzrokiem: czarny Dinamica ECAM350.15.B (napis DINAMICA na froncie, panel dotykowy, reczna dysza spieniacza; brak zdjec LatteCrema/ECAM350.55/.50, ECAM370/380). Odrzucone: src-05 (akcesoria: filtr wody, miarka, przewod, pasek testowy — karta nie podaje kompletacji), ikony/banery sklepu (org-*: PayPo, baner ochrony, miniatury 240x180)."
+}
