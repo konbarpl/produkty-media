@@ -4,15 +4,30 @@
   "sourcePage": "https://www.sferis.pl/ekspres-cisnieniowy-automatyczny-delonghi-ecam-21-117-sb-1450w-srebrno-czarny-i34940",
   "slug": "delonghi-ecam21-117-sb",
   "galleryOrder": [
+    "produkt-03.jpg",
     "produkt-01.jpg",
     "produkt-02.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
     "logo-01.jpg"
   ],
   "files": [
     {
-      "file": "produkt-01.jpg",
+      "file": "produkt-03.jpg",
       "kind": "product",
       "order": 1,
+      "sourceUrl": "https://dam.delonghi.com/1500x1500/assets/189473",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 108332,
+      "sha256": "9a0d8093f193eb397f89a55b94f9b33a19c0b81ddfed1630ff67e58bcaeb483d"
+    },
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 2,
       "sourceUrl": "https://www.sferis.pl/img/1200x/859a05/z9x8X5m6F0P0v1U5I9m5k341f7e0N0j9.jpg",
       "width": 1200,
       "height": 900,
@@ -22,7 +37,7 @@
     {
       "file": "produkt-02.jpg",
       "kind": "product",
-      "order": 2,
+      "order": 3,
       "sourceUrl": "https://www.sferis.pl/img/1200x/f88c4d/50u8E7P980p0h1t5D9Y5j3y197g0q0S9.jpg",
       "width": 1200,
       "height": 1680,
@@ -30,9 +45,49 @@
       "sha256": "b11a746c8b9440408999dc6146eaf7ebb87160db62ee1d2eadb0debf625c155c"
     },
     {
+      "file": "produkt-04.jpg",
+      "kind": "detail",
+      "order": 4,
+      "sourceUrl": "https://dam.delonghi.com/1500x1500/assets/185046",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 153461,
+      "sha256": "72296d8a41fb43a88398aa223d933472199d1c44b0002dc1868c8d02d4a1c79b"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "detail",
+      "order": 5,
+      "sourceUrl": "https://dam.delonghi.com/1500x1500/assets/148651",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 91686,
+      "sha256": "b6a5769c67117e14e9cae637f4a59dd06c03b31d6d204791c36383d40c26fa7e"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "detail",
+      "order": 6,
+      "sourceUrl": "https://dam.delonghi.com/1500x1500/assets/71569",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 181470,
+      "sha256": "52d417e12499d0b40bbc2a53c1ba1dba26098d1b9e618dd6339154a4a11f1b96"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://dam.delonghi.com/1500x1500/assets/71495",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 127729,
+      "sha256": "322d102d7c00f82083f3524e97d1a73edb10c82314205290ef0ae68e2df7baba"
+    },
+    {
       "file": "logo-01.jpg",
       "kind": "logo",
-      "order": 3,
+      "order": 8,
       "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
       "width": 1200,
       "height": 300,
@@ -41,5 +96,5 @@
       "inkRatio": 0.301
     }
   ],
-  "note": "Galeria karty Sferis i34940 ma tylko 2 zdjecia produktu (JSON-LD image x2, warianty 1200x). Bramka tozsamosci wzrokiem: oba = srebrno-czarna obudowa ECAM21.117.SB (napis MAGNIFICA S). Odrzucone: org b11a21 (356x552, ta sama scena co produkt-01 w niskiej rozdzielczosci), ikony funkcji 107x108 (org 679f4c, 6dbdac, e59d68, f03a21), banery i logotypy sklepu (org 4c966a, ab47e2, a89b77 PayPo)."
+  "note": "Galeria karty Sferis i34940 ma tylko 2 zdjecia produktu (JSON-LD image x2, warianty 1200x). Bramka tozsamosci wzrokiem: oba = srebrno-czarna obudowa ECAM21.117.SB (napis MAGNIFICA S). Odrzucone: org b11a21 (356x552, ta sama scena co produkt-01 w niskiej rozdzielczosci), ikony funkcji 107x108 (org 679f4c, 6dbdac, e59d68, f03a21), banery i logotypy sklepu (org 4c966a, ab47e2, a89b77 PayPo). | 11.12 22:37 dodane z oficjalnej galerii De'Longhi (delonghi.com/en/p/.../ECAM21.117.SB.html, imageGroups + c_galleryFeaturesImages, DAM 1500x1500): 189473 packshot (nr 1), 185046 panel, 148651 spieniacz, 71569 pojemnik ziaren, 71495 kuchnia. Bramka wzrokiem: srebrny front + czarny panel, napis MAGNIFICA S. Odrzucone: DAM 186005 (EcoDecalk + miarka, nie ekspres), Komputronik AMEKSDEL21117SB-1/-2 (te same ujecia co produkt-01/-02 = duplikaty)."
 }
