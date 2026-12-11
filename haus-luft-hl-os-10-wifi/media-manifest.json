@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-domu/osuszacze-powietrza/osuszacz-powietrza-haus-luft-hl-os-10-wifi",
+  "slug": "haus-luft-hl-os-10-wifi",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "logo-hausluft-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/37/3790058/Osuszacz-powietrza-HAUS-LUFT-HL-OS-10-WIFI-front.jpg",
+      "sourceLocal": "foto/02.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 23663,
+      "sha256": "b628a405c70645885875ec48b3e7f19e096e3b22675dabf608fdb10f99b50e77"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/37/3790058/Osuszacz-powietrza-HAUS-LUFT-HL-OS-10-WIFI-skos.jpg",
+      "sourceLocal": "foto/04.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 83344,
+      "sha256": "d8eedea0a71f3a09119251fcd46ba113abf5f7d54d94e406d45d19e502eaaa47"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/37/3790058/Osuszacz-powietrza-HAUS-LUFT-HL-OS-10-WIFI-aplikacja.jpg",
+      "sourceLocal": "foto/01.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 32614,
+      "sha256": "6942d6b4a4ee972a4080efa9f0e5cd6c6bd99770f56297ef75b6a2bbb587bd1f"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/37/3790058/Osuszacz-powietrza-HAUS-LUFT-HL-OS-10-WIFI-panel.jpg",
+      "sourceLocal": "foto/03.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 90669,
+      "sha256": "7cbd76096de7e15a83cad64304932dd517586d8b36e797e33db37e33cecd3676"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/37/3790058/Osuszacz-powietrza-HAUS-LUFT-HL-OS-10-WIFI-lifestyle.jpg",
+      "sourceLocal": "foto/05.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 70367,
+      "sha256": "efd99bd6844439ff49f52a62e9bd47feab80d103b95af32f192b44c2d25de3d6"
+    },
+    {
+      "file": "logo-hausluft-plotno.jpg",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "https://mpm.pl/img/cms/new_brands_logo_02.png",
+      "sourceLocal": "logo_src/hausluft_wordmark_z_mpm.png (wycinek znaku HAUS & LUFT z paska marek MPM AGD S.A., logo_plotno.py --napraw)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17463,
+      "sha256": "80d8a97d069268d3a0bef4b608b38fc546434a03addefcc22154183a8dc3c04b",
+      "inkRatio": 0.3
+    }
+  ]
+}
