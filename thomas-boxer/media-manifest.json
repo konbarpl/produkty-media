@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T18:56:57.653470Z",
+  "sourcePage": "https://www.euro.com.pl/odkurzacze/thomas-boxer.bhtml",
+  "slug": "thomas-boxer",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-thomas-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/124033253961/e411f560bcd852a319649e30d41399af/thomas-boxer,124033253961_5.webp",
+      "sourceCapture": "MHTML Konrada 11.12.2026 (euro.com.pl, CDN 403 dla curl)",
+      "note": "zestaw: korpus + ssawki + koncentrat",
+      "width": 2000,
+      "height": 1252,
+      "bytes": 239188,
+      "sha256": "8bb5dd2d1f093ae3356b4f5cf1f76c1a211384784749c8aec51d9ab97e26852e"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/124033253961/2a7bbfff8cc647a05f6e3db43335c155/thomas-boxer,124033253961_5.webp",
+      "sourceCapture": "MHTML Konrada 11.12.2026 (euro.com.pl, CDN 403 dla curl)",
+      "note": "korpus z ssawką do prania dywanów",
+      "width": 1335,
+      "height": 2000,
+      "bytes": 202304,
+      "sha256": "02202b91736935646ac605925552727e291724d5ca280018b9d0c6925bd17234"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/124033253961/112e960b148f13a76dd1e3fac95e8184/thomas-boxer,124033253961_5.webp",
+      "sourceCapture": "MHTML Konrada 11.12.2026 (euro.com.pl, CDN 403 dla curl)",
+      "note": "korpus ze ssawko-szczotką parkiet-dywan",
+      "width": 1335,
+      "height": 2000,
+      "bytes": 215708,
+      "sha256": "833e2989ad11f65854cce6e49496c4323f9f0764925cac2866a5bd98b722034e"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/124033253961/bccfeba92034f7d13099f38a39dd7030/thomas-boxer,124033253961_5.webp",
+      "sourceCapture": "MHTML Konrada 11.12.2026 (euro.com.pl, CDN 403 dla curl)",
+      "note": "korpus z rurą i ssawkami w schowku",
+      "width": 1387,
+      "height": 2000,
+      "bytes": 220827,
+      "sha256": "a3f0666e37853629e4db89122b148dbe4c050c5783e1accac389f0210ed35767"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/124033253961/a05036b7d9b6bcd5cad6bc6626339b/thomas-boxer,124033253961_5.webp",
+      "sourceCapture": "MHTML Konrada 11.12.2026 (euro.com.pl, CDN 403 dla curl)",
+      "note": "korpus bok/tył",
+      "width": 1579,
+      "height": 2000,
+      "bytes": 206007,
+      "sha256": "d8b56989933811a7655dc5fe0ed2e15827200636f09b2877596b028836ee683f"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/124033253961/221f6d8495f12d9277c88995659a4563/thomas-boxer,124033253961_5.webp",
+      "sourceCapture": "MHTML Konrada 11.12.2026 (euro.com.pl, CDN 403 dla curl)",
+      "note": "korpus front",
+      "width": 1414,
+      "height": 2000,
+      "bytes": 155422,
+      "sha256": "2c9e941b9cb880c805d046165ac91d3ad61368a36f2d07e97caba9458ab5bc92"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/124033253961/2fc33afb026af13d2f9ae7175bc418fb/thomas-boxer,124033253961_5.webp",
+      "sourceCapture": "MHTML Konrada 11.12.2026 (euro.com.pl, CDN 403 dla curl)",
+      "note": "akcesoria + koncentrat ProTex",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 98995,
+      "sha256": "57f493f9bfb288be0b9533a0a5a51b6e6cb2baece220baa0b047e461bd9b0fbb"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/124033253961/901ceb9387b9b0fac05c4f0a7f9aed5e/thomas-boxer,124033253961_5.webp",
+      "sourceCapture": "MHTML Konrada 11.12.2026 (euro.com.pl, CDN 403 dla curl)",
+      "note": "pranie tapicerki ssawką",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 91320,
+      "sha256": "c7dd28be774028f72a5eca502ae95d84d356eba870a4cd5d60e1821dadc7f0d9"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/124033253961/d5049336b289f4537c483ec8e539c44c/thomas-boxer,124033253961_5.webp",
+      "sourceCapture": "MHTML Konrada 11.12.2026 (euro.com.pl, CDN 403 dla curl)",
+      "note": "odkurzanie bagażnika auta",
+      "width": 2000,
+      "height": 1954,
+      "bytes": 1176559,
+      "sha256": "991d6a57f0e0ce4ba4a6718eca18c6eadd125c5ff4ccf2d6a6b1102de7a24be9"
+    },
+    {
+      "file": "logo-thomas-plotno.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "repo produkty-media/thomas-perfect-air-allergy-pure/logo-thomas-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 16845,
+      "sha256": "060b6c209d773c5ac362ed22b22030f43737a407d0dcccd2764358ece4233bce",
+      "inkRatio": 0.3
+    }
+  ]
+}
