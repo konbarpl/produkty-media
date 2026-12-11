@@ -148,7 +148,8 @@
       "bytes": 10355,
       "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
       "height": 300,
-      "inkRatio": 0.3
+      "inkRatio": 0.3,
+      "width": 1200
     }
   ],
   "dropped": [
