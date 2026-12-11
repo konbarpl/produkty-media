@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:50:48.812145Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/ekspresy-i-kawa/ekspresy-cisnieniowe/ekspres-mova-s20-pro-srebrny",
+  "slug": "mova-s20-pro",
+  "uwaga": "ETAP 1 (11.12.2026): 15 z 25 zdjec galerii karty Media Expert (gallery_1500_1500), sprawdzone wzrokiem (wersja srebrna S20 Pro). Odrzucone: lifestyle-5..9 i 15 (pliki 13-17, 23 = wersja ciemna/czarna), lifestyle-10 (18, fragment innego, bialego urzadzenia), lifestyle-11 (19, inny panel sterowania - 4 ikony, 2 przyciski), lifestyle-12 (20, jasna obudowa niepewna), lifestyle-16 (24, przekroj na czarnym tle, obudowa ciemna). Packshot na bialym tle = produkt-01. Logo marki na koncu (plotno 1200x300 z --napraw).",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "lifestyle-01.jpg",
+    "lifestyle-02.jpg",
+    "lifestyle-03.jpg",
+    "lifestyle-04.jpg",
+    "lifestyle-05.jpg",
+    "lifestyle-06.jpg",
+    "lifestyle-07.jpg",
+    "logo-mova-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 176288,
+      "sha256": "a4e471a776f123e27bec6f1833e8532b2341ca648e582d51836d569146deb1f7"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 198798,
+      "sha256": "82e921ea9075a3e47a00671febb2e63ea28b68097f95610231fb8e0c044d0909"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 220110,
+      "sha256": "1153e9cd5869d92c2f4b82ce5b056fd8b5fbe29aca5ecd576223bc17129aac59"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 188760,
+      "sha256": "7bed5c6578da2e9ba86fbaa2bcaf2dee3533f10362cda4c6cd7779ed800a5508"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-5.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 96926,
+      "sha256": "e9ced2fec8da49b547107b2bbd8505cbe2c41251c8e3353887aae4a98a0c42d6"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-6.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 178038,
+      "sha256": "b32277100cf851776caff9f004f4cc4e0039086a7fe25e750019705a94199d20"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-7.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 143254,
+      "sha256": "87a1faf6d21143cafe94c13f277323d85a94bca5b6fbbd5946c3e23ee8682f8c"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-8.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 183630,
+      "sha256": "c68654f33c53fb6cc49f20d048e9a65b6c8f1a4d1253178690e4c84b1bcaaa3f"
+    },
+    {
+      "file": "lifestyle-01.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-lifestyle-1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 203108,
+      "sha256": "4b337280fc0ec25aa7da3bcf8a843641f3994b061d537b662c2b903fa613880f"
+    },
+    {
+      "file": "lifestyle-02.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-lifestyle-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 116431,
+      "sha256": "c67f8fd4e77d08c84bdcabf493e96a638dd4c034c842710bbb6bf7aa1db9935c"
+    },
+    {
+      "file": "lifestyle-03.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-lifestyle-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 202703,
+      "sha256": "adf90d962d675a769473addde501b58fbaca2c5a8155558ebdaf1765a2949d8b"
+    },
+    {
+      "file": "lifestyle-04.jpg",
+      "kind": "lifestyle",
+      "order": 12,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-lifestyle-4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 142550,
+      "sha256": "c7f7a82f6a9ef60f6052bbb40eba6b6397e4677ffe0dda4153a45cbe2405899b"
+    },
+    {
+      "file": "lifestyle-05.jpg",
+      "kind": "lifestyle",
+      "order": 13,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-lifestyle-13.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 151307,
+      "sha256": "6b9102a6071db1e82a9b25150615000ace70b2c4d7afe6c937676e246b4653c1"
+    },
+    {
+      "file": "lifestyle-06.jpg",
+      "kind": "lifestyle",
+      "order": 14,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-lifestyle-14.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 180062,
+      "sha256": "3b019bbae540c6c4001bb179f04b495cb2163f9bbd518e757e21672a10fe7a42"
+    },
+    {
+      "file": "lifestyle-07.jpg",
+      "kind": "lifestyle",
+      "order": 15,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/88/8804383/Ekspres-MOVA-S20-Pro-Srebrny-lifestyle-17.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 183920,
+      "sha256": "119d0dc30dc8479431ea1b74ad6b9abb1b0850e5592ca0b8940df66140279fa1"
+    },
+    {
+      "file": "logo-mova-plotno.jpg",
+      "kind": "logo",
+      "order": 16,
+      "sourceUrl": "dropshipping/materiały/logo/mova LOGO.jpg (logo_plotno.py --napraw)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15207,
+      "sha256": "55e4c069eaad2971d22992f6299328e9db00c71e7c6649f826fa3d8bf71cda86",
+      "inkRatio": 0.3
+    }
+  ]
+}
