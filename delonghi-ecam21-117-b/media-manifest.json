@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:57:09.626601Z",
+  "sourcePage": "https://www.sferis.pl/ekspres-cisnieniowy-automatyczny-delonghi-ecam-21-117-b-1450w-czarny-i34941",
+  "slug": "delonghi-ecam21-117-b",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/e43338/A6M0Z6x5t0I0N1Y579W9p2a1l0X8B7b4.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 132880,
+      "sha256": "2153d16ccea83beca910936c6623e979266c02e804bab6de37d025a28c61ff4b"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/8e220b/U8F0c299d000x1p5r9T9S2a1U0r8E7n5.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 108582,
+      "sha256": "c9936f1e02e4957071b75b4d39e2a2c477ea86227298dc29014c20ed65e9e9b4"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/6bb942/Q096u5j8B0A041A5M9Y922a1n0k8r7B5.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 144109,
+      "sha256": "44021fd50a01d597b3d98e9265261ebea8d04dee73085b622774dcc60e051600"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/221e03/X6G809y8j0Q0W1N5q9b972j1w00847f6.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 248579,
+      "sha256": "13ca9f212fa46fbbea1b97dbc0b817432150d84851754610ba6b78613e2aace1"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/f4f726/U8I432i0k0q0J1t5w9H9b2I1b0J8W7Z6.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 148510,
+      "sha256": "067a8a07075ea54df6f3e1701c51cecd7920c28a097bffb376d2ec29fe4a8618"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23588,
+      "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
+      "inkRatio": 0.301
+    }
+  ],
+  "note": "Zdjecia z galerii JSON-LD Sferis (wariant 1200x). Bramka tozsamosci wzrokiem: czarny ECAM21.117.B (brak zdjec .SB/.W). Odrzucone: src-04 (naklejka z kodem kreskowym fabrycznym), src-07 miarka i src-08 odkamieniacz EcoDecalk (karta nie potwierdza kompletacji), ikony/banery sklepu (org-*), org-05 (387x604, niska rozdzielczosc)."
+}
