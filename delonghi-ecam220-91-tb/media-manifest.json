@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:53:15.587281Z",
+  "sourcePage": "https://www.sferis.pl/ekspres-cisnieniowy-delonghi-ecam220-91-tb-i776184",
+  "slug": "delonghi-ecam220-91-tb",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/876869/J8N571l0d0N0h1k7D9f0n9h0B0Q3F5f0.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 136759,
+      "sha256": "ea8bd64037d91c5d7ff4777fc272e7e6a2f092c78cdd1b7826462a0035b3f56c"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/103805/E1X306p0W0F0T1O7e9X079e0t0r3f4f8.jpg",
+      "width": 1200,
+      "height": 1684,
+      "bytes": 283594,
+      "sha256": "c11bfaf771cbe7f5956c1e3ccad4f1ac2fa3f621b4bf41e5f4d6f736dd837ab9"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/66e5e2/G8Y5r8L9A0G0b1P7z9a0J9s0u0Q314K7.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 197175,
+      "sha256": "636fb6407b425b41de048218087e67f00c46deb7cb4d9c681a45680e546ef32f"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/f71364/V2L7o9s0d030U1x7A9s0x9C0d083D459.jpg",
+      "width": 1200,
+      "height": 800,
+      "bytes": 233779,
+      "sha256": "ff862b6b937da7fca61e8f701a4526fdfba8c33bdfaa6f9b92c44667dc81f820"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 5,
+      "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23588,
+      "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
+      "inkRatio": 0.301
+    }
+  ],
+  "note": "Zdjecia z galerii JSON-LD Sferis (wariant 1200x z HTML). Bramka tozsamosci wzrokiem: przyjete tylko zdjecia z tytanowym frontem ECAM220.91.TB (src 7,5,4,6); odrzucone src 1,2,3 = srebrny front (wariant .SB). Logo na koncu."
+}
