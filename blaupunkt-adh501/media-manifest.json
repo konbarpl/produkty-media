@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-domu/osuszacze-powietrza/osuszacz-blaupunkt-adh501",
+  "slug": "blaupunkt-adh501",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "logo-blaupunkt-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/18/1857131/Osuszacz-BLAUPUNKT-ADH501-front.jpg",
+      "sourceLocal": "foto/01.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 53074,
+      "sha256": "bd2ecc14160556ee8cc5d2ae6c7fcf1271bee8faccc76458440021bb86d77e34"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/18/1857131/Osuszacz-BLAUPUNKT-ADH501-bok.jpg",
+      "sourceLocal": "foto/02.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 81361,
+      "sha256": "5e0c7e3136163252e45f8e2e8ead73bac10d2deab9ca3123422f2da6fbfc3c58"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/18/1857131/Osuszacz-BLAUPUNKT-ADH501-bok-1.jpg",
+      "sourceLocal": "foto/03.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 79228,
+      "sha256": "fabf0ed81bb7d1dd6e582ea96038497e19936a3722580cbba36194c02cc79bb8"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/18/1857131/Osuszacz-BLAUPUNKT-ADH501-z-tylu.jpg",
+      "sourceLocal": "foto/04.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 80152,
+      "sha256": "d6ae5d00419c12d9349989728b5181c5bf34f47c6b1157f04bbcbc9b0b9cb3da"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/18/1857131/Osuszacz-BLAUPUNKT-ADH501-wymiary.jpg",
+      "sourceLocal": "foto/05.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 111186,
+      "sha256": "e42a6b9b8f8bd95da40a5802ff3738f021d6e1e496de4198e73e229de596217c"
+    },
+    {
+      "file": "logo-blaupunkt-plotno.jpg",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "logo_plotno.py --napraw z produkty-media/_logo/logo-blaupunkt.jpg (wspólne logo marki; oryginał 1400x356 nie przeszedł bramki płótna)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13824,
+      "sha256": "fd16db025b9c5e9cb72bd61f19ade1c0b12ddeeb6f29a411dbe49d7d77dc94f3",
+      "inkRatio": 0.301
+    }
+  ],
+  "note": "Zdjęcia z karty Media Expert ADH501 (pobrał pomocnik G124 11.12; bramka tożsamości wzrokiem przez wykonawcę 11.12 na kontaktówce _tmp/g124-osuszacze-2026-12-11/blaupunkt-adh501/_kontaktowka.jpg — wszystkie 5 = biały osuszacz Blaupunkt ADH501: front, bok, bok z wysuniętym zbiornikiem, tył, wymiary; bez napisów o gwarancji/cenach/znaków sklepu). Nr 1 = packshot na białym tle (front). Logo Blaupunkt na końcu."
+}
