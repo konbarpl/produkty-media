@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:27:07.870614Z",
+  "sourcePage": "https://www.sferis.pl/ekspres-cisnieniowy-delonghi-ecam-450-65-s-i368600",
+  "slug": "delonghi-ecam450-65-s",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/df2b1d/07Y029f7Y0o0r11743B8y848h189H7z9.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 125017,
+      "sha256": "3e15faf72845ed6d9ad497529c338f6ed89aaeea29a7a3db9899591b1c30a8ae"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/ab2d6b/F8W876G7A0i0A1a73308L8H8e1n9l7J9.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 118607,
+      "sha256": "12456595686ab7c63dd2eb444d578c5e0352595cc3fdb81a780ca6f768f29cd0"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/179569/S6F09487q000L1t7K3q8n8l8i1Z9N820.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 251279,
+      "sha256": "1f82210cdcffc1b7cc89b1e9dd2129b379f10ee5bd584d21b12f2390178489a2"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/2f48b6/33O9h0J8o07021F7o3I83858j1n9H8z0.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 272593,
+      "sha256": "7e07d547e5d6ea01c5fc0e8384b5e2243571c0ea1712e88924367ad0ffab7716"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/01772f/F3G5E9r3R0K0B1h7H3l8D8I8S1E9W8a0.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 212345,
+      "sha256": "e7dfa7d6f96964f4253793a4946ed9028e5c5b02d8bd2c9915c381a929c80be2"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/ed6150/X0O597L5h0c0U177q3B8D8J8o1P9b8z1.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 213400,
+      "sha256": "b93ce5ab38ccebd7692189214642f5d5fe2ad1985914c8a024edc13157cc2bd9"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 7,
+      "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23588,
+      "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
+      "inkRatio": 0.301
+    }
+  ],
+  "note": "Zdjecia z galerii JSON-LD Sferis (wariant 1200x; org=404). Bramka tozsamosci wzrokiem: srebrny front ECAM450.65.S, brak zdjec wariantu .G."
+}
