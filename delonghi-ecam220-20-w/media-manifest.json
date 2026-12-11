@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T18:39:37.513262Z",
+  "sourcePage": "https://www.sferis.pl/ekspres-cisnieniowy-delonghi-ecam-220-20-w-i499856",
+  "slug": "delonghi-ecam220-20-w",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/1f01c2/O6I321s2O0L0E1M733r8D5U036G4i2x3.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 119468,
+      "sha256": "4bbcb95a40d88cacbb7e37007bd85b72b6ffdbe062d7d5e99f30c754f15274fe"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/c61da0/P9T3Q8P5D0n051Z7R3M8h5x0l6c4V2e2.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 171944,
+      "sha256": "c370031ba664e5b617e1f073e437c7b0481981af0b994dd681d62a0eeaeac64d"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/1985a5/Q3P5M889P0D0K1G7V3h8c5k0G6G4a2M2.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 175336,
+      "sha256": "f9e73127da69bd13ee40553d4eb0e2ebf1ce4463431ffc2b25c5681999a5cd13"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/fc3bd7/I2S4S2N9W0v0Q1N793b8s5z0x62452C3.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 163088,
+      "sha256": "c5a3a2f2c4f19c5e2aa879e4ed9cfcb5f538ecd3451500d8137dd1201cd07e38"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/59eacb/D9Q7a4w6Y0Z0e137w3c8J5R0l6R4U2j2.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 193342,
+      "sha256": "608e115510aa4e69ddd574d8d8f3a8009da0985a56de68fa27a424f6f0492f3e"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/0506d2/W0D3s8d1R0v041f773B895z016K4O2V3.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 233189,
+      "sha256": "cb6f1067dc64f52f1f09276c5b917855c453206269b6c7cab5ca1194f922c46b"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 7,
+      "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23588,
+      "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
+      "inkRatio": 0.301
+    }
+  ],
+  "note": "Zdjecia z galerii JSON-LD Sferis (wariant 1200x z HTML). Bramka tozsamosci wzrokiem: wszystkie 6 zdjec pokazuje bialy ECAM220.20.W (bialy front, panel dotykowy, napis Magnifica Start); kolejnosc src 1,3,5,6,4,2 (packshot na bialym tle pierwszy). Logo na koncu."
+}
