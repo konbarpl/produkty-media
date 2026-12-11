@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:17:12.152561Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-domu/osuszacze-powietrza/osuszacz-powietrza-stadler-form-theo-bialy",
+  "slug": "stadler-form-theo-bialy",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "logo-producenta.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/20/2044801/Osuszacz-STADLER-FORM-Theo-Bialy-front__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 23603,
+      "sha256": "a6c5cedb01055554e1a285e2037a33e83e593f5de87a4f45e02b79dd61e70787"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/20/2044801/Osuszacz-STADLER-FORM-Theo-Bialy-front-1__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 25402,
+      "sha256": "57d0116f0d5574c0ed8d20897f3718599861dd9948b6f9b7fd78c2d4d03e84aa"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/20/2044801/Osuszacz-STADLER-FORM-Theo-Bialy-bok__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 24949,
+      "sha256": "de8bbd8942034c51379ab2b544fcb43023a0ae444f80a7ad500cf86e730f6af6"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/20/2044801/Osuszacz-STADLER-FORM-Theo-Bialy-przod__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 21635,
+      "sha256": "34caeebb6a875c2396ccde5280c42ca4b5cb3c04f78c3e5f2dca0dc90b518fc4"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/20/2044801/Osuszacz-STADLER-FORM-Theo-Bialy-budowa__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 51710,
+      "sha256": "9ee09ebf9091850383d56cc5ae1aef9269059d3d56ffd6f53d4e9cd15185038a"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/20/2044801/Osuszacz-STADLER-FORM-Theo-Bialy-od-gory-sterowanie__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 30782,
+      "sha256": "86bc22bcb3e15f4736ff36defae91cb3aedc42f5c666dbf94b3fa565c12b08cc"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/20/2044801/Osuszacz-STADLER-FORM-Theo-Bialy-obraz-lifestyle-1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 137780,
+      "sha256": "9ca1bb69462b76327943193b00af603e12943386649c0887dfa0c1219abd6cb1"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/20/2044801/Osuszacz-STADLER-FORM-Theo-Bialy-obraz-lifestyle-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 121638,
+      "sha256": "2759bead533bd1749e1704da1db335f1e826e29d1063fff4b1d5821966b47e12"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/20/2044801/Osuszacz-STADLER-FORM-Theo-wymiary.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 58473,
+      "sha256": "40a15432d05aad35a61cde94dfb031dcee8bebbdd36a5387f621c1933b0681dc"
+    },
+    {
+      "file": "logo-producenta.jpg",
+      "kind": "logo",
+      "order": 1,
+      "sourceUrl": "local:dropshipping/materiały/logo/STADLER FORM LOGO.jpg (logo_plotno.py --napraw 1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 16605,
+      "sha256": "cf97b81bcf28984a6075244e7bd61825590ee905589dfac5880864cb16dc2dff",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0,
+  "note": "Zdjęcia z karty Media Expert (pobrane przez pomocnika g124 11.12.2026, bramka tożsamości wzrokowa wykonawcy: 9/9 Theo biały; 04 = widok frontalny, 01 = ujęcie 3/4 — nie duplikat)."
+}
