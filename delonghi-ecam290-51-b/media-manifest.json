@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:27:53.836591Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/ekspresy-i-kawa/ekspresy-cisnieniowe/ekspres-delonghi-ecam290-51-b",
+  "slug": "delonghi-ecam290-51-b",
+  "uwaga": "ETAP 1 (11.12.2026): 10 zdjec z galerii karty Media Expert (gallery_1500_1500), wszystkie z kodem ECAM290.51.B w nazwie pliku, sprawdzone wzrokiem (czarny, karafka LatteCrema). Packshot na bialym tle = produkt-01. Logo marki na koncu.",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "lifestyle-01.jpg",
+    "lifestyle-02.jpg",
+    "lifestyle-03.jpg",
+    "lifestyle-04.jpg",
+    "lifestyle-05.jpg",
+    "lifestyle-06.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/55/5524556/Ekspres-DELONGHI-Magnifica-Evo-ECAM290.51.B-front.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 157750,
+      "sha256": "3a456e658e0532af851fe88d123879993e3acfffc5caf59db5c0b21c84c522c4"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/55/5524556/Ekspres-DELONGHI-Magnifica-Evo-ECAM290.51.B-skos.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 146909,
+      "sha256": "e2c6bbc4906c80fac1b01c925869a2f31c73ab4cd365fcf76153270b3f75c35e"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/55/5524556/Ekspres-DELONGHI-Magnifica-Evo-ECAM290.51.B-wylewka.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 125273,
+      "sha256": "c8ed59119daee1044db5998ecb803f6bdd0bee2b70324181b76145dacc323321"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/55/5524556/Ekspres-DELONGHI-Magnifica-Evo-ECAM290.51.B-panel.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 171542,
+      "sha256": "d7c0ad624aeeda1f5f5d0c761a6a256a6ebb9b3fb2ec8ed745e6a1b098ad582e"
+    },
+    {
+      "file": "lifestyle-01.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/55/5524556/Ekspres-DELONGHI-Magnifica-Evo-ECAM290.51.B-lifestyle1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 187826,
+      "sha256": "9c0770e962a5d95a05cd3575bc73e9ade531422bf6d82a07571675fc96448870"
+    },
+    {
+      "file": "lifestyle-02.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/55/5524556/Ekspres-DELONGHI-Magnifica-Evo-ECAM290.51.B-lifestyle2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 159448,
+      "sha256": "f70aee383567d2458191befd5b236b92daad7ef1f9fae991ade3889ca0764c46"
+    },
+    {
+      "file": "lifestyle-03.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/55/5524556/Ekspres-DELONGHI-Magnifica-Evo-ECAM290.51.B-lifestyle3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 160421,
+      "sha256": "e2179f527045afc0fc0e24004094487b9d43f1a81ec08c083caf69a4eb5c2d7f"
+    },
+    {
+      "file": "lifestyle-04.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/55/5524556/Ekspres-DELONGHI-Magnifica-Evo-ECAM290.51.B-lifestyle4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 150457,
+      "sha256": "7cf3f576ccd046163ebe34b2882caadc579e74cc495e25e007a66c8731a64524"
+    },
+    {
+      "file": "lifestyle-05.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/55/5524556/Ekspres-DELONGHI-Magnifica-Evo-ECAM290.51.B-lifestyle5.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 168021,
+      "sha256": "47ec6f25898092a8283a209af95d2c1230e475ecf097cf77fd95b18bf00ea335"
+    },
+    {
+      "file": "lifestyle-06.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/55/5524556/Ekspres-DELONGHI-Magnifica-Evo-ECAM290.51.B-lifestyle6.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 137953,
+      "sha256": "f021bec007c2d4f2d5a875efd7880dd6a2b1c1489d21060c2cf55e50fed1af95"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23588,
+      "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
+      "inkRatio": 0.301
+    }
+  ]
+}
