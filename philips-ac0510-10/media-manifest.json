@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11",
+  "slug": "philips-ac0510-10",
+  "sourcePage": "https://www.amazon.pl/dp/B0H6JH1B5F",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-09.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "philips-logo-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/51kVo2yms+L._AC_SL1000_.jpg",
+      "width": 694,
+      "height": 790,
+      "bytes": 43507,
+      "sha256": "b311478848441bc1567866b3665801d0609d34aa454b064627cb51f3b5a67556",
+      "pixelSha256": "e4e664430ad4b7250f44124958b95cb61c7e97828958696d316c9c0b3180c505",
+      "order": 1,
+      "sourcePage": "https://www.amazon.pl/dp/B0H6JH1B5F"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/518ZrdikBDL._AC_SL1000_.jpg",
+      "width": 614,
+      "height": 828,
+      "bytes": 40642,
+      "sha256": "3127322bfde68d9c9554c5e2ed22d0288abdc7fb93373c774349db24fd5b9410",
+      "pixelSha256": "afa0424537bbc8630a481d3bd30e132609b8236a08c6ca7ed8d6a73371021f3d",
+      "order": 2,
+      "sourcePage": "https://www.amazon.pl/dp/B0H6JH1B5F"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/51z85PsHOVL._AC_SL1000_.jpg",
+      "width": 761,
+      "height": 887,
+      "bytes": 60666,
+      "sha256": "700a0e23f6836fd08ca7ebf6ab92e8a98f6dcc14101a61933a6f05ec0594f58c",
+      "pixelSha256": "cae59a58c7e30d03516a8f2111c39f6400ed1e50563de043f55debca713f83dd",
+      "order": 3,
+      "sourcePage": "https://www.amazon.pl/dp/B0H6JH1B5F"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/61RgE9lcs4L._AC_SL1000_.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 99485,
+      "sha256": "70ffe66047588f7c309b9d260dbb23a9cea513bb9ff62390fe851bd01c2180d7",
+      "pixelSha256": "14200443c1fcfdf8264174394beaca5d14bef2893e411aa7001fdf1cc0962074",
+      "order": 4,
+      "sourcePage": "https://www.amazon.pl/dp/B0H6JH1B5F"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/61R1WlzfuzL._AC_SL1000_.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 118055,
+      "sha256": "873c91491e798c448cf104bd5fd325da8975de6b1cc28d914f52f80beeb2ebdd",
+      "pixelSha256": "0150c08fbc60b2bc377c1abf6d5da4466de01c2053bf225b0f3d4b518780e565",
+      "order": 5,
+      "sourcePage": "https://www.amazon.pl/dp/B0H6JH1B5F"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/71pcFUOsqfL._AC_SL1000_.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 149157,
+      "sha256": "044224fdae30ca2929c7274a7d8d251a10824f14fbbc4e9dda4624a698505aae",
+      "pixelSha256": "65962955dd0ad9f1d9e8c05d1ea721f6c468f99cab89636f617f2daf5a3dca18",
+      "order": 6,
+      "sourcePage": "https://www.amazon.pl/dp/B0H6JH1B5F"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/61ciUAsYGIL._AC_SL1000_.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 115485,
+      "sha256": "234ac64d137473d6d4804c549b0927ebfc9537caa422f506facea5b3172c3b4a",
+      "pixelSha256": "3b3dd370f4669b37fb18593c36ac5e0571080744b4dcf2b60cc807434d9f4bf0",
+      "order": 7,
+      "sourcePage": "https://www.amazon.pl/dp/B0H6JH1B5F"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/61F4e4tUb-L._AC_SL1000_.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 94274,
+      "sha256": "cf16f810f53db73ff8d0905b640ef71072972ba75b0b11386c772a75f76d8997",
+      "pixelSha256": "1f82200cbabcc96e2639057fa92c391e41581e5f468e5f2ecbd74fa085fafc12",
+      "order": 8,
+      "sourcePage": "https://www.amazon.pl/dp/B0H6JH1B5F"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "sourceUrl": "https://m.media-amazon.com/images/I/616-ubrYWmL._AC_SL1000_.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 97689,
+      "sha256": "8d356c2b9129fda0ade13835365026fee2dec479bb84e6ea044d79d036026aa7",
+      "pixelSha256": "b75737f53af770c9578dcf3866120a207e29f31eab3f143f4b67ae825ad38827",
+      "order": 9,
+      "sourcePage": "https://www.amazon.pl/dp/B0H6JH1B5F"
+    },
+    {
+      "file": "philips-logo-plotno-v2.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceFile": "C:\\Users\\konra\\Documents\\claude code\\dropshipping\\materiały\\logo\\philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ],
+  "review": {
+    "contactSheet": "C:\\Users\\konra\\Documents\\claude code\\claude\\erli-research\\_tmp\\nowe-erli-2026-12-11\\philips-ac0510-10\\kontaktowka.jpg",
+    "mainImage": "produkt-01: packshot AC0510/10 na bialym tle (dekoracja kwiatowa); karta Amazon z numerem modelu AC0510/10",
+    "identity": "9/9 zdjec z galerii karty B0H6JH1B5F (Numer modelu AC0510/10); bialy cylinder z logo PHILIPS, pudelko 500 Series; zero duplikatow pikselowych",
+    "excluded": "brak"
+  }
+}
