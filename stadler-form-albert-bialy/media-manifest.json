@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:55:34.502844Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-domu/osuszacze-powietrza/osuszacz-stadler-form-albert",
+  "slug": "stadler-form-albert-bialy",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-producenta.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-przod__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 36835,
+      "sha256": "415523de1fb43f3fb1999d8c1088e6884a3c9eac75b314c15d089b6eb7e689dc"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-front__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 49544,
+      "sha256": "a550ecd0de5e34f81027478fab0519858a59b8e9461bf9ec986a75676102b488"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-bok__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 33824,
+      "sha256": "c9c19e08e81e6bc8a9b3db6206ea31ac17feae709b4df7ef223828089995fd7c"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-gora-panel-sterowania__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 67852,
+      "sha256": "9fa641e0bf2e024b5144d7f97bb3261122c9b028ba60573419fadbaf70fc0ac9"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-waz-odprowadzajacy__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 102035,
+      "sha256": "b806d1d06ebf40d836fc2a6a8a912f4f59aa909bfd3039972c576f1e2d71928e"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-zbiornik-na-wode__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 88219,
+      "sha256": "eac1becb4d7afafd15eb8910059ed145ea9c2f534d43fb12d2c323a489e73922"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-automatyczna-raczka__1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 98399,
+      "sha256": "20d648e23a7e6194433edadc2544340db7c7f763aabb363c45e123e35b2856d0"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-obraz-lifestyle-1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 150673,
+      "sha256": "c479c75a235c427c4b14ce1b6d9e3e627ec67c3f784ff7c110fb151b8e5dc716"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-obraz-lifestyle-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 216554,
+      "sha256": "ac24df5d11b7cec39c8fc60ad8137f9b512aeb98f3896a264186de0bc3a0c1fb"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-obraz-lifestyle-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 164416,
+      "sha256": "52445d53c95382c1c7c1264725add5cd41ffb17476269e419ea580866833f522"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-obraz-lifestyle-4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 221190,
+      "sha256": "af274326c21a2362c2800eb5d8126ffacde3f9a33f5b35bb6aed134b81ec65b0"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/77/777868/Osuszacz-STADLER-FORM-Albert-wymiary.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 62530,
+      "sha256": "2a6f594760a815a42603a809283502fdc7a26f4097e6ceda0160ead39a90f3b6"
+    },
+    {
+      "file": "logo-producenta.jpg",
+      "kind": "logo",
+      "order": 1,
+      "sourceUrl": "local:dropshipping/produkty listy/produkty-media/stadler-form-theo-bialy/logo-producenta.jpg (gotowe płótno Stadler Form, bramka OK — dopisek dyrygenta g124 11.12)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 16605,
+      "sha256": "cf97b81bcf28984a6075244e7bd61825590ee905589dfac5880864cb16dc2dff",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0,
+  "note": "Zdjęcia z karty Media Expert (pobrane przez pomocnika g124 11.12.2026); bramka tożsamości wzrokowa wykonawcy (kontaktówka): 12/12 Albert biały; 01 = packshot na białym tle; opis-05 = rysunek z wymiarami 655x350x252 mm; logo Stadler Form na końcu."
+}
