@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/EP2230_10.assets",
+  "slug": "philips-ep2230-10",
+  "kod": "EP2230/10",
+  "ean": "5906063272307",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_674d5c773c4203380f7049cbab6258747c118b78?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "RTP EP2230_10 — packshot 3/4 z cappuccino, białe tło (MINIATURKA)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 166989,
+      "sha256": "2d9d0a96e2c9a1e53261fbf4604eaf01c35355d46a67a58fc560c7123895ef13"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_a1fe5461c66fdeadbc8f34182cccfab907b379c2?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "A1P EP2230_10 — packshot z przodu z LatteGo i cappuccino",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 155203,
+      "sha256": "6d938564f714f8d22928adf022f283a99313412c4a5b8b68ee5f1a5bc526b18e"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_71aed300753e76f352257a2640ec5c547e803765?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "A2P EP2230_10 — ujęcie 3/4 z drugiej strony",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 160496,
+      "sha256": "850d5059d867ed190d65997561d5bc92b48339306f619b8e70fdae6011ae5977"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_64dd99999ee0fe8b4a0f42a62536c5ecde284559?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "A3P EP2230_10 — packshot z przodu bez filiżanki",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 158892,
+      "sha256": "0718426b824e6317e37764d379954f346d9e07338b773f370065dbbdec659163"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_221fdeb86d59648637cb61c4cfc37b5ee6fdf5e4?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL Intuitive touch control panel - EP2230/10 — panel dotykowy",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 276493,
+      "sha256": "ef51fd4609660d24d1eafbc2f57c03921bb3e61a2c90f6334955a6ad39f6a287"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_662484619981892f720c22f8a093025fa34089e0?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL Coffee Choice - EP2230/10 — regulacja mocy i ilości",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 152591,
+      "sha256": "b51c1757cbbfb999a1f5944365e3fdb9ba26743a149f56dad90d174f2fbf4540"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_3f051a9e187d6df5f6536ff9db4a21c72f767ad3?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL Tube-free frother (lattego) — mycie LatteGo pod kranem",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 246765,
+      "sha256": "631f8bb51bdc5cc1d2337ffee5a341361ba5339756b21064d174048c61ab7261"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_e9cf8c9eebee52df0fc7d0b058dbfd53793b82d4?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL High speed frothing chamber (lattego) - EP2230/10 — nalewanie cappuccino",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 316657,
+      "sha256": "938debf3b7e80b11b9ac851f0fd0320f419cda049f8da53365b0f3fa0ed9c102"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_09a8c0b088402ac0527471d4bd839acb737217d1?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL 100% ceramic grinders (lattego) — młynek ceramiczny",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 192931,
+      "sha256": "9ac91024cc9df6bd6c42b79391d68378ae23801c83e8008c6fd5d13058d55aef"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_ecf3bf0e820a824723ee751b2d769a61ea236edc?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL Removable brew group — wyjmowany blok zaparzający",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 119443,
+      "sha256": "0cde50181d2c624ae3150de0029775738f6e7dabdef80f1694096a6340a138c5"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_d8574ac92d2b5004627cadcd171e26b46e02b70f?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL Preserve the aroma — pokrywka pojemnika na ziarna",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 267613,
+      "sha256": "ab625b8476b5766b98a3ec17944374936e6f42b9c874028c4d791e3507c1e3c7"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f3c1a836edbc6e208aa671336736a7f6fce5880e?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "E2P EP2230_10 — zdjęcie lifestyle",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 159930,
+      "sha256": "2f989ed0ff80d442ef1926a76b6dcd5f08a80dbedbeef8d5ef8bb9ba58926ff7"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "note": "logo marki Philips (płótno v2) — koniec galerii",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ],
+  "rejected": [
+    "c07 FIL Smart brewing system (lifestyle bez produktu)",
+    "c09 FIL 3 beverages (same filiżanki)",
+    "c13 FIL CO_23_LG3300_Aquaclean (materiał serii 3300 — inny model)",
+    "c15 FIL (ziarna, bez produktu)",
+    "c16 FIL Dishwasher safe parts (ikona graficzna)"
+  ]
+}
