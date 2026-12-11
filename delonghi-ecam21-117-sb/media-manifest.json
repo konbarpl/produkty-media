@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T18:43:58.107341Z",
+  "sourcePage": "https://www.sferis.pl/ekspres-cisnieniowy-automatyczny-delonghi-ecam-21-117-sb-1450w-srebrno-czarny-i34940",
+  "slug": "delonghi-ecam21-117-sb",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/859a05/z9x8X5m6F0P0v1U5I9m5k341f7e0N0j9.jpg",
+      "width": 1200,
+      "height": 900,
+      "bytes": 104012,
+      "sha256": "125ae5b4a5208f4cca1d6047974d27a5726c419f839bd893aba7ccc562452e0a"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/f88c4d/50u8E7P980p0h1t5D9Y5j3y197g0q0S9.jpg",
+      "width": 1200,
+      "height": 1680,
+      "bytes": 236704,
+      "sha256": "b11a746c8b9440408999dc6146eaf7ebb87160db62ee1d2eadb0debf625c155c"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 3,
+      "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23588,
+      "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
+      "inkRatio": 0.301
+    }
+  ],
+  "note": "Galeria karty Sferis i34940 ma tylko 2 zdjecia produktu (JSON-LD image x2, warianty 1200x). Bramka tozsamosci wzrokiem: oba = srebrno-czarna obudowa ECAM21.117.SB (napis MAGNIFICA S). Odrzucone: org b11a21 (356x552, ta sama scena co produkt-01 w niskiej rozdzielczosci), ikony funkcji 107x108 (org 679f4c, 6dbdac, e59d68, f03a21), banery i logotypy sklepu (org 4c966a, ab47e2, a89b77 PayPo)."
+}
