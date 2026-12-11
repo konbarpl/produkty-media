@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T18:48:35.138260Z",
+  "sourcePage": "https://www.sferis.pl/ekspres-cisnieniowy-delonghi-ecam-21-117-w-i35031",
+  "slug": "delonghi-ecam21-117-w",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/38bce8/F2Z4B3U3d050n1R6F6w6v6f97786J7c4.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 119481,
+      "sha256": "e8b969df943ef2a56f81c872b71a9b9fd86d0a8893c3b4a4aec3cb927f2b7f9e"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/739825/Y5E9v1q610z0J1x6b6u6L6j9Q756F8M2.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 152541,
+      "sha256": "3eb0df54928a158b30a13906f8a1e20377454c1cb76ad41c81d96e6af3a5801f"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/17c668/T4E8O654n0G0F1q6j606w6k9t7W6J7w8.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 180208,
+      "sha256": "b072d20aa6b870ab16826c8fd9ce36a61cac18c75b95f5ea2e1235f2772a43b8"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/b1cbb6/90R0v3x290p0H1Q6j6h6P659B7K6N8S8.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 201787,
+      "sha256": "e949c71f6533f6d7fa46e8aa3979dda2c235cba75c6537268ff79e547cd7031c"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 5,
+      "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23588,
+      "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
+      "inkRatio": 0.301
+    }
+  ],
+  "note": "Zdjecia z galerii JSON-LD Sferis karty ECAM21.117.W (wariant 1200x). Bramka tozsamosci wzrokiem: biala obudowa (packshot, panel, spienianie); src-05 (zasobnik ziaren pod przyciemniona pokrywa, jasny korpus) z galerii karty .W. Odrzucone: src-04 (odkamieniacz EcoDecalk i miarka - karta nie potwierdza kompletacji), org-03 (640x640, nizsza rozdzielczosc tego samego packshotu), ikony i banery sklepu (org-01..08)."
+}
