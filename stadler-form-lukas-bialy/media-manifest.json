@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:55:42.587076Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-domu/osuszacze-powietrza/osuszacz-stadler-form-lukas",
+  "slug": "stadler-form-lukas-bialy",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-producenta.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6568034/Osuszacz-STADLER-FORM-Lukas-skos.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 58487,
+      "sha256": "2e8af1202be0c7d1d8f8da9707e07e6ca759f7c961cc31fd6737e54e4e637916"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6568034/Osuszacz-STADLER-FORM-Lukas-z-smartfon.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 68334,
+      "sha256": "41e800c500ff3d6855ee3ded4a6ef1106fc6010a8ca81560b9db6dce02c6cc21"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6568034/Osuszacz-STADLER-FORM-Lukas-bok.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 39047,
+      "sha256": "cbca64878194ffcc217b51867dd43e9a3ed6e27804103d234ccb253181a52b5d"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6568034/Osuszacz-STADLER-FORM-Lukas-elementy.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 118516,
+      "sha256": "2e7845dc6b0b752a4545dd78dcaf1d4922e3ec65611335eacbb039d35f9d5498"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6568034/Osuszacz-STADLER-FORM-Lukas-wyswietlacz.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 51859,
+      "sha256": "3c8488a72008f1133d98cfcbbbff11e4586e50f6431f4c1f088bd43ffded512a"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6568034/Osuszacz-STADLER-FORM-Lukas-lifestyle1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 158520,
+      "sha256": "277d3c6b6e089db2c358bc03917dd617e2fe434da740159854ccfea7c47e00de"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6568034/Osuszacz-STADLER-FORM-Lukas-lifestyle2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 95818,
+      "sha256": "7e7a4d5098290c0dd6e9b210b658a232b221b50fe4cb01663ac20291169bd299"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6568034/Osuszacz-STADLER-FORM-Lukas-lifestyle4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 176795,
+      "sha256": "704173b5e7c4efbc541a9a384e0342ea02f2dbf85020189216738f2990b59fc5"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6568034/Osuszacz-STADLER-FORM-Lukas-lifestyle5.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 125472,
+      "sha256": "82bab1d406dfe5831837b3be69e003d6c881596c291db760f1348221d01bf92f"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6568034/Osuszacz-STADLER-FORM-Lukas-lifestyle6.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 276749,
+      "sha256": "f39d3606496c6add591c26875a0547647c44c37c71d104a0aa098b52471eb930"
+    },
+    {
+      "file": "logo-producenta.jpg",
+      "kind": "logo",
+      "order": 1,
+      "sourceUrl": "https://raw.githubusercontent.com/konbarpl/produkty-media/main/stadler-form-theo-bialy/logo-producenta.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 16605,
+      "sha256": "cf97b81bcf28984a6075244e7bd61825590ee905589dfac5880864cb16dc2dff",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 1,
+  "droppedFiles": [
+    {
+      "source": "08.jpg",
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6568034/Osuszacz-STADLER-FORM-Lukas-lifestyle3.jpg",
+      "reason": "prawie-duplikat 07.jpg (ta sama scena w pralni, bez efektu nawiewu) — odrzucony wzrokiem przez wykonawcę"
+    }
+  ],
+  "note": "Zdjęcia z karty Media Expert (pobrane przez pomocnika g124 11.12.2026). Bramka tożsamości wzrokowa wykonawcy: 11/11 Lukas (biała obudowa, czarna pokrywa z panelem, nazwy plików 'Osuszacz-STADLER-FORM-Lukas-*', brak Lukas Pro); 08 odrzucone jako prawie-duplikat 07. Packshot na białym tle = produkt-01 (źr. 02 'skos'). Logo = płótno Stadler Form skopiowane ze stadler-form-theo-bialy (dopisek dyrygenta po fali 1)."
+}
