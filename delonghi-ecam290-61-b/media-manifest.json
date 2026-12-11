@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T17:51:29.664142Z",
+  "sourcePage": "https://www.sferis.pl/ekspres-cisnieniowy-delonghi-ecam-290-61-b-i333481",
+  "slug": "delonghi-ecam290-61-b",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/ef8a6e/U718Z6y7Z0x0Z1S6q8r0d7F0t6R6c5o7.jpg",
+      "width": 1200,
+      "height": 1259,
+      "bytes": 165535,
+      "sha256": "23875ae33850ebac5ed6726d30bf43c9ed7ed1605dda2723716f5f2a1e077d8f"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/e7b898/25Z1m5m8h0W0n1G6e8l0q8R0M6W6q5x9.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 135554,
+      "sha256": "fccf56358942eed5f694f6414036d162b75743307618050829728c9bb95649e8"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/ec4c38/Z846S8h6M0W0n1k6o8X0S8Z0d6A6M640.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 103579,
+      "sha256": "1acefde13ef724f9638d670838cb59299683cfe6fa7bd78297acb62dc88999fa"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/4e9cd2/D1F2i5i1O0j091T668q0V7v0R6E6A5e7.jpg",
+      "width": 1199,
+      "height": 1191,
+      "bytes": 145894,
+      "sha256": "babb6062f44fea1c3ff97801b705d90e6a5a0c9d638c9ec6adcd381239a2a869"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/3ed0b7/58J6g3f9c0P0n1l618q0q7d0c6M6b557.jpg",
+      "width": 1200,
+      "height": 998,
+      "bytes": 196148,
+      "sha256": "72f9e85fce34ff56cff1f4f243d314d581fa8482962e51d608d8cf3ca7e55cf4"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/56b2c3/01Y451k6k0h0q126D860g8w0o636L6O1.jpg",
+      "width": 1199,
+      "height": 1133,
+      "bytes": 199862,
+      "sha256": "181542a9f7f5a21c158325b67035ceadf532dbacea408f0e86742a5877e7dabb"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/401aca/J7U4Q4Y6N0Q0c1r6S8f0O8B0f6h6x6q2.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 126577,
+      "sha256": "dda82cc4bb95f0dd7aab05c312528518fed315ec0051fdaad4783591842a0d80"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/4eefaa/814988o9s0n011a6Z8b0r8k0K6S6t693.jpg",
+      "width": 1199,
+      "height": 662,
+      "bytes": 151837,
+      "sha256": "2c28d7e30a8c1344b656167d13bc7cfc0b2fd6fefba656a1dc5d7ab94ae003f9"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://www.sferis.pl/img/1200x/877ea2/K8L7s1c9h070z156y8m0B7l026y6k528.jpg",
+      "width": 1199,
+      "height": 1103,
+      "bytes": 167170,
+      "sha256": "12fd1d88ffdc4fe0547546600aecac7b5026f799a9961f51dbe5c3db1ad388c5"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23588,
+      "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
+      "inkRatio": 0.301
+    }
+  ],
+  "note": "Zdjecia z galerii Sferis (wariant 1200x z HTML karty). Bramka tozsamosci wzrokiem: czarny front ECAM290.61.B, brak zdjec wariantu .SB. Odrzucone bliskie duplikaty: s07 (~s02), s09 (~s06), s12 (~s08)."
+}
