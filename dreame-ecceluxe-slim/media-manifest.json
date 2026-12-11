@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-11T18:19:31.835830Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/ekspresy-i-kawa/ekspresy-cisnieniowe/ekspres-dreame-ecceluxetm-slim-fcm30-szary",
+  "slug": "dreame-ecceluxe-slim",
+  "uwaga": "ETAP 1 (11.12.2026): 8 z 9 zdjec galerii karty Media Expert (gallery_1500_1500), sprawdzone wzrokiem (Ecceluxe Slim FCM30, szara obudowa, logo DREAME na panelu). Odrzucone: plik karty 2121932-1.jpg (foto/01) = grafika sklepu z zoltym paskiem „TYLKO 18 CM SZEROKOSCI”. Packshot na bialym tle = produkt-01. Logo marki na koncu (plotno 1200x300 z --napraw, logo zrodlowe 1280px-Dreame_Logo.jpg FAIL 75% szerokosci).",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/97/9704712/Ekspres-DREAME-Ecceluxe-Slim-FCM30-Szary-1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 158100,
+      "sha256": "b71e3cee70e8c686d5970a60f03252fa18529bc78cfb6d5206378c485eb20b29"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/97/9704712/Ekspres-DREAME-Ecceluxe-Slim-FCM30-Szary-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 144573,
+      "sha256": "4de7921e751d9d94a910bb36449b33cae34c5c15eb7b80fbd18d4068d7cb90e3"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/97/9704712/Ekspres-DREAME-Ecceluxe-Slim-FCM30-Szary-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 158188,
+      "sha256": "f5a76ed76a0eed2750a019cd69d5b7e1041ca23a7c0c190b73c63be4c797cf49"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/97/9704712/Ekspres-DREAME-Ecceluxe-Slim-FCM30-Szary-4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 80183,
+      "sha256": "3a6cf3962e1cb8fd115544e1ac1225929f3ca5e966a0a8a15abc08de63c8f9dc"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/97/9704712/Ekspres-DREAME-Ecceluxe-Slim-FCM30-Szary-5.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 83254,
+      "sha256": "57fdf2609ced6167b6ab7c142f280bdb3ad8e5fbe22bf7ec88747fddb7ce798c"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/97/9704712/Ekspres-DREAME-Ecceluxe-Slim-FCM30-Szary-6.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 90489,
+      "sha256": "12424adaf1b982f00f3ad5e1b627f3e17b13990edcc98f650c2b3c693373cd96"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/97/9704712/Ekspres-DREAME-Ecceluxe-Slim-FCM30-Szary-7.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 70854,
+      "sha256": "10b3f285af8ae2918ff4ab44de65ab649a69ee20412d8aa550c7b6879dcb582b"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/97/9704712/Ekspres-DREAME-Ecceluxe-Slim-FCM30-Szary-8.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 152522,
+      "sha256": "76af832f9b2832b7a4899b2ec36db179021c8c8f857afd21acf8d4e839bd8b71"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "dropshipping/materiały/logo/1280px-Dreame_Logo.jpg (logo_plotno.py --napraw)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ]
+}
