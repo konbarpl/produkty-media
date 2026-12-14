@@ -13,7 +13,8 @@
     "produkt-07.jpg",
     "produkt-08.jpg",
     "produkt-09.jpg",
-    "produkt-10.jpg"
+    "produkt-10.jpg",
+    "logo-teesa-plotno.jpg"
   ],
   "files": [
     {
@@ -125,6 +126,17 @@
       "height": 1500,
       "bytes": 85526,
       "sha256": "bdd303261c9e9474558675f613c1efd124c670c28245a31446ce4036f19a48c7"
+    },
+    {
+      "file": "logo-teesa-plotno.jpg",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "teesa.pl (strona producenta): /userdata/public/storefront/images/d284520a-6b44-4213-99ce-ace9f15d4ff6.png (600x301, przezroczyste) → białe tło → logo_plotno.py --napraw (1200x300, znak 30%); obejrzane 14.12: napis teesa szaro-turkusowy na białym tle",
+      "width": 1200,
+      "height": 300,
+      "bytes": 20276,
+      "sha256": "760e3fcf923af0eb14472087add24824fc35b686ea98ffaa60f32cefb5cd7b7b",
+      "inkRatio": 0.3
     }
   ],
   "note": "Bramka wzrokowa 11.12 (wykonawca, kontaktowka): 10/10 TSA8077 bialy, packshot bialy = produkt-01; brak napisow o gwarancji/cenach/znakow ME. Logo Teesa: brak w materialy/logo i na Wikimedia Commons -> galeria bez logo (GAPS)."
