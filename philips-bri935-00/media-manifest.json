@@ -22,6 +22,7 @@
   "produkt-23.jpg",
   "produkt-24.jpg",
   "produkt-01.jpg",
+  "produkt-25.jpg",
   "logo-philips-plotno-v2.png"
  ],
  "files": [
@@ -333,6 +334,19 @@
    "sha256": "68451604f44093e1f16daad819d782b6866d88c7fbe25593c5d4f5092029cc04",
    "order": 25,
    "sourcePage": "https://www.philips.de/c-p/BRI935_00/"
+  },
+  {
+   "file": "produkt-25.jpg",
+   "kind": "product",
+   "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/c74a316c346845f585c1b3ca009372e8",
+   "philipsType": "FIL",
+   "width": 1500,
+   "height": 1500,
+   "bytes": 153995,
+   "sha256": "d1599000540cea95b29f3ee810bbf36befa418b7e521bb11afbeb7188596409a",
+   "order": 26,
+   "sourcePage": "https://www.philips.de/c-p/BRI935_00/",
+   "note": "kobieta z telefonem (aplikacja) — Konrad 14.12 „dołóż kadr z telefonem do BRI935”"
   }
  ],
  "sourceNote": "Zdjecia galerii = 6 obrazow zapisanych w MHTML Konrada z 10.12 (assignedMhtml); produkt-07..10 pobrane z zywej karty tego samego ASIN (curl 11.12), poza galeria do decyzji dyrygenta.",
