@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-16T14:03:38.960358+00:00",
+  "sourcePage": "https://www.euro.com.pl/ekspresy-cisnieniowe/beko-caffeexperto-cep5302b-kolbowy.bhtml",
+  "slug": "beko-caffeexperto-cep5302b",
+  "model": "CEP5302B",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "produkt-13.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/6c650a59a70e72628f817d78d756ff73/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 1600,
+      "height": 1321,
+      "bytes": 128115,
+      "sha256": "d83faadf3fa946c8279ca63b894ad1af7835affd9218d2ce83f837419e335a3d"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/5644bf01ff2bcefc2d58c0e44ed86184/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 930,
+      "height": 1600,
+      "bytes": 146198,
+      "sha256": "ce43cf99292dda1da3da48a4ea20e9477f400665f387368268094a451deb4d08"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/fed9952b134d7fa910cbf3eb7998ba56/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 1084,
+      "height": 1600,
+      "bytes": 142755,
+      "sha256": "50feaced33e2596b17b67b7151d392b4d05bc0811c03bfd33c1901611c8c454b"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/88b5a58dc47b2fec039b4845ac0dc615/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 1414,
+      "height": 1600,
+      "bytes": 187490,
+      "sha256": "cb50689b0319dff3bff2a15f5789051112938f0affb85e7b3b7b4c505a78cbc1"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/dd29bfd701eff1aecc47e987577102b3/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 626,
+      "height": 626,
+      "bytes": 29827,
+      "sha256": "287d06adec68d561903619779e7df58be9a6391bf1354e5dfba82b14dee64e65"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/b919c618fb3a9de7224d00007fe37bef/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 1226,
+      "height": 1600,
+      "bytes": 184809,
+      "sha256": "f0bd2f148532a90eee16efa0cab2d5811943526e44757ed852a87587b7358742"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/9a00c7695e98939b94e6d8b0dd242159/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 1473,
+      "height": 1600,
+      "bytes": 179680,
+      "sha256": "2b2c99c4e14047ee2f3ed815d636fc6c244cf3d553718a23097a35115f88421d"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/d59a7084ea606da2e8f8e8f71070d850/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 1500,
+      "height": 1001,
+      "bytes": 156838,
+      "sha256": "5e1900b9e23bc4ac28b0c35b5804fe3e531e4c41a3ab863746f7678d586db85c"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/f3afafcc85416202f1a090161cf49d18/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 1500,
+      "height": 1000,
+      "bytes": 176405,
+      "sha256": "324cb19c3fec7b891e919bde2fecd8b019acca1c5a19974c3e1d595403ec995a"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/48e02c92ee88f7de9e79e22a5516aeb3/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 1001,
+      "height": 1001,
+      "bytes": 133616,
+      "sha256": "558dfa0d6eb45358914f347de1fc028d7b7182bb5894e7a3ee9b20b5f05639c2"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/b5a98d026a39ad589e5ebec9062fa6eb/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 1001,
+      "height": 1001,
+      "bytes": 197817,
+      "sha256": "f5b5c76b91b6f540a8a5180b6683bde0a8453482383f20a24ad8bd88383a14a4"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/f4006f632a0df638a1b34504b910ae81/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 927,
+      "height": 927,
+      "bytes": 147204,
+      "sha256": "806a1470d462f20cc3a90412bbc5934e773e5e0ec13f303aa8a0809822c62815"
+    },
+    {
+      "file": "produkt-13.jpg",
+      "kind": "product",
+      "order": 13,
+      "sourceUrl": "https://f00.esfr.pl/foto/2/132182159633/bc95b67f140b3e0ed949a258f42563ab/beko-caffeexperto-cep5302b-kolbowy,132182159633_5.webp",
+      "width": 1500,
+      "height": 1001,
+      "bytes": 168841,
+      "sha256": "5b22b3738214185e7a7e27c7dc49e600de131f2ec66a4e526a01a97d42a3ab6d"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "logo marki BEKO z repo produkty-media/beko-ceg7304x/logo-01.png, plotno 4:1 (logo_plotno.py --napraw)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15724,
+      "sha256": "dd789643ea7ab3b8ebddf4110a0a64f71915d6b1ed129eb361a4b1861022a2c3",
+      "inkRatio": 0.301
+    }
+  ],
+  "dropped": 0,
+  "visualIdentityCheck": "PASS (kontaktowka karty Euro obejrzana 16.12.2026, panel i osprzet zgodne z CEP5302B)"
+}
