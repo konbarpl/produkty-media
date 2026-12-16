@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-16T13:21:43.065Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/odkurzacze-do-popiolu/ad-4-premium-16297310.html",
+  "slug": "karcher-ad-4-premium-1-629-731-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16297310/mainproduct/50218f29-f49a-40ca-ae7f-941d9074d9e3/d0.jpg",
+      "width": 1471,
+      "height": 1471,
+      "bytes": 210482,
+      "sha256": "fcd846c86a93d9db63cc8ac700c1181a74b357ae9b6c965b7a00fd6da20892bb",
+      "note": "packshot producenta: odkurzacz, waz, rury, ssawka, filtr falisty"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://clinus.pl/21237-large_default/karcher-ad-4-premium-odkurzacz-do-popiolu.jpg",
+      "width": 800,
+      "height": 800,
+      "bytes": 65158,
+      "sha256": "90489ca1999030df94feb70104680b93c334f304922747f282ccd481a2de0b89",
+      "note": "packshot z bliska: zbiornik, waz metalowy, kolka"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16297310/application/85240/d0.jpg",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 457413,
+      "sha256": "5dc86d3cd80e5bb0e325e00e56687bc8596fe4ec9c6294de35db939ccf2c44ef",
+      "note": "odkurzanie popiolu z kominka"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://clinus.pl/2652-cl_zoom/karcher-ad-4-premium-odkurzacz-do-popiolu.webp",
+      "width": 1998,
+      "height": 1332,
+      "bytes": 480205,
+      "sha256": "8144e93d923b7990f3bab94e8ee02d84f81eca05b2332799669a4a5af63df7fa",
+      "note": "odkurzanie pieca wolnostojacego (kozy), rura ze ssawka w uchwycie"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/ed2e24fe-39e3-459c-ac6f-3dfbc0990cc7.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 282206,
+      "sha256": "d145bc75c7d264dcd8f71dea3a70fea3d4bf5c35de428bd035b033df605a9f74",
+      "note": "przycisk oczyszczania filtra ReBoost"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1629731_det_8502x502.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 209223,
+      "sha256": "cca0958c675fdcf4589f09d03629f7c6bff2291bd410f32a4412a22b180ae111",
+      "note": "jednoczesciowy system filtrow wyjmowany ze zbiornika"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16297310/application/81222/d0.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 870068,
+      "sha256": "046c4d0d1b0f969d0a7840bf5fafd61515d632b985e458b40b7d5e4953264dcc",
+      "note": "zagieta metalowa koncowka weza w popiele"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://clinus.pl/img/cms/clinus/urzadzenia-domowe/odkurzacz-do-popiolu/1_629-731_0/ad4-premium-odkurzacz-grill-kominek.jpg",
+      "width": 1140,
+      "height": 634,
+      "bytes": 167882,
+      "sha256": "72a2ca2b10f449c2562be33141528e75173be2859a41cc03d12b3ae9c842397b",
+      "note": "popiol z grilla, waz metalowy"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://clinus.pl/img/cms/clinus/urzadzenia-domowe/odkurzacz-do-popiolu/1_629-731_0/odkurzacz-do-popiolu-ad-4-premium-karcher.jpg",
+      "width": 1140,
+      "height": 634,
+      "bytes": 207272,
+      "sha256": "387736a95c4c1bcf98c93db08114838eff50e46f3a5acf54541b48a426fe74fb",
+      "note": "sprzatanie grilla na tarasie"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/11ed7ef8-8a7f-4ef3-a758-a6ad69713649.jpg",
+      "width": 502,
+      "height": 502,
+      "bytes": 67583,
+      "sha256": "72ec572ad975968466b0778143cc92247ba5fa35a48179c7a7785fb4427a4f16",
+      "note": "ssawka podlogowa i rury, popiol na twardej podlodze"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://clinus.pl/img/cms/clinus/urzadzenia-domowe/odkurzacz-do-popiolu/1_629-731_0/ad4-premium-odkurzacz-kominkowy-karcher.jpg",
+      "width": 1140,
+      "height": 575,
+      "bytes": 86527,
+      "sha256": "b52c852a9b2513b54ee6f1b5ef52d553159c108de8f1b7024db9c57bdb946881",
+      "note": "ssawka podlogowa przed kominkiem"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://clinus.pl/2653-cl_zoom/karcher-ad-4-premium-odkurzacz-do-popiolu.webp",
+      "width": 2000,
+      "height": 1332,
+      "bytes": 549055,
+      "sha256": "ee1afc0fa10d0a66f3b8ff876a456c0ce69983a46bfdd715c656cf47d221a598",
+      "note": "odkurzanie posadzki w garazu"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "lokalnie: produkty-media/karcher-s4-twin-go-further-1-766-363-0/logo-karcher.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "note": "logo marki na plotnie 1200x300",
+      "inkRatio": 0.299
+    }
+  ]
+}
