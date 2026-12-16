@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-16T14:50:05.980692+00:00",
+  "sourcePage": "https://www.philips.com/prx/product/B2C/pl_PL/CONSUMER/products/BRE709_00.assets (PRX API, CTN BRE709/00)",
+  "slug": "philips-bre709-00",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/f662bfb40275410e87fab369008f45d8",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 83020,
+      "sha256": "b21c90ace20d5e772b9222dc355d0d3c9b579ba8bc80cc99c43277063ce29618",
+      "type": "RTP",
+      "desc": "packshot: depilator, ProGuide, glowica golaca, nasadka do przycinania, etui"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/d339a29f5a8740448312b34700e8154a",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 51200,
+      "sha256": "e9c6e75139d00a303296c0fbf984fc72c87e2b5baed1479777bded914adbc988",
+      "type": "_FP",
+      "desc": "depilator z przodu, biale tlo"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/bc2b4ecbd5664f02bcc1b37d013ed096",
+      "width": 1600,
+      "height": 900,
+      "bytes": 142190,
+      "sha256": "df100770691be9ea96428d0b8564431cd96bc14680f890db6c2e17ca301c597d",
+      "type": "FIL PBTFEA194984",
+      "desc": "nasadka ProGuide na nodze"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/24e94cbd1a1548fb8c90b37d013feb25",
+      "width": 1600,
+      "height": 900,
+      "bytes": 165262,
+      "sha256": "2fbfd2694eab7ed1008d6ee99060108ab68f61fa797bb05f4212a5be8f866703",
+      "type": "FIL PBTFEA194985",
+      "desc": "depilacja nogi ze swiatlem LED"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/731fa47eef594769aeb4b37d01438414",
+      "width": 1600,
+      "height": 900,
+      "bytes": 176749,
+      "sha256": "0693a1be62a0e73a4711b2b4bcfee8ece84a00add3b413519d67321c0c978a00",
+      "type": "FIL PBTFEA194987",
+      "desc": "uzycie na mokro"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/f1019993a7c54023bc10b2f901292665",
+      "width": 1600,
+      "height": 900,
+      "bytes": 163770,
+      "sha256": "c44148877caef9f816acac56cfca76449f305420c5c3026a2db5c97959a0f7c2",
+      "type": "FIL PBTFEA194989",
+      "desc": "glowica golaca, pacha"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/c553ef57cc894be089d7b37d017a8ab5",
+      "width": 1600,
+      "height": 900,
+      "bytes": 247423,
+      "sha256": "0f67f51b9fc1c0888187249674dfa63c9d0d83dc83e0dda41219693daf02e951",
+      "type": "FIL PBTFEA194994",
+      "desc": "praca bez kabla w lazience"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/4cc4fa5dc0c14cfd92b5b2f901454a09",
+      "width": 1600,
+      "height": 900,
+      "bytes": 288723,
+      "sha256": "e27ebb8d58150d90b803c9276f2be4a63b23711582cf035cea630c5d60ad0fb6",
+      "type": "FIL PBTFEA194988",
+      "desc": "depilator na kamiennym tle"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/4cf5d523012a4c0caba3b37d00d6079a",
+      "width": 1600,
+      "height": 900,
+      "bytes": 241838,
+      "sha256": "f305e16af2a5932abaa44e9b6cab4043b989f352cd0198b7f69f916b603c0d30",
+      "type": "FIL PBTFEA194943",
+      "desc": "gladkie nogi, lifestyle"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png (wiedza/reference_logo_marek.md)",
+      "note": "logo marki Philips - na koncu galerii",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ],
+  "rejected": {
+    "BPP, U1P, U2P, U3P, MI1": "identyczne bajtowo z grafikami FIL",
+    "BRP": "logo z materialow projektu zamiast PRX",
+    "zdjecia Amazon": "w MHTML tylko pudelko 679x697 z haslem reklamowym i zdjecia z recenzji"
+  },
+  "note": "Wszystkie zdjecia z listy assetow CTN BRE709/00, obejrzane na kontaktowce: ten sam niebieskoliliowy korpus, bez hasel reklamowych."
+}
