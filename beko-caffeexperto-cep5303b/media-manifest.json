@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-16T14:03:38.960358+00:00",
+  "sourcePage": "https://www.euro.com.pl/ekspresy-cisnieniowe/beko-caffeexperto-cep5303b.bhtml",
+  "slug": "beko-caffeexperto-cep5303b",
+  "model": "CEP5303B",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/139597325529/b3d6a2d76e97bebacbec9f72066b8b47/beko-caffeexperto-cep5303b,139597325529_5.webp",
+      "width": 1005,
+      "height": 1600,
+      "bytes": 172088,
+      "sha256": "24a566fd6c95728f31a78ae004f84f5fb72584c02af35c770147b8068651ee11"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/139597325529/ed19b599376f84e2ecb7cd008f00d5cf/beko-caffeexperto-cep5303b,139597325529_5.webp",
+      "width": 1010,
+      "height": 1600,
+      "bytes": 154287,
+      "sha256": "2d337a120b3b57e63d616e8522c67af1dafea57f41d739afd5af95788c861619"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/139597325529/922676308874afdb7efae6e7e1262a1c/beko-caffeexperto-cep5303b,139597325529_5.webp",
+      "width": 1410,
+      "height": 1600,
+      "bytes": 194759,
+      "sha256": "e7a22ba80a0d19b3d2cea534dc41dd76ed9ba82da7929fa73c77714b4b60ceed"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/139597325529/aaa1ffeb728564b03c6296ab28df99ee/beko-caffeexperto-cep5303b,139597325529_5.webp",
+      "width": 1414,
+      "height": 1600,
+      "bytes": 193711,
+      "sha256": "56561f3c9d6c5bbe6998fbe82fc6f23f796d46e94c93cb013fe107960cba866f"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/139597325529/2fd3cdbc88e6ee14544ce5e505a85e65/beko-caffeexperto-cep5303b,139597325529_5.webp",
+      "width": 815,
+      "height": 652,
+      "bytes": 38953,
+      "sha256": "6facad0a42595be09c2e721f7a5ceb7a227c136dc93856e76ec36c37dd948a12"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/139597325529/eb1feece0c735055c01a42780aecb153/beko-caffeexperto-cep5303b,139597325529_5.webp",
+      "width": 1590,
+      "height": 1600,
+      "bytes": 214404,
+      "sha256": "b076685231f8bb457afec152cccdd5538fa32b8bce29a14b727dd2a19de91026"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://f00.esfr.pl/foto/8/139597325529/5e3d24fc2b288631c4a812238c61f0e5/beko-caffeexperto-cep5303b,139597325529_5.webp",
+      "width": 1473,
+      "height": 1600,
+      "bytes": 180190,
+      "sha256": "d1efac2105638041db3d6e2c10b437984e2ab7f4e5b22a855ae93e398b286854"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "logo marki BEKO z repo produkty-media/beko-ceg7304x/logo-01.png, plotno 4:1 (logo_plotno.py --napraw)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15724,
+      "sha256": "dd789643ea7ab3b8ebddf4110a0a64f71915d6b1ed129eb361a4b1861022a2c3",
+      "inkRatio": 0.301
+    }
+  ],
+  "dropped": 0,
+  "visualIdentityCheck": "PASS (kontaktowka karty Euro obejrzana 16.12.2026, panel i osprzet zgodne z CEP5303B)"
+}
