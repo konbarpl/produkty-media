@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-16T13:25:25.678929Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/odkurzacze-do-popiolu/ad-2-16297110.html",
+  "sourcePages": [
+    "https://www.karcher.com/pl/home-garden/odkurzacze-do-popiolu/ad-2-16297110.html",
+    "https://clinus.pl/odkurzacze-do-popiolu/karcher/700-karcher-ad-2-odkurzacz-do-popiolu"
+  ],
+  "slug": "karcher-ad-2-1-629-711-0",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.webp",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.webp",
+    "produkt-09.jpg",
+    "produkt-10.webp",
+    "produkt-11.webp",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "subtype": "packshot",
+      "order": 1,
+      "sourceUrl": "https://clinus.pl/21385-cl_zoom/karcher-ad-2-odkurzacz-do-popiolu.webp",
+      "opis": "odkurzacz, waz z zagieta koncowka, filtr",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 170652,
+      "sha256": "3f4b196074e0b1ac009a23a44f174db47166821f1539e19769cefebff0855700"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "subtype": "packshot",
+      "order": 2,
+      "sourceUrl": "https://clinus.pl/21235-large_default/karcher-ad-2-odkurzacz-do-popiolu.webp",
+      "opis": "drugie ujecie odkurzacza z wezem",
+      "width": 800,
+      "height": 800,
+      "bytes": 25246,
+      "sha256": "187b7e7038d31d2cccbde312e4b8e5f461be75296fee88c89f8e0235b10b0d26"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16297110/application/85228/d0.jpg",
+      "opis": "AD 2 przy kominku w salonie",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 459085,
+      "sha256": "c3ca3b357af7cf9e9b7410a40c4540b65a006b8389c69ed922318b6b3318afbf"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "subtype": "detail",
+      "order": 4,
+      "sourceUrl": "https://clinus.pl/2647-cl_zoom/karcher-ad-2-odkurzacz-do-popiolu.webp",
+      "opis": "KADR: glowica z przyciskiem ReBoost, uchwyt, klamra",
+      "width": 1000,
+      "height": 773,
+      "bytes": 212473,
+      "sha256": "d0706b3ce49f4c440f53c13305bc54b5c34d534eec017a31598c21f6527c2c87",
+      "kadr": [
+        0.14,
+        0.42,
+        0.64,
+        1
+      ]
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "subtype": "application",
+      "order": 5,
+      "sourceUrl": "https://clinus.pl/2646-cl_zoom/karcher-ad-2-odkurzacz-do-popiolu.webp",
+      "opis": "zagieta koncowka w palenisku",
+      "width": 2000,
+      "height": 1332,
+      "bytes": 597754,
+      "sha256": "e31e2671c0e046b3d0285bcbe9b365c6d46b4bd892f0385dd424858de41b0cc6"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "subtype": "detail",
+      "order": 6,
+      "sourceUrl": "https://clinus.pl/img/cms/clinus/urzadzenia-domowe/odkurzacz-do-popiolu/1_629-711_0/system-filtracji-karcher-ad2.jpg",
+      "opis": "plaski filtr falisty i metalowy filtr w zbiorniku",
+      "width": 1140,
+      "height": 606,
+      "bytes": 142970,
+      "sha256": "a477b114f81fdbd0bf87fd7f1729188f4a5f8b53b8e92e854b3e7e66e3b39891"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16297110/application/85230/d0.jpg",
+      "opis": "AD 2 niesiony w jednej rece przy grillu",
+      "width": 1600,
+      "height": 2400,
+      "bytes": 1288412,
+      "sha256": "dd0f3c9f2174d342ca532c9544af870bd2a81fbc3eb84c242b132d3c1ed80aac"
+    },
+    {
+      "file": "produkt-08.webp",
+      "kind": "product",
+      "subtype": "application",
+      "order": 8,
+      "sourceUrl": "https://clinus.pl/2648-cl_zoom/karcher-ad-2-odkurzacz-do-popiolu.webp",
+      "opis": "zbieranie popiolu z grilla, zblizenie",
+      "width": 2000,
+      "height": 1332,
+      "bytes": 633104,
+      "sha256": "6512a280d790e6e21cdadb6ce0bff20d984da9cef568aee5c4ae079fb5dc7898"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16297110/application/85243/d0.jpg",
+      "opis": "koncowka w kominku, zblizenie dloni",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 573471,
+      "sha256": "e1f2b9f994ac9ca5f4710ff1f2e08f6cc93a07ff91a12f4afc7ae8802ced0147"
+    },
+    {
+      "file": "produkt-10.webp",
+      "kind": "product",
+      "subtype": "application",
+      "order": 10,
+      "sourceUrl": "https://clinus.pl/2647-cl_zoom/karcher-ad-2-odkurzacz-do-popiolu.webp",
+      "opis": "AD 2 przy kominku, uchwyt w dloni",
+      "width": 2000,
+      "height": 1332,
+      "bytes": 353126,
+      "sha256": "7178fa94a4b9e0c6efb6f4a7e5b30c21895297efdada8be67d405592fab0193a"
+    },
+    {
+      "file": "produkt-11.webp",
+      "kind": "product",
+      "subtype": "application",
+      "order": 11,
+      "sourceUrl": "https://clinus.pl/2644-cl_zoom/karcher-ad-2-odkurzacz-do-popiolu.webp",
+      "opis": "AD 2 na tarasie przy grillu",
+      "width": 2000,
+      "height": 1332,
+      "bytes": 746254,
+      "sha256": "d9d352c01ce5264d3851af6c6739a1c161333212c41dbc119e71b3b55a97778b"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 12,
+      "sourceUrl": "repo: karcher-s4-twin-go-further-1-766-363-0/logo-karcher.jpg (plotno 1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ]
+}
