@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:04:59.868843Z",
+  "sourcePage": "https://www.sharkninja.pl/ninja-creami-maszynka-do-lodow-7-w-1-srebrna-nc302eu/NC302EU.html (karta producenta; galeria Cloudinary https://assets.sharkninja.com/image/list/NC302EU-MASTER-99a6b0-large-pl-PL.json)",
+  "slug": "maszynka-do-lodow-ninja-creami-nc302eu",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/SharkNinja-EU/NC302EU_01.png",
+      "width": 2070,
+      "height": 2070,
+      "bytes": 288895,
+      "sha256": "2984d09f5d5122c6598cb2ee47e8ea4c143a4cde9944fb3aac9036c9624358ca",
+      "desc": "packshot producenta na bialym tle (NC302EU_01, PNG splaszczone na biel): srebrna maszynka CREAMi z pojemnikiem w misie + 2 pojemniki z pokrywkami obok — komplet zestawu"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC302EU/NC302EU_gallery_pl-PL_02.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 165214,
+      "sha256": "74fcf77359a30a831e390a015ffa9766b9ab46bb8c6c3ec2aa9fa5c82c1b77f3",
+      "desc": "panel sterowania z 7 programami (grafika PL: 7 PROGRAMOW ZA JEDNYM DOTKNIECIEM)"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC302EU/NC302EU_gallery_pl-PL_03.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 130711,
+      "sha256": "6105e8dd478690656cad1eed2146fd76fbcb039163aa40700117b3bccf3f833a",
+      "desc": "NC302EU w kuchni z deserami (grafika PL: TWOJE DESERY NA TWOJ SPOSOB)"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC302EU/NC302EU_gallery_pl-PL_04.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 182411,
+      "sha256": "577d1b0d74a273191261aa27646cbf360255a3a3eb587cf8f42b0c664b5bdf15",
+      "desc": "desery: lody, sorbet, smoothie, miska smoothie (grafika PL: WIECEJ NIZ LODY)"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC302EU/NC302EU_gallery_pl-PL_05.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 175251,
+      "sha256": "0407adb067f6fe6f0ee96731e1616af21fa4e236ebde029696a6ee4e86a3a53a",
+      "desc": "schemat napelnij-zamroz-przetworz-smacznego (grafika PL, 24 godziny)"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC302EU/NC302EU_gallery_pl-PL_06.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 130377,
+      "sha256": "90e1d559873ace3344f109a2f70958ed8adb4ee6e4d897ee6f8d1abe94dde970",
+      "desc": "przekroj pojemnika z lopatka Creamerizer (grafika PL: PERFEKCYJNA TEKSTURA)"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC302EU/NC302EU_gallery_pl-PL_07.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 135622,
+      "sha256": "1654fec7a043fc52f507dee9c76a398a01384d5f9441cc0f70a5e45c9daf31ba",
+      "desc": "NC302EU w kuchni z koktajlami i lodami (grafika PL: TWORZ I PERSONALIZUJ)"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC302EU/NC302EU_gallery_pl-PL_08.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 275849,
+      "sha256": "08fc0dd92b48b5770c17be7c0a4aa3d8add0fcb3e46c20448fc0e57e683395f2",
+      "desc": "pojemniki z roznymi smakami lodow (grafika PL: TWOJE DESERY NA TWOJ SPOSOB)"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC302EU/NC302EU_gallery_pl-PL_09.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 189858,
+      "sha256": "7a208d688ad60c04ad4df210bc41ca813d84134ebfc07f8ac6acd7305fd33d1f",
+      "desc": "lody z dodatkami (grafika PL: PERFEKCJA W MIKSOWANIU)"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC302EU/NC302EU_gallery_pl-PL_10.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 236145,
+      "sha256": "48bd12ae86b0ad7a204a93d2796d534209a6a6d3d92bab53a09ccb68bd845fc0",
+      "desc": "rodzina z NC302EU i dodatkami (grafika PL: DEDYKOWANY PROGRAM MIX-IN)"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC302EU/NC302EU_gallery_pl-PL_11.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 135628,
+      "sha256": "b149dc541a9657887653aca714d5c038aa4f400afa1e7dbfbfe013552f45901b",
+      "desc": "2 pojemniki na desery z pokrywkami (grafika PL: ZAWIERA 2 POJEMNIKI, NIE ZAWIERAJA BPA)"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC302EU/NC302EU_gallery_pl-PL_12.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 272126,
+      "sha256": "f729f9e6be08a6961f10225243dcdca13a3ef2d5cf912eee068b75da458bcf98",
+      "desc": "czesci w zmywarce (grafika PL: LATWOSC CZYSZCZENIA, gorna polka)"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "repo mediow: air-fryer-ninja-dz300eu/logo-ninja-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "desc": "logo Ninja na plotnie (koniec galerii)",
+      "inkRatio": 0.298
+    }
+  ]
+}
