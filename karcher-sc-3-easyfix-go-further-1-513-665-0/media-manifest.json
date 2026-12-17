@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T13:57:28.398087Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/parownice/sc-3-easyfix-go-further-15136650.html",
+  "sourcePages": [
+    "https://www.karcher.com/pl/home-garden/parownice/sc-3-easyfix-go-further-15136650.html"
+  ],
+  "slug": "karcher-sc-3-easyfix-go-further-1-513-665-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "subtype": "packshot",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136650/mainproduct/809f1089-7123-40f9-89a6-9ab801821f6f/d0.jpg",
+      "opis": "bialy packshot: parownica, rury, dysza EasyFix, dysze, szczotka, wklad, 2 sciereczki Re!Fibe, sciereczka dyszy recznej",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 324243,
+      "sha256": "2266b1e91655aeb79a242c6f341dd1ba9909c3262a471c45762587ce75e1c588"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "subtype": "detail",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136650/detail/cd86da67-ec95-4d37-8a18-5bde013c7291/d0.jpg",
+      "opis": "korpus parownicy noszony za uchwyt",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 241219,
+      "sha256": "27d35a89205130d550a633987b3e6883338cdfe090770448c9cb02b0bf4d28be"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136650/application/5536a84c-a330-41d6-953d-3a994ff0763a/d0.jpg",
+      "opis": "mycie podlogi w salonie dysza EasyFix",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 419466,
+      "sha256": "3820fc38f9c56e3b43616ca1ce14564e178c632a8bfaf3592de5d85ce3aed3a5"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136650/application/6cd43095-426f-4690-81e7-dc789866d5c4/d0.jpg",
+      "opis": "mycie podlogi w lazience przy wannie",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 315811,
+      "sha256": "200524b3eb823abfe4f63910bab1fdff635dd968d0fdd22b78c2bc09ef1b972b"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136650/application/1bec9024-7908-4afb-848e-bacda1d2c293/d0.jpg",
+      "opis": "czyszczenie wanny elastyczna dysza reczna",
+      "width": 1600,
+      "height": 2400,
+      "bytes": 812754,
+      "sha256": "2c50e32700895dc23548d109c54e450390cebc0d77d58faf215970b1e6890b4b"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136650/application/172262/d0.jpg",
+      "opis": "czyszczenie baterii umywalkowej dysza punktowa",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 342013,
+      "sha256": "9957e861a4a18179b7ebde75432211fe7a64940b601c5d175663d02c95bca809"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136650/application/9971bf81-110f-43d3-b53f-bb2572b86966/d0.jpg",
+      "opis": "parownica w lazience, mycie plytek podlogowych",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 345664,
+      "sha256": "818151388e5240b06d0a1fa965d1ed43a0c3ecc73880d4492362acce875eabe5"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "repo: karcher-ad-2-1-629-711-0/logo-karcher.jpg (plotno przeszlo 16.12)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ]
+}
