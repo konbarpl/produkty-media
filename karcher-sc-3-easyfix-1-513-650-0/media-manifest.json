@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T13:57:29.989228Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/parownice/sc-3-easyfix-15136500.html",
+  "sourcePages": [
+    "https://www.karcher.com/pl/home-garden/parownice/sc-3-easyfix-15136500.html"
+  ],
+  "slug": "karcher-sc-3-easyfix-1-513-650-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "subtype": "packshot",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136500/mainproduct/220251/d0.jpg",
+      "opis": "komplet zestawu na bialym tle: parownica, dysza podlogowa EasyFix, sciereczka, powloczka, wklad odkamieniajacy, dysza reczna, szczotka okragla, dysza punktowa, 2 rury",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 322132,
+      "sha256": "95a18456cef05fceb6814a32c66a39b5dd8c8cd41ff611ab00a8832591d4e9cd"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "subtype": "detail",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136500/detail/c4de7b69-0094-4fea-909b-f0da6e688ca4/d0.jpg",
+      "opis": "korpus parownicy przenoszony za uchwyt, jasne tlo",
+      "width": 1600,
+      "height": 1327,
+      "bytes": 161693,
+      "sha256": "4111604015664421c1bed1ffc77155488319608d9efb9e1bda4caf78a7bc8d56"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136500/application/86084/d0.jpg",
+      "opis": "mycie podlogi w lazience, bialy korpus SC 3 przy wannie",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 338287,
+      "sha256": "b9fe3fb919e1bcadf1d27dc085374da3f798a1ed1f231592ef252c2126215800"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136500/application/88285/d0.jpg",
+      "opis": "mycie podlogi w kuchni, bialy korpus SC 3",
+      "width": 1600,
+      "height": 2400,
+      "bytes": 760987,
+      "sha256": "caa8723a8577f4ded6e1121efa3d1d3e86d4ef959ef4dd618e178e83c8116b2f"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136500/application/196677/d0.jpg",
+      "opis": "dysza podlogowa EasyFix ze sciereczka na plytkach, para",
+      "width": 1600,
+      "height": 1041,
+      "bytes": 343206,
+      "sha256": "fba7093e702aa5391fba6fcd20003748ae6460e19e3f1bd40a0deb7a2f3d2cfa"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136500/application/196672/d0.jpg",
+      "opis": "dysza punktowa przy baterii umywalkowej",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 289715,
+      "sha256": "1018d55a9e656dbd75170580e3550b1082d3973a733049ac69f4e2fa260a88d7"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136500/application/216974/d0.jpg",
+      "opis": "dysza reczna z powloczka na scianie z plytkami pod prysznicem",
+      "width": 1600,
+      "height": 2477,
+      "bytes": 686719,
+      "sha256": "f20864df4f73a892d163f7370e742f9b43246268dd64d6b396edcc61b27dd955"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "repo: karcher-ad-2-1-629-711-0/logo-karcher.jpg (plotno 1200x300, przeszlo 16.12)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ]
+}
