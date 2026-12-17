@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T15:09:55.671731Z",
+  "sourcePage": "https://www.tefal.pl/wypiekacz-do-chleba-bread-of-the-world-pf611838-19-programow-1600w-1-5kg (karta TRESC tefal.pl, SKU 7211001928, Nr ref. PF611838)",
+  "slug": "wypiekacz-do-chleba-tefal-pf611838",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-1_pf611838-packshot.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 67945,
+      "sha256": "c6802165e3188c3a5cfdce292078ed48f26364a7a82c1c9bdb3873931c028737",
+      "desc": "packshot na bialym tle: czarny wypiekacz Bread of the World z logo Tefal, widok z ukosa (komplet zestawu = samo urzadzenie wg 'W zestawie znajdziesz'), pozycja 0 galerii tefal.pl"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-1_pf611838final_product_packshot.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 74139,
+      "sha256": "63d5df6e8b02584c208725d260df38cd7f743b2ec91bb82ea19da269c638ff9c",
+      "desc": "packshot front na bialym tle, napis Tefal Bread of the world, pozycja 2 galerii tefal.pl"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/1/_/1_7211001928.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 63665,
+      "sha256": "fc450e96f16aebd9f3ad7725036a91d7e5d24316d46d5cee2c12c7c7a890aa01",
+      "desc": "infografika tefal.pl (SKU 7211001928): 19 programow, 1600W, rozmiary 750/1000/1500 g, 3 poziomy zarumienienia, program bezglutenowy, LCD"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tefal_pf611838_visual4.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 97855,
+      "sha256": "36a0011fc3f00784ed08b183dbecd5e796db0ba91b54f3fa38117fb8dd51818b",
+      "desc": "zdjecie aranzacyjne: wypiekacz na blacie z wypiekami (chleb, ciasto, dzem), plik tefal_pf611838_visual4, aiGenerated=0"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tefal_pf611838_visual2_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 169343,
+      "sha256": "3cdc039451073427336a7ec58b22132994ea7c3887f4fee03eeccc89ed4c0af9",
+      "desc": "zdjecie aranzacyjne: wypiekacz w kuchni, plik tefal_pf611838_visual2_1, aiGenerated=0"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "desc": "logo Tefal na plotnie (koniec galerii)",
+      "inkRatio": 0.297
+    }
+  ]
+}
