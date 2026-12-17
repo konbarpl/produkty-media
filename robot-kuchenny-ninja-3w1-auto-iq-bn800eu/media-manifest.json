@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:40:56.288814Z",
+  "sourcePage": "https://www.sharkninja.pl/ninja-robot-kuchenny-3-w-1-z-auto-iq-czarny-bn800eu/BN800EU.html (karta producenta; galeria Cloudinary https://res.cloudinary.com/sharkninja-sfcc-prod/image/list/BN800EU-MASTER-515558-large-pl-PL.json)",
+  "slug": "robot-kuchenny-ninja-3w1-auto-iq-bn800eu",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/BN800EU/BN800EU_gallery_pl-PL_03.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 178226,
+      "sha256": "330cdf3e7786095b59673ff32207d83d94e49644af91abd9f5f22128650a0cd7",
+      "desc": "packshot producenta na bialym tle, komplet zestawu: zlozony robot z misa, dzbanek 2,1 l, kubek 700 ml, tarcza, zestawy ostrzy"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/SharkNinja-EU/BN800EU_01.png",
+      "width": 2070,
+      "height": 2070,
+      "bytes": 555670,
+      "sha256": "616bd49ae3f9fb36929b2aa66ae192d189a34429f2bfe1e765c4f713fa57aff6",
+      "desc": "packshot producenta na bialym tle (PNG splaszczone na biel): podstawa z misa robota, dzbanek, kubek z ostrzem Pro Extractor"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/BN800EU/BN800EU_gallery_pl-PL_02.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 128793,
+      "sha256": "d8200ab242e0009d1dcf4415fd9b3f2787f4fd7f2d08bac96881fd22ddd7d9d8",
+      "desc": "packshot zestawu rozlozonego na bialym tle: podstawa, dzbanek, misa, kubek, tarcza, adapter, ostrza"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/BN800EU/BN800EU_gallery_pl-PL_07.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 331277,
+      "sha256": "6d16fa41d9cf26d75d78b7e2b36954eb39131bd0c291bd74b3fb51b0293ea3d5",
+      "desc": "lifestyle: komplet zestawu na blacie kuchennym"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/BN800EU/BN800EU_gallery_pl-PL_04.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 261134,
+      "sha256": "4fc019c2f2d0f6b29148a0492698541e5ae1efe321ce67a7220d157dde9f7a79",
+      "desc": "lifestyle: praca z misa robota kuchennego (ciasto)"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/BN800EU/BN800EU_gallery_pl-PL_05.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 284132,
+      "sha256": "18eae2801a0be2b38a79ad13f55e6359293c841105ad4b159746915a7fb1e271",
+      "desc": "lifestyle: dzbanek blendera z warzywami"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/BN800EU/BN800EU_gallery_pl-PL_06.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 256951,
+      "sha256": "cdc99d2c600c50d3ef1c5ee4950a9dedd6718233f41fdbc147449d23cbf890d4",
+      "desc": "lifestyle: kubek 700 ml do pojedynczych porcji"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "dropshipping/produkty listy/produkty-media/air-fryer-ninja-dz300eu/logo-ninja-plotno.jpg (kopia logo marki)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "desc": "logo Ninja na plotnie (koniec galerii)",
+      "inkRatio": 0.298
+    }
+  ]
+}
