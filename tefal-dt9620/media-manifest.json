@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:12:53.961536+00:00",
+  "sourcePage": "https://www.tefal.pl/parownica-do-ubran-tefal-aerosteam-elite-dt9620",
+  "slug": "tefal-dt9620",
+  "kod": "DT9620",
+  "ean": "",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_dt9620_aerosteam-elite_h1.jpg",
+      "note": "packshot 3/4 na bialym tle: parownica DT9620 na stacji/podstawie, granat + zloty, napis Tefal Aerosteam Elite, przewod (komplet zestawu = urzadzenie)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 65664,
+      "sha256": "2a0db6d83d26f36f5d5906f455b0eb7289b6fff30391af5912442b2fa0ea9dff"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_dt9620_aerosteam-elite_h2.jpg",
+      "note": "packshot frontalny na bialym tle, stopa w ksztalcie V z napisem OPTIFLOW TECHNOLOGY",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 80254,
+      "sha256": "70cc5ab5470613e928a6e6c223e5aaef0677f64ee6b5fea346850c02e4347ac0"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_dt9620f0_1830009795_pw1_pl-pl.jpg",
+      "note": "grafika producenta: efekty jak przy prasowaniu zelazkiem za jednym pociagnieciem (przypis badanie lab. 12.2025)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 132330,
+      "sha256": "278fbbdc28d378e02aad4ae66ac3841e6907067590c88c2c49b468c28a67fb11"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_dt9620f0_1830009795_pw2_pl-pl.jpg",
+      "note": "grafika producenta: technologia OptiFlow - para, ssanie 360 st. i podgrzewana stopa",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 123478,
+      "sha256": "5b32df7a95d5f8b591172650b2d04e7881f88a15095b7a8e49ad171a7e92872f"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_dt9620f0_1830009795_pw3_pl-pl.jpg",
+      "note": "grafika producenta: 3 razy szybciej niz tradycyjna parownica (przypis porownanie z DT87)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 146838,
+      "sha256": "f881448d2843380d3e7dfbd43314a92ac9fb83dd180c108d02d0e151f30c14d2"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_dt9620f0_1830009795_pw4_pl-pl.jpg",
+      "note": "grafika producenta: 2 w 1 prasowanie parowe w pionie i w poziomie, 3 poziomy mocy ssania",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 183245,
+      "sha256": "cf882002e439cc5c44b84ab927fdfccab514bf791832f8d94a40370c95f84990"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_dt9620f0_1830009795_pw5_pl-pl.jpg",
+      "note": "grafika producenta: odlaczany zbiornik 200 ml, do 16 min ciaglego parowania",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 146763,
+      "sha256": "ff5cc5aea5f79690f65c28725748c0c5f795a101f590801359baed8aeaf74ce7"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "note": "logo Tefal na plotnie 4:1, bialy tlo, czerwony znak",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ]
+}
