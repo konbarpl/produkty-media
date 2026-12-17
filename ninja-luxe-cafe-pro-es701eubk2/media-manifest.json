@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T12:12:00.103480Z",
+  "sourcePage": "https://www.sharkninja.pl/ninja-luxe-cafe-pro-ekspres-do-kawy-czarny-es701eubk2/ES701EUBK2.html",
+  "slug": "ninja-luxe-cafe-pro-es701eubk2",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/SharkNinja-EU/ES701EUBK2_01.png",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 210743,
+      "sha256": "71f37fdf7a5d73b8faf056ae7278182e77a8cfab2d62a0f019bd43d65e71f0a1"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/ES701EUBK2/ES701EUBK2_gallery_pl-PL_02.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 178150,
+      "sha256": "788358396e058291d65932d24761b035991602f33b256373a14ababec1719133"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/ES701EUBK2/ES701EUBK2_gallery_pl-PL_03.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 174002,
+      "sha256": "6beb22820f212a6bc715d9afe7021e9e45a3e8be607f6208555e24b3ff3d7c56"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/ES701EUBK2/ES701EUBK2_gallery_pl-PL_04.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 213788,
+      "sha256": "f7088464a87fae5dc98330f1910345eb5f041402801a6d3871796eba92bc0471"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/ES701EUBK2/ES701EUBK2_gallery_pl-PL_05.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 154737,
+      "sha256": "7ab8b15d53c5beb9407fa62b8658230f62a5f33cb4eddf87edb63ea60164e8ca"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/ES701EUBK2/ES701EUBK2_gallery_pl-PL_06.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 152202,
+      "sha256": "75b382402684649edc86cbf3405154307c1360bbf2d9f5991ea0764af4e62a1e"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/ES701EUBK2/ES701EUBK2_gallery_pl-PL_07.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 139359,
+      "sha256": "3bd078832ea1b292c6f666119bd0a1fc1f6144c2584d85e1776e8d1fb1fce70e"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/ES701EUBK2/ES701EUBK2_gallery_pl-PL_08.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 181970,
+      "sha256": "aaa50d56b5e47e688e67d521a5dae6a3801d47e3ddd63e6ef17b27906beaa6a5"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/ES701EUBK2/ES701EUBK2_gallery_pl-PL_09.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 113090,
+      "sha256": "9b4c962102b4f68ec9d81f68a9f5da5f8eb5f961ebc31e09fe0286a1da748ce4"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/ES701EUBK2/ES701EUBK2_gallery_pl-PL_10.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 166004,
+      "sha256": "7f07cd82100c8b2e2f2fa25829711c9f66cb89e19dda2fffa9b9c048fa771590"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "dropshipping/materiały/logo/ninja logo.jpg (logo_plotno.py --napraw)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "inkRatio": 0.298
+    }
+  ],
+  "note": "Galeria Cloudinary karty producenta, tag ES701EU-MASTER-000000-large-pl-PL (kolor 000000 = czarny), pliki ES701EUBK2_*; bramka wzrokowa: wszystkie czarne, bez znaków sklepu/cen/gwarancji."
+}
