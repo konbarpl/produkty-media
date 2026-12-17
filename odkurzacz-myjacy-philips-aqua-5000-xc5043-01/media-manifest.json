@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T15:23:07.185Z",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/XC5043_01.assets (PRX API, CTN XC5043/01)",
+  "slug": "odkurzacz-myjacy-philips-aqua-5000-xc5043-01",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_dd05fb6d_9673_4f06_a5cc4651de77448d?wid=1600&hei=1600&fmt=jpg",
+      "width": 1600,
+      "bytes": 130250,
+      "sha256": "74ced87f58012120c2eaf93b82b5c51ee359ae515e1051a1ee305384a2e8c92e"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f6c91e32_aac0_42df_907273b71fb6d436?wid=1600&hei=1600&fmt=jpg",
+      "width": 1600,
+      "bytes": 63632,
+      "sha256": "7cc23d3cd26ea2787408615824a395777124c15a4ececcecc0400da369e85980"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_bfe45e1f_eb47_4ae1_b6e1e0db0a82b9db?wid=1600&hei=1600&fmt=jpg",
+      "width": 1600,
+      "bytes": 92228,
+      "sha256": "51563cb60417f23480edae1bca4626f8270f92f8806813d5ce764efe80b7d628"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_6ff9b1c9_16e1_44cf_a1b0c20f47b9d96b?wid=1600&hei=1600&fmt=jpg",
+      "width": 1600,
+      "bytes": 95753,
+      "sha256": "37a70e2965d0ff553ec53da7d220998ff342c9ffd7f8cd29bef411c631cd5cd0"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_d15c934a_5d7d_42b6_9f2dce169710e468?wid=1600&hei=1600&fmt=jpg",
+      "width": 1600,
+      "bytes": 131046,
+      "sha256": "158294eb3934c45a86778b6075194384224a08490ae226c5cfbdc1d7048c9aa3"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_9505dda3_1a17_460d_80469c4535274234?wid=1600&hei=1600&fmt=jpg",
+      "width": 1600,
+      "bytes": 127785,
+      "sha256": "2ed43fa5f38f55535387b4c102f5be357e509f8f2d40f97e1ed0cd5ccd596ad3"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_c1582340_109a_49f4_9fdc20e0d05b94b3?wid=1600&hei=1600&fmt=jpg",
+      "width": 1600,
+      "bytes": 389766,
+      "sha256": "523fc9dc3b0a470885b8a3042ee8520ef23f34350e8baa91ce8fa6f5b847f9db"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_2cf6b408_5153_4197_a551d24cd284c790?wid=1600&hei=1600&fmt=jpg",
+      "width": 1600,
+      "bytes": 189875,
+      "sha256": "943aea7e9fded7565a9f48518e4ed62c3fa3236514c10691872b4b71b4db03af"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_c9de7be5_e7c2_4fd7_bb6360d199672613?wid=1600&hei=1600&fmt=jpg",
+      "width": 1600,
+      "bytes": 130573,
+      "sha256": "baaa34e02a14f8c387280cd5df2631cecc6ea64e23dfce5f4072eb62e213fdb5"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_9afbe871_c70e_4ac8_9b734c9302febdd0?wid=1600&hei=1600&fmt=jpg",
+      "width": 1600,
+      "bytes": 119004,
+      "sha256": "24ecfd72e658662becb30412206ac4916efe2d4882aa08f2f7ee430ee6795d53"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "width": 1200,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
