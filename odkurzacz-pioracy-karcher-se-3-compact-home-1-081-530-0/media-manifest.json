@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:41:14.631Z",
+  "sourcePage": "https://www.karcher.com/de/de/home-and-garden/produkte/se-3-compact-home-p10815300",
+  "slug": "odkurzacz-pioracy-karcher-se-3-compact-home-1-081-530-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10815300/mainproduct/92624ba8-d580-48ce-afb5-55a84e6cc0f8/d0.jpg",
+      "width": 1600,
+      "bytes": 329317,
+      "sha256": "368b93c567b3bcec0d62aa2511ffe032ccb8a83debed77dd7b1c9d8887885521"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10815300/product/1f42e0a5-c6f7-45c8-a3ef-57e60e3408bc/d0.jpg",
+      "width": 1600,
+      "bytes": 290308,
+      "sha256": "1b7522e53b062724edba146907cefd41b4901d9a5b78921c6013523599188de7"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10815300/detail/203303/d0.jpg",
+      "width": 1600,
+      "bytes": 226041,
+      "sha256": "d128c991a5f4770ff82541fb6cc23dd291b38b2dd5e67cc8108f78c1129ad764"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10815300/detail/5b40f81f-49ce-4e72-99ae-213cb6c73bfb/d0.jpg",
+      "width": 1600,
+      "bytes": 360537,
+      "sha256": "a11be3c85a259cf73cec8325cbd29fb7f1859ec84a8ba8728fc1e8d3ef65a32a"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10815300/detail/de73e573-24ac-4671-b2a6-064c7f939d3c/d0.jpg",
+      "width": 1600,
+      "bytes": 365800,
+      "sha256": "6ed5286f07e1669f0d116e0737903a52d72fc8443e6b7637d860008d3662c606"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10815300/application/295db743-6de0-4b29-b092-504f1424ed89/d0.jpg",
+      "width": 1600,
+      "bytes": 273241,
+      "sha256": "4d9ed7aa6d08fa7fd19b8fe27eea6a8d907f044603bcd7987d5aea24c47654a5"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10815300/application/4f83fafc-2036-4b5c-8275-b4a3ea3f5583/d0.jpg",
+      "width": 1600,
+      "bytes": 501538,
+      "sha256": "8bbc5a623c35dec78161ad7d6d90f31da7e37882516e5d3cef3ab8653247e52a"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10815300/application/8a980115-0e41-45d0-9ad8-8654fce31d71/d0.jpg",
+      "width": 1600,
+      "bytes": 505586,
+      "sha256": "153486ad3ec8189b66a1c741ebacaa2a4df3094f306f011ad521b0b6010d1385"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10815300/application/e8aee054-acbd-4a23-84fe-8a9ff66d0736/d0.jpg",
+      "width": 1600,
+      "bytes": 481426,
+      "sha256": "3056dd67c2c80525ba76108c57a0bc5adc0f8f40a728c4adb721c6aad83f12bf"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "repo: karcher-sc-2-deluxe-1-513-400-0/logo-karcher.jpg (plotno 1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ],
+  "dropped": 0,
+  "sourcePages": [
+    "https://www.karcher.com/pl/home-garden/odkurzacze-piorace/se-3-compact-home-10815300.html",
+    "https://www.karcher.com/de/de/home-and-garden/produkte/se-3-compact-home-p10815300"
+  ],
+  "identityNote": "Wszystkie zdjecia z katalogu mediow Kärcher /mam/10815300/ (nr kat. 1.081-530.0); packshot nr 1 = zestaw: urzadzenie, dysza do tapicerki, dysza szczelinowa, saszetka srodka RM 519. Obejrzane na kontaktowce 17.12.2026."
+}
