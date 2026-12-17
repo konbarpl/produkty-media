@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:11:01.443Z",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/EP3341_50.assets",
+  "slug": "philips-ep3341-50",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "logo-philips.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_0eab9393_64e4_4fba_a7e5ba20a07cb216?wid=1200&hei=1200",
+      "width": 1200,
+      "bytes": 122212,
+      "sha256": "becebda303dfa91dd0d892c7ea563fa0e0a96b4cb9f2557aa9412c10a7324b3b"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_76dde8c1_3b82_4a0e_92559a99195cfad2?wid=1200&hei=1200",
+      "width": 1200,
+      "bytes": 106406,
+      "sha256": "3ba76ec90047f58995ac109ff42272cd87a09824f0db26a528cfbd483b543e8d"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f8810e1a_45ac_4e7b_87bd2f92d860a57c?wid=1200&hei=1200",
+      "width": 1200,
+      "bytes": 103398,
+      "sha256": "0ea93462439fc648ba0a43c1aad5f14995969a9e9a636777c656488a7dfa7f33"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_fe877734_2609_4b1c_be6aef4eb7bdc798?wid=1200&hei=1200",
+      "width": 1200,
+      "bytes": 109063,
+      "sha256": "cf092e3fa222141a2ad999a70a585970e1d80daab27fcb1310725bb4b2b93a78"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_8d1a6751_fbb0_4e41_a05b3e098c7ef503?wid=1200&hei=1200",
+      "width": 1200,
+      "bytes": 164775,
+      "sha256": "d1484e19c920e6baeaa586a2ae2ad11aa0abf07a26132e99c429cb579d3a1e29"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_5858c784_3757_400b_afb6d4b9394071ff?wid=1200&hei=1200",
+      "width": 1200,
+      "bytes": 78805,
+      "sha256": "f6ca4e632eb4984855324a0e88a742ca71afe7df1f95d30bb876794f91bd1a3b"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_b2c46d00_de09_400d_a5ac991ca31bb19f?wid=1200&hei=1200",
+      "width": 1200,
+      "bytes": 68864,
+      "sha256": "6df6f33594fc8f61e1c12a79d593c3c954ccc21611f449ef7be252d904bf337d"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_41be3924_6f99_4009_a92604a56ca8bba5?wid=1200&hei=1200",
+      "width": 1200,
+      "bytes": 77697,
+      "sha256": "861473fffb52c59f4ec97455a6132448c2acf9d9dbadca5e8114cfde0219b9ce"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_8da83fd2_b18b_45a0_a4fc95213011e84a?wid=1200&hei=1200",
+      "width": 1200,
+      "bytes": 97845,
+      "sha256": "155affe13f7d915b1d7eb4ae6360903bb726224ee5798ad67c9b98341edec108"
+    },
+    {
+      "file": "logo-philips.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "note": "logo marki Philips (plotno v2) - koniec galerii",
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0,
+  "kod": "EP3341/50",
+  "ean": "5906063272536"
+}
