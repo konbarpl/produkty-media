@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:45:36.227389Z",
+  "sourcePage": "https://www.sharkninja.pl/ninja-blendboss-blender-kielichowy-guma-arbuzowa-db351eugn/DB351EUGN.html (karta producenta; galeria Cloudinary https://assets.sharkninja.com/image/list/DB351EU-MASTER-A9BF5D-large-pl-PL.json)",
+  "slug": "blender-personalny-ninja-blendboss-db351eugn",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/SharkNinja-EU/DB351EUGN_01.png",
+      "width": 2070,
+      "height": 2070,
+      "bytes": 299221,
+      "sha256": "56eb42a986fe1c0b577e31b55fff12561441c94ed02d7db8493fb6eb258de72e",
+      "desc": "packshot producenta na bialym tle (DB351EUGN_01, PNG splaszczone na biel): baza z silnikiem w kolorze zielonym, kubek 710 ml z rozowa pokrywka (Guma arbuzowa)"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DB351EUGN/DB351EUGN_gallery_pl-PL_03.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 333491,
+      "sha256": "33f71daef1d5f1f25c2c901aa8dc9a77d5eaf51abcc6837321d74f483f2cf880",
+      "desc": "grafika producenta PL 'Krusz lod i latwo mieszaj zamrozone skladniki' - wariant GN w kuchni, ostrze CrushBlade, 1100 W, Auto-iQ"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DB351EUGN/DB351EUGN_gallery_pl-PL_05.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 233043,
+      "sha256": "8f0443ccbdb74c9bae13c05e2370dbe186c109c22c1b2c8b0cba9ee989268a40",
+      "desc": "grafika producenta PL 'Szczelna pokrywka' - kubek GN w dloni, dziobek do picia"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 4,
+      "sourceUrl": "dropshipping/produkty listy/produkty-media/air-fryer-ninja-dz300eu/logo-ninja-plotno.jpg (kopia logo marki)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "desc": "logo Ninja na plotnie (koniec galerii)",
+      "inkRatio": 0.298
+    }
+  ],
+  "excluded": [
+    {
+      "src": "DB351EUGN_gallery_pl-PL_02/06/07",
+      "reason": "grafiki serii z kilkoma kolorami (lineup) - bramka koloru"
+    },
+    {
+      "src": "DB351EUGN_gallery_pl-PL_04",
+      "reason": "infografika programow z bazami w innych kolorach - bramka koloru"
+    },
+    {
+      "src": "DB351EUGN2_01",
+      "reason": "inny wariant (GN2, ciemnozielona baza) - bramka tozsamosci"
+    },
+    {
+      "src": "lifestyle Ninja-DB351UKCY/DB301Series",
+      "reason": "inny kolor/rynek UK"
+    }
+  ]
+}
