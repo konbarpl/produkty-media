@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:24:27.463489Z",
+  "sourcePage": "https://www.tefal.pl/maszyna-do-robienia-lodow-tefal-dolci-ig602ae0-10-programow-14l-600w (karta TRESC tefal.pl, SKU 8010001441, Nr ref. IG602AE0)",
+  "slug": "maszynka-do-lodow-tefal-dolci-ig602ae0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ig602a_dolci-cream-maker_h1_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 67993,
+      "sha256": "17cc9cda3f0760ffa8fb59c7ea010a9401e19871f7e2ea42cc913d4b6b71693d",
+      "desc": "packshot na bialym tle: bezowa maszynka Dolci z logo Tefal + 3 puste pojemniki z pokrywkami (komplet zestawu), plik tfl_ig602a_dolci-cream-maker_h1"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-ig602a_h1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 76147,
+      "sha256": "a1c99b9398cfdc21497d0f5fa7a921cb2e42e3f75adf455ca8a8cacb0199de91",
+      "desc": "packshot na bialym tle: maszynka + 3 pojemniki z deserami (plik ig602a_h1)"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ig602a_dolci-cream-maker_h2_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 53034,
+      "sha256": "97d6e45963fce610755ea8b5fbf0dc1d15e784012c2cbf3293e49bb743deb7d8",
+      "desc": "packshot front na bialym tle, logo Tefal na panelu (plik tfl_ig602a_dolci-cream-maker_h2)"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/o/dolci_tefal_light_ice_cream_-_no_background_wit_ice_cream.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 68106,
+      "sha256": "61708f1d53c591f35cc26f5687c451276f4788c839767997edc6b821b42d12d6",
+      "desc": "maszynka z logo Tefal w otoczeniu deserow i napojow, biale tlo (plik dolci_tefal_light_ice_cream)"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-mlx-tfl_mj602-ig602_dolci_versatility_bowl_4_3_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 75119,
+      "sha256": "2d05965a72d905032419d3dbf8739dd6d5648cc055bec139bcc83c60e5fbfd39",
+      "desc": "aranzacja kuchenna: maszynka + desery i napoje (plik mlx-tfl_mj602-ig602_dolci_versatility_bowl; wspolna grafika Moulinex MJ602/Tefal IG602, logo na panelu nieczytelne)"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-mlx-tfl_mj602-ig602_dolci_programmes_600x450_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 80401,
+      "sha256": "c8234291fc30f025c5db893957dd1398ad12fdd3baab81803ca27ccdb455b2b8",
+      "desc": "aranzacja kuchenna: maszynka + desery (plik mlx-tfl_mj602-ig602_dolci_programmes; wspolna grafika MJ602/IG602)"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-mlx-tfl_mj602-ig602_dolci_versatility_yaourt_4_3_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 73048,
+      "sha256": "b5c15942f6b30d01daa17d8db32bb4c5a38f30ee74a41d7153d0b154966d3314",
+      "desc": "aranzacja kuchenna: maszynka + desery i jogurt (plik mlx-tfl_mj602-ig602_dolci_versatility_yaourt; wspolna grafika MJ602/IG602)"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "desc": "logo Tefal na plotnie (koniec galerii)",
+      "inkRatio": 0.297
+    }
+  ]
+}
