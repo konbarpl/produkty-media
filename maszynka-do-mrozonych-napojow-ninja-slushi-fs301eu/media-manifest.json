@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:25:18.473731Z",
+  "sourcePage": "https://www.sharkninja.pl/ninja-slushi-maszynka-do-mrozonych-napojow-i-slushy-szaro-niebieska-fs301eu/FS301EU.html (karta producenta; galeria Cloudinary https://res.cloudinary.com/sharkninja-sfcc-prod/image/list/FS301EU-MASTER-99a6b0-large-pl-PL.json)",
+  "slug": "maszynka-do-mrozonych-napojow-ninja-slushi-fs301eu",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/SharkNinja-EU/FS301EU_01.png",
+      "width": 2070,
+      "height": 2070,
+      "bytes": 273412,
+      "sha256": "b06d003c6911b55ae615887e12abab017149cb002bc3dc6c64cc313032520393",
+      "desc": "packshot producenta na bialym tle (FS301EU_01, PNG splaszczone na biel): szaro-niebieska maszynka SLUSHi z pojemnikiem, uchwytem do nalewania i taca ociekowa, kieliszek z napojem"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/FS301EU/FS301EU_gallery_pl-PL_02.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 173671,
+      "sha256": "8e73ec6d787de28872ae484cd86dfcb2b74d90a8482b8094b9f258f82220c161",
+      "desc": "grafika producenta PL 'NALEJ. SCHLODZ. SMACZNEGO' - urzadzenie z napojami w kuchni"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/FS301EU/FS301EU_gallery_pl-PL_03.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 122823,
+      "sha256": "1609a8c336086fae26b3cb47fc6215422dc6c8eab6d93fa131dbb1dc3805d660",
+      "desc": "grafika producenta PL 'POJEMNIK EASY-FILL' - nalewanie plynu do pojemnika"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/FS301EU/FS301EU_gallery_pl-PL_04.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 162646,
+      "sha256": "345a20bc3f8a7f205a22b7894aedd6abd2ae953956131310c33859fee8b03552",
+      "desc": "grafika producenta PL 'UCHWYT SAMOOBSLUGOWY Z WYLEWKA' - nalewanie napoju do kieliszka"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/FS301EU/FS301EU_gallery_pl-PL_05.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 171698,
+      "sha256": "71a9fb6068c82305ba3855ac9e176fbb4e8665c42280ecbe1568a97d763532bf",
+      "desc": "grafika producenta PL 'MROZONE NAPOJE ZA JEDNYM DOTKNIECIEM' - panel z 5 ustawieniami"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/FS301EU/FS301EU_gallery_pl-PL_06.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 155096,
+      "sha256": "8a6f493b2d31b80a37f3e471f44da4e88de78738c7bf4ef3db6433dd3cae2c39",
+      "desc": "grafika producenta PL 'OD RANA DO NOCY' - urzadzenie z napojami"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/FS301EU/FS301EU_gallery_pl-PL_07.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 172149,
+      "sha256": "1315423b5fb50aa035326ceec47d47ede21bda7d853fac2c419c9766391371ec",
+      "desc": "grafika producenta PL 'TECHNOLOGIA RAPIDCHILL' - przekroj pojemnika i cylindra chlodzacego"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/FS301EU/FS301EU_gallery_pl-PL_08.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 170022,
+      "sha256": "6b640a1048f938fb6a129874734de45060ea263baf2799f8156a97c06be7c2b6",
+      "desc": "grafika producenta PL 'KOMPRESOR WHISPERCHILL' - przekroj podstawy z kompresorem"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/FS301EU/FS301EU_gallery_pl-PL_09.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 144585,
+      "sha256": "76664f2b6c99d1727207281c8ef38f612462f6258757157788aabab1813ebfd9",
+      "desc": "infografika producenta PL wymiary i pojemnosc: naczynie 2,5 L, 1,9 L plynu, wym. 16,6 x 41,4 x 42,9 cm, waga urzadzenia 11 kg"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "produkty-media/air-fryer-ninja-dz300eu/logo-ninja-plotno.jpg (kopia, korekta dyrygenta 17.12)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "desc": "logo Ninja na plotnie 4:1",
+      "inkRatio": 0.298
+    }
+  ]
+}
