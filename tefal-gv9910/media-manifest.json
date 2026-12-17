@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:36:00.720728+00:00",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/prasowanie-i-pielegnacja-ubran/generatory-pary/generator-pary-tefal-gv9910e0-steam-station-pro-express",
+  "slug": "tefal-gv9910",
+  "kod": "GV9910",
+  "ean": "",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-14.jpg",
+      "note": "packshot na bialym tle: stacja parowa + zelazko na stacji, komplet zestawu (granat + zloty)",
+      "width": 1294,
+      "height": 1120,
+      "bytes": 112790,
+      "sha256": "b01c40bd6856221361bceb65bb07dc9066e048aa54418cace750a44020fd664c"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-10.jpg",
+      "note": "packshot zelazka na bialym tle, widok od tylu z panelem 5 programow",
+      "width": 1185,
+      "height": 1565,
+      "bytes": 169858,
+      "sha256": "a7bebc3283fe3872034f5a54f4d2126ee9442a2c689c35d8b0749578eb29c961"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-4.jpg",
+      "note": "packshot stopy Durilium AirGlide na bialym tle",
+      "width": 1035,
+      "height": 1552,
+      "bytes": 144569,
+      "sha256": "8b74781b14e76b62114069978bd1438f6d081476898cfbeea22693e611a62548"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-2.jpg",
+      "note": "zblizenie panelu na raczce: Smart, Vertical, Max, Normal, Eco, Mode, LED",
+      "width": 1575,
+      "height": 1575,
+      "bytes": 359682,
+      "sha256": "f46bee93f6ce5fe7c834e36669d0ef3044e2c2c3cad2944b2cc67b9163c9f8a0"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-6.jpg",
+      "note": "wyrzut pary ze stopy, oswietlenie LED w nosku",
+      "width": 1575,
+      "height": 1575,
+      "bytes": 180114,
+      "sha256": "f701817057e59813dec526dd721bfca17c6125f729ea3971b410ec43d0e83c29"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-8.jpg",
+      "note": "zelazko w poziomie z wyrzutem pary",
+      "width": 1575,
+      "height": 1575,
+      "bytes": 229338,
+      "sha256": "36e3642349f05a7e2e17b878c31fe168e174189c8e81142645021e450f61267c"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-5.jpg",
+      "note": "prasowanie z doswietleniem LED na tkaninie",
+      "width": 1575,
+      "height": 1575,
+      "bytes": 329486,
+      "sha256": "5e274f7262966cd1b73c99f54568b00e75146cfbbb35c8dbf0f5eb079d0f7a26"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-7.jpg",
+      "note": "prasowanie koszuli z para",
+      "width": 1575,
+      "height": 1575,
+      "bytes": 398684,
+      "sha256": "28260b8d9f9f719c8cb4a5b8f2024fcea6af882f84c69a7b7c65cb0cfb30f29f"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-11.jpg",
+      "note": "prasowanie na desce, stacja w tle",
+      "width": 1575,
+      "height": 1575,
+      "bytes": 389638,
+      "sha256": "1edf68e50fa0703da1415cc97348a9f27abbd58fda6bfdcd4c2942a78a2a4b53"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-12.jpg",
+      "note": "wyjmowanie zbiornika na wode ze stacji",
+      "width": 1575,
+      "height": 1526,
+      "bytes": 365654,
+      "sha256": "4168c89838ce52d5b2f59bb4773dd5f1084573c2a34371d0430f90ec9a102359"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-3.jpg",
+      "note": "oprozniania kolektora kamienia (korek z boku stacji)",
+      "width": 1575,
+      "height": 1575,
+      "bytes": 360646,
+      "sha256": "77ca597284b1a5aecbc0b9037d28fb5a4771d4312562ada012d6acc4d8266780"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://www.mediaexpert.pl/media/cache/gallery/images/87/8700361/Generator-pary-TEFAL-Pro-Express-Vision-Max-GV9910-13.jpg",
+      "note": "zelazko w pozycji pionowej na stacji z para",
+      "width": 1094,
+      "height": 1575,
+      "bytes": 208501,
+      "sha256": "151962712ff20980b83f573a69c1bce565f46d279d4c2a39a2b69aba460d2d6f"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "note": "logo marki Tefal na plotnie, koniec galerii",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ]
+}
