@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:44:53.614881Z",
+  "sourcePage": "https://www.sharkninja.pl/ninja-blendboss-blender-kielichowy-cyberprzestrzen-db351eucy/DB351EUCY.html (karta producenta; galeria Cloudinary https://sharkninja-sfcc-prod-res.cloudinary.com/image/list/DB351EU-MASTER-233752-large-pl-PL.json)",
+  "slug": "blender-personalny-ninja-blendboss-db351eucy",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/SharkNinja-EU/DB351EUCY_01.png",
+      "width": 2070,
+      "height": 2070,
+      "format": "JPEG",
+      "bytes": 267284,
+      "sha256": "05d29b3737abb3c6e210ba22b1d2234266a4ffc39971d5a7c22cac5d8709db30",
+      "desc": "packshot producenta DB351EUCY_01 (PNG splaszczone na biel): baza z silnikiem (granatowa), kubek 710 ml z jasnoniebieska pokrywka i uchwytem, ostrze CrushBlade — wariant Cyberprzestrzen"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/Poland/PDP/Ninja/DB351EUCY/carousel/Ninja-DB351UKCY-InUse-Outdoors-ByLake-CloseUp-PinkSmoothie.jpg",
+      "width": 1400,
+      "height": 1400,
+      "format": "JPEG",
+      "bytes": 129743,
+      "sha256": "32a27c7e1ed6d16ceb22215e82cbc3d3f4396f2d60288b155a4b6eaf0ae0c1d5",
+      "desc": "kubek podrozny z jasnoniebieska pokrywka niesiony za uchwyt (karuzela karty DB351EUCY, plik UKCY)"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/Poland/PDP/Ninja/DB351EUCY/carousel/Ninja-DB351UKCY-InUse-Outdoors-Man-Backpack-PinkSmoothie.jpg",
+      "width": 1400,
+      "height": 1400,
+      "format": "JPEG",
+      "bytes": 480974,
+      "sha256": "a2a87f9726943acde4c81e5ba0785769164f3ed7a9998752b18f79931a4501bd",
+      "desc": "kubek z jasnoniebieska pokrywka w kieszeni plecaka (karuzela karty DB351EUCY, plik UKCY)"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 4,
+      "sourceUrl": "dropshipping/produkty listy/produkty-media/air-fryer-ninja-dz300eu/logo-ninja-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "format": "JPEG",
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "desc": "logo Ninja na plotnie 1200x300 (z repo, przeszlo bramke)",
+      "inkRatio": 0.298
+    }
+  ],
+  "excluded": [
+    "DB351EUCY_gallery_pl-PL_02/_04/_06/_07 i karuzela DB351UKSeries-LineUp: zdjecia serii w kilku kolorach (inne warianty obok CY) — bramka tozsamosci koloru",
+    "DB351EUCY_gallery_pl-PL_03 (zielony wariant GN), _05 (zielono-rozowy kubek), karuzela DB301Series-CY-GN (dominuje kubek GN) — inny kolor"
+  ]
+}
