@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/EP2225_10.assets",
+  "slug": "philips-ep2225-10",
+  "kod": "EP2225/10",
+  "ean": "5906063272567",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "opis-06.jpg",
+    "opis-07.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_10980599_c3b7_40bb_a95bc00fdfbb44bb?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "RTP EP2225_10 — packshot 3/4 z dwiema filiżankami espresso, białe tło (MINIATURKA)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 162482,
+      "sha256": "09f68d186908ace4ebb85a5519b9abe6b167c3748c2735bdc6717cda2512fe49"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_9afa1ee4_1164_43db_bd31e6c210821a82?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "APP EP2225_10 — packshot z przodu, bez filiżanek",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 133536,
+      "sha256": "4af7b0f3f25b7d05b0832eb1ce223c41e5d71a79c982e0aa90083ecaed7a91ba"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_d4b5fe75_7666_4521_9db5702e70ca5c78?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "A1P EP2225_10 — packshot z przodu z dwiema filiżankami",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 139824,
+      "sha256": "daba7d2ba1d1d56137b626db465ceb59ab05fe7f6c5c45b8049662f19a21b675"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f3f6fccf_d4a3_4690_ba2b1de36267e284?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "A2P EP2225_10 — ujęcie 3/4 z drugiej strony",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 146158,
+      "sha256": "309a9b10506dc409b4cc78b0a558ef501c54082e4acdb0bb076bba1b948b80a2"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "description",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_09d3d1af_bf86_4518_a325013b9a153d60?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL Intuitive touch control panel (PRX EP2225/10; podpis EP2220/10) — panel dotykowy: Espresso, Coffee, Hot Water, Steam, My Coffee Choice",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 223957,
+      "sha256": "ac25ed40d21e5d65615519efc0c98e8d50894f92d4f1fb7eb1d233678307dca9"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "description",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_7f8e795e_95f3_496e_98de92305d6b2cf9?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL Classic milk frother (PRX EP2225/10; podpis EP1220/00) — klasyczny spieniacz, czarny ekspres",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 215099,
+      "sha256": "c04622c14b78cc14c85d8cfe2f1c92d707f63017a940f52dff55961be05c6a5e"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "description",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_feb28e84_2681_4bb9_9a2e5cbafb408000?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL Coffee Choice — grafika regulacji mocy i ilości (bez napisów)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 152184,
+      "sha256": "e3d703006004777317f29159cb12f84f572ce7613e3bef04d87ada3764ff7ac4"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "description",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_344dd3af_0895_46a9_a174fe51d51b615a?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL 12-step grinder adjustment — pokrętło młynka w pojemniku na ziarna",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 448958,
+      "sha256": "e87c7d0363379a0ca9bda78e1361cabf35bc2945106ae4565bd3aa650113cf5a"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "description",
+      "order": 9,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_dbe51404_94c6_4a28_afc4d208b7390c15?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL 100% ceramic grinders — młynek ceramiczny",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 181846,
+      "sha256": "5be25b506f0ef49ac07e80b3ce87061105f55f8e3e7ce0d492677090c50ff810"
+    },
+    {
+      "file": "opis-06.jpg",
+      "kind": "description",
+      "order": 10,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_e41cf88d_74eb_4f2f_89d02da7ba333548?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL Automatic descaling alarm — kontrolka Calc/Clean",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 134319,
+      "sha256": "e141465588aebbb78e214dfb6498db6cf6cd9dabe488c2c39151f7021cb0b5ab"
+    },
+    {
+      "file": "opis-07.jpg",
+      "kind": "description",
+      "order": 11,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_085879c0_5bad_43d9_8ba341305095562f?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL AquaClean filter — zbiornik wody z filtrem",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 147226,
+      "sha256": "0d283fef11b282d449f2f114cd0bb30a1e095f8f77fb5e1a4f2947c2f334cb0b"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 12,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "note": "logo marki Philips (płótno v2) — koniec galerii",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ],
+  "rejected": [
+    "c04 A6P lifestyle (w tle ekspres o srebrnym froncie — inny wariant)",
+    "c09 FIL Smart brewing system (lifestyle bez produktu)",
+    "c11 FIL ziarna (bez produktu)",
+    "c12 FIL Removable brew group (bok ekspresu w kolorze srebrnym — inny wariant)",
+    "c14 FIL Dishwasher safe parts (ikona graficzna)"
+  ]
+}
