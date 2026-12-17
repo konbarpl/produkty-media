@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:23:45.227448Z",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/NA331_10.assets (PRX API, CTN NA331/10)",
+  "slug": "air-fryer-philips-na331-10",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_6abe8703_6c53_4891_8e1b7d6b306055f9?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 136977,
+      "sha256": "20f65f076a9ddc12fddca789c8a1906d45985b980d2004bd228947df6ca82f60",
+      "type": "RTP",
+      "desc": "NA341/10 Airfryer, Nova, Healthy Cooking, 3000 Series, 7.2L, 6.2L, Digital, Window, RapidAir Plus"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_d49a46e3_2ef1_4726_97e1018a4f0a6ed0?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 112451,
+      "sha256": "473519055798663399b762abb5b98bfbe482292686188dc1361454432d76d8fa",
+      "type": "_FP",
+      "desc": "NA341/10 Airfryer, Nova, Healthy Cooking, 3000 Series, 7.2L, 6.2L, Digital, Window, RapidAir Plus"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_9877f082_1488_41d9_b4edcc3124264046?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 159817,
+      "sha256": "e591b95ad63c97fc71ac4948cd7c73b9cb7ed045c3015dc8739d3d14ca940dfd",
+      "type": "A1P",
+      "desc": "NA341/10, Airfryer, Nova, Healthy Cooking, 3000 Series, 7.2L, 6.2L, Digital, Window, RapidAir Plus"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_4b61f69e_1237_46e4_a34701f850c01ee5?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 135981,
+      "sha256": "1f0b8b2a5e46e0c02a2e1def39cd0aaac9d7042bb49f92f960491747a8b85ce3",
+      "type": "A2P",
+      "desc": "NA341/10, Airfryer, Nova, Healthy Cooking, 3000 Series, 7.2L, 6.2L, Digital, Window, RapidAir Plus"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 5,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png (plik logo projektu)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ],
+  "rejected": {
+    "5": "IMS - ten sam asset co RTP (vrs_6abe8703) - duplikat pikselowy",
+    "6": "BRP logo PRX (logo-philips-plotno-v2 z materialow zamiast)",
+    "7": "FIL RapidAir - urzadzenie CZARNE (inny wariant koloru) - bramka tozsamosci",
+    "8": "FIL okienko - urzadzenie CZARNE (inny wariant koloru)",
+    "9": "FIL krojenie kurczaka - zdjecie ogolne bez urzadzenia",
+    "10": "FIL odprowadzanie tluszczu - kosz CZARNY (inny wariant koloru)",
+    "11": "FIL aplikacja HomeID - brak w .specification (features wspolne dla serii), bez urzadzenia",
+    "12": "FIL 16 in 1 - liczba z .features (wspolne dla serii), spec podaje Programy=12; bez urzadzenia",
+    "13": "FIL 6.2L - urzadzenie CZARNE (inny wariant koloru)",
+    "14": "FIL KA_2024_NA321_00_F2_digital_UI - nazwa pliku wskazuje INNY model NA321/00, urzadzenie czarne",
+    "15": "FIL kula ziemska - zdjecie ogolne bez urzadzenia",
+    "16": "FIL zmywarka - zdjecie ogolne bez urzadzenia"
+  },
+  "uwagaTozsamosci": "Packshoty RTP/_FP/A1P/A2P podpiete przez Philips pod CTN NA331/10 (imageURL .summary = RTP) maja w opisie assetu \"NA341/10 ... 7.2L\" - ten sam projekt obudowy w kolorze bialym; zaakceptowane wzrokowo (bialy, 1 kosz, okienko, panel na gorze), rozjazd zgloszony w raporcie."
+}
