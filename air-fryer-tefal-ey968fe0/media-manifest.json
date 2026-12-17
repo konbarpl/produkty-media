@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:38:07.617796Z",
+  "sourcePage": "https://www.tefal.pl/frytkownica-beztluszczowa-tefal-ever-fry-trio-infrared-ey968fe0 (karta TRESC tefal.pl, galeria JSON pole img 1200x1200)",
+  "slug": "air-fryer-tefal-ey968fe0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey968f_ever_fry_trio_h2_lumi_re.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 103058,
+      "sha256": "a4917d3dced636a6ba2b4139dcf170e3ef80c8b1e4ae0fd1dac36c0beec00ddb",
+      "desc": "packshot front na bialym tle (ey968f h2_lumi_re): czarny korpus, 2 szuflady, okienko z podswietleniem, ekran dotykowy"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey968f_ever_fry_trio_h2bis.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 97003,
+      "sha256": "d86708364fecb37f9c0b0548153c37bc22a4f1d23ce4f32f08e8bc8ced7bd0c6",
+      "desc": "packshot front na bialym tle (ey968f h2bis) z oznaczeniem INFRA HEAT producenta"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/e/y/ey968fe0_12l_1_.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 95395,
+      "sha256": "efa46d638a740695829d00c24732e71e1c825acdbdacc1dd14d6ddc8bcf6b6ca",
+      "desc": "packshot front (ey968fe0_12l) z oznaczeniem 12L i grafika aplikacji myTefal producenta"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey968f_ever_fry_trio_h1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 99407,
+      "sha256": "75f7f9c3ba31cb375c0db4ed198e1d426eac4fd47de25414b4f82226a74f69bb",
+      "desc": "packshot 3/4 na bialym tle (ey968f h1)"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey968f_ever_fry_trio_qsg.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 89377,
+      "sha256": "3869a1c8637fe07930d22802ed7dce821aa1478e24d612d76d8f46e3e4a34257",
+      "desc": "packshot: obie szuflady wysuniete, przegroda w dolnej (ey968f qsg)"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tefal_oilless_even_fry_trio_ey968fe0.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 159594,
+      "sha256": "3ed883b5fd987e51fe904f7820bb618cc95aff6d798279d64a98c6a770cf6df9",
+      "desc": "lifestyle z wymiarami 45 / 41,8 / 41,5 cm (tefal_oilless_even_fry_trio_ey968fe0)"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey968f_trio-fry-plus_compact-surface.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 125577,
+      "sha256": "40001d452605bc07c65f18ab152a811a5430a1f5d771e47234c4eb9e72bc7d72",
+      "desc": "lifestyle: urzadzenie na blacie (ey968f compact-surface)"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey96_trio-fry-plus_flex-cook.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 130976,
+      "sha256": "1540564f51dd96f6bf673306ffdde1c3f270372b50ff41f6104dd98b26854e27",
+      "desc": "lifestyle: wkladanie przegrody do dolnej szuflady (tfl_ey96 flex-cook; wyglad zgodny: miedziane uchwyty, okienko)"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_infrared_airfryers_infraheat_technology.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 157424,
+      "sha256": "da32af491318d3b4cd8c21d995bf290b4d25317514f04079f30b8437b15c1c73",
+      "desc": "grafika technologii InfraHeat (tfl_infrared_airfryers_infraheat_technology; bez urzadzenia, bez kodu innego modelu)"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "dropshipping/materiały/logo/tefal-logo-plotno-v2.png (plik Konrada, plotno v2)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ],
+  "rejected": {
+    "09.jpg": "tfl_ey96 photo_bonus18 — jasne/srebrne uchwyty szuflad (inny wariant niz czarny EY968FE0 z miedzianymi uchwytami)",
+    "10.jpg": "tfl_ey96 photo_bonus5 — jasne/srebrne uchwyty szuflad (inny wariant)",
+    "11.jpg": "mlx_ez96 genius_system — nazwa wskazuje Moulinex EZ96 (inny kod modelu)",
+    "12.jpg": "mlx_ez968f capacity — nazwa wskazuje Moulinex EZ968F (inny kod modelu), mimo zgodnej tresci"
+  },
+  "note": "13 zdjec galerii tefal.pl: 9 przyjetych, 4 odrzucone (2 inny wariant uchwytow, 2 Moulinex EZ96/EZ968F po nazwie). Brak duplikatow sha256; brak grafik sklepu (cen, promocji, gwarancji)."
+}
