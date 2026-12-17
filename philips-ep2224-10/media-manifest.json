@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/EP2224_10.assets",
+  "slug": "philips-ep2224-10",
+  "kod": "EP2224/10",
+  "ean": "5906063272574",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_ab4bd429_e5d4_4195_ba9cfe810a003645?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "RTP EP2224_10 — packshot 3/4 z dwiema filiżankami espresso, białe tło (MINIATURKA)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 180418,
+      "sha256": "d52f3c27b6cb2fb5fc187a34b1a564a99fcb87d0b97c0dac138dce8b417eaf6a"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_e3bc4175_016a_4089_b79a09d62d8e7510?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "A1P EP2224_10 — packshot z przodu z dwiema filiżankami",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 147287,
+      "sha256": "2d9ef819819a4c118eb72fc1a55e6f1ab506a69e45a484caf6b2ca5fd0fefb4e"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_e9a1752a_cb6c_42d8_aac72aa241da41c1?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "A2P EP2224_10 — ujęcie 3/4 z drugiej strony",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 165239,
+      "sha256": "57b20db9db11c09f5e62a69cca19c191b432c0c6b587f3bf6223c573a782caf9"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_84bb6bc2_6c9e_4faa_8946591c9749f323?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "A3P EP2224_10 — packshot z przodu bez filiżanek",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 146231,
+      "sha256": "e396980a0039c5d7282ef62e817e095f314a8581a479011c92094d23bc01b2f4"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_d1eaaa5d_8d78_4cfc_bb6e349bfab93435?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL panel EP2224 — Espresso, Coffee, Hot Water, Steam, My Coffee Choice",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 105758,
+      "sha256": "f576b2ddbf05880d973596d8024505933716bcd4c90fe8d351e11bdbff2f24e4"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_344dd3af_0895_46a9_a174fe51d51b615a?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL Preserve the aroma — pojemnik na ziarna z pokrywką Aroma",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 448958,
+      "sha256": "e87c7d0363379a0ca9bda78e1361cabf35bc2945106ae4565bd3aa650113cf5a"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_dbe51404_94c6_4a28_afc4d208b7390c15?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL 100% ceramic grinders — młynek ceramiczny",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 181846,
+      "sha256": "5be25b506f0ef49ac07e80b3ce87061105f55f8e3e7ce0d492677090c50ff810"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_1194d635_4d72_4a73_b9e6be849a9b9831?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL Removable brew group — wyjmowany blok zaparzający",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 125856,
+      "sha256": "098204ac5b286cb45c1cc756a78548efd6744cc632240676c78913e9e724280c"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f9f6d2ef_68e3_444a_b722727d0b778bdf?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "FIL odkamienianie Calc/Clean — zbiornik wody",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 106046,
+      "sha256": "27c33558092279bf908af0dc17614ec2c0715e8ea5b89ab8e0d5054e181f513e"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "note": "logo marki Philips (płótno v2) — koniec galerii",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ],
+  "rejected": [
+    "c05 FIL ikona spieniacza (grafika)",
+    "c06 FIL panel dotykowy na czarnej obudowie (możliwy inny kolor — odrzucone)",
+    "c09 FIL lifestyle bez produktu",
+    "c11 FIL ziarna bez produktu",
+    "c14 FIL ikona zmywarki",
+    "AquaClean FIL nie pobrany (materiał ogólny)"
+  ]
+}
