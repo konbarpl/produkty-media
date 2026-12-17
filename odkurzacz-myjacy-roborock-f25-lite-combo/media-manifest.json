@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T15:30:17.012936+00:00",
+  "sourcePage": "https://www.euro.com.pl/odkurzacze-pionowe/roborock-f25-lite-combo.bhtml",
+  "variant": "Roborock F25 Lite Combo (Euro nr kat. 1430401, GTIN producenta 6974653815479)",
+  "slug": "odkurzacz-myjacy-roborock-f25-lite-combo",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "produkt-13.jpg",
+    "produkt-14.jpg",
+    "produkt-15.jpg",
+    "logo-roborock-plotno.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/ff6773266afb4c1c069d53cd86fb6a9e/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 1160,
+      "height": 2000,
+      "bytes": 125302,
+      "sha256": "3b71ae31ff2eacd5bcf369eb914354e2983d2c401e6935e0bdb7651fb35d7f7d",
+      "note": "Euro galeria poz. 2: komplet: odkurzacz myjacy i odkurzacz bezprzewodowy na wspolnej stacji"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/1288896fbb27f39bdc74dcf62f8d0ece/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 1073,
+      "height": 2000,
+      "bytes": 116542,
+      "sha256": "f46b5863d5bcabd4e977c0034fbe31e15293a9fa737bbf1a5aba759f268e97eb",
+      "note": "Euro galeria poz. 1: oba urzadzenia zestawu obok siebie"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/55571472a1d078b8819f74da9cbeec4c/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 1006,
+      "height": 2000,
+      "bytes": 98688,
+      "sha256": "555cb881de2ce3ab7d6fd10e4ffee1500d4e0cc29c68e67677529dd4b4fe36fa",
+      "note": "Euro galeria poz. 5: odkurzacz myjacy"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/b903da21134647d53614608c7572f517/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 609,
+      "height": 2000,
+      "bytes": 60022,
+      "sha256": "3f7db645a8b6a9c990c7f0a78cb8e111db90e12257e6a884a41931d226cb375b",
+      "note": "Euro galeria poz. 7: odkurzacz myjacy w stacji"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/1c5352b114e4021c7b786a09e7710694/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 1021,
+      "height": 2000,
+      "bytes": 80666,
+      "sha256": "ea2556eec38bb4137438970c18cf46a4f03363aaf1f9f161730735916b323669",
+      "note": "Euro galeria poz. 3: odkurzacz bezprzewodowy z elektroszczotka"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/4307ce743db5a146437a32ae46ba6d3b/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 2000,
+      "height": 996,
+      "bytes": 143875,
+      "sha256": "71c8745e801d89e52d9075328f043bb036a445cf23bc3223c988758eeafea9d0",
+      "note": "Euro galeria poz. 4: modul reczny z ssawka"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/e5287578b0b063fb8006b5c423640ec8/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 2000,
+      "height": 1334,
+      "bytes": 342074,
+      "sha256": "4a9c8b5130b3ee4e6e1081b741ce1f656e69f76e3a05698511f4952176f93702",
+      "note": "Euro galeria poz. 6: zestaw na stacji we wnetrzu"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/73f2e1bc50ef4cd113f3ed1595ab75c6/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 2000,
+      "height": 1334,
+      "bytes": 469092,
+      "sha256": "4a8bcf34cbdb214151feda60a7e3661eb9bb5ca24acdeff658fb9a9b4d41ee78",
+      "note": "Euro galeria poz. 9: zbieranie zabrudzen pod stolem"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/623b1b022df382b6f112657afd935000/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 2000,
+      "height": 1334,
+      "bytes": 341931,
+      "sha256": "8351e2a98f1f64589645d5711f40d9bab824eb2dfe86e9f0a6cf768b63c8649a",
+      "note": "Euro galeria poz. 11: mycie podlogi"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/d6c2bf682a664b18de0dd7594a1a60af/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 2000,
+      "height": 1334,
+      "bytes": 295274,
+      "sha256": "c2916b45d97681176e8af98edf2fa4788384e9ec84fb8e3a92315f5b132b82a7",
+      "note": "Euro galeria poz. 13: praca na podlodze drewnianej"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/5bcc9e6acf3f089a0785c4402b529072/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 2000,
+      "height": 1334,
+      "bytes": 288302,
+      "sha256": "7f296162032323c26e0837e061346d620421dbe2011f983417291a5a066fe391",
+      "note": "Euro galeria poz. 10: praca na plasko pod meblami"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "lifestyle",
+      "order": 12,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/740828cc17f1696b71cc396736a17fbf/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 2000,
+      "height": 1334,
+      "bytes": 371164,
+      "sha256": "d171a4d6a767934a08bc4392ad0df60cf3bff96c5c77f16f35df78df9a45a8cb",
+      "note": "Euro galeria poz. 12: wyswietlacz na raczce"
+    },
+    {
+      "file": "produkt-13.jpg",
+      "kind": "lifestyle",
+      "order": 13,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/578a040201e6e852e672499bbfab346/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 2000,
+      "height": 1334,
+      "bytes": 331263,
+      "sha256": "277db9d9fd2d9db9541f1591065fb0a8419c6d2f41768f84dafa1290cf330ea1",
+      "note": "Euro galeria poz. 14: przenoszenie po schodach"
+    },
+    {
+      "file": "produkt-14.jpg",
+      "kind": "lifestyle",
+      "order": 14,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/457fce794f0d7cd0d9f1d32933e94c0/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 2000,
+      "height": 1334,
+      "bytes": 409738,
+      "sha256": "9d6eb827f863d811c86bb1a97cd29fa60380dd7ca53a324a900e5dc60cf3b98a",
+      "note": "Euro galeria poz. 15: dwa urzadzenia w uzyciu"
+    },
+    {
+      "file": "produkt-15.jpg",
+      "kind": "lifestyle",
+      "order": 15,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/195981574417/d923551ee048b9efc62adb9d47273db8/roborock-f25-lite-combo,195981574417_5.webp",
+      "width": 2000,
+      "height": 1334,
+      "bytes": 407927,
+      "sha256": "4405c8acc63651878aef9dca4ed2ec17f24fc1552ed958313b055b86fa39c659",
+      "note": "Euro galeria poz. 8: sprzatanie przy krawedzi"
+    },
+    {
+      "file": "logo-roborock-plotno.png",
+      "kind": "logo",
+      "order": 16,
+      "sourceUrl": "repo produkty-media/roborock-f25-gt-gen-2/logo-roborock-plotno.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 18986,
+      "sha256": "7949fb1b6c93523d52c15e4d11657f1965311828d8a2abbe90da1cc35ed3bdc0",
+      "inkRatio": 0.3
+    }
+  ]
+}
