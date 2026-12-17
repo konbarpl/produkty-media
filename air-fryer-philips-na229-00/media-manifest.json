@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:24:42.012935Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-kuchni/frytownice/air-fryer-frytkownica-beztluszczowa-philips-na229-00-4-2l-13-automatycznych-programow (karta zapasowa ME; PRX pl_PL NA229_00 = HTTP 404)",
+  "slug": "air-fryer-philips-na229-00",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/80/8076911/Frytkownica-beztluszczowa-PHILIPS-NA229-00-1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 85598,
+      "sha256": "a952a1f4f76f73b7456245452c7a528824fafa85f9c84403b1143683f00c22d3",
+      "desc": "packshot na bialym tle, front: czarny korpus, panel dotykowy, 1 szuflada, bez okienka"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/80/8076911/Frytkownica-beztluszczowa-PHILIPS-NA229-00-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 95891,
+      "sha256": "fadd8745fd5a61e6f83f8531eb6aa53651a254bc2ae3d43472f43bd0cd08b102",
+      "desc": "packshot na bialym tle, ujecie 3/4"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/80/8076911/Frytkownica-beztluszczowa-PHILIPS-NA229-00-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 111443,
+      "sha256": "a5d860771bada0e1aecbb017f20b8b90b988cfd9b5b51f33c2b905e3b307781e",
+      "desc": "packshot: wysunieta szuflada z udkami kurczaka"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/80/8076911/Frytkownica-beztluszczowa-PHILIPS-NA229-00-4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 119626,
+      "sha256": "9223a921561e2e2beac9028fd6fe5ff79608d25c223c01937e2f63ad04ba1943",
+      "desc": "packshot 3/4: szuflada wysunieta, udka kurczaka"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/80/8076911/Frytkownica-beztluszczowa-PHILIPS-NA229-00-5.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 128179,
+      "sha256": "5bcb44b0bb7788ab014db7cfc1df5dfe163cb1998da723e2ca1a87e40009c7d5",
+      "desc": "grafika obiegu goracego powietrza RapidAir (strzalki w komorze)"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/80/8076911/Frytkownica-beztluszczowa-PHILIPS-NA229-00-6.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 150669,
+      "sha256": "6773ee4962ef87ec7451f67e856685423f297922b55299eb2cdee68bc39aac9c",
+      "desc": "lifestyle: urzadzenie na blacie, szuflada z kurczakiem"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 7,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png (plik Konrada, plotno v2)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ],
+  "rejected": {},
+  "note": "Wszystkie 6 zdjec galerii ME NA229/00 zgodne wzrokowo (czarny korpus, 1 szuflada bez okienka, panel dotykowy z ikonami, napis RapidAir Technology); brak duplikatow sha1/sha256; zadnych grafik sklepu."
+}
