@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T13:57:21.701467Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/parownice/sc-3-easyfix-plus-15136610.html",
+  "sourcePages": [
+    "https://www.karcher.com/pl/home-garden/parownice/sc-3-easyfix-plus-15136610.html"
+  ],
+  "slug": "karcher-sc-3-easyfix-plus-1-513-661-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "subtype": "packshot",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136610/mainproduct/7c33e741-1d1f-447c-88e0-0a5bc12d0eff/d0.jpg",
+      "opis": "parownica SC 3 EasyFix Plus z kompletem akcesoriow na bialym tle",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 444563,
+      "sha256": "6d93dbb54b3d9ca6dbf34b7d6a883b75c684f7f4883d18342ff63024ffaea2f0"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "subtype": "detail",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136610/detail/c4de7b69-0094-4fea-909b-f0da6e688ca4/d0.jpg",
+      "opis": "korpus parownicy przenoszony za uchwyt",
+      "width": 1600,
+      "height": 1327,
+      "bytes": 161693,
+      "sha256": "4111604015664421c1bed1ffc77155488319608d9efb9e1bda4caf78a7bc8d56"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136610/application/86084/d0.jpg",
+      "opis": "mycie podlogi w lazience dysza EasyFix",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 338287,
+      "sha256": "b9fe3fb919e1bcadf1d27dc085374da3f798a1ed1f231592ef252c2126215800"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136610/application/196672/d0.jpg",
+      "opis": "czyszczenie baterii przy umywalce dysza punktowa",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 289715,
+      "sha256": "1018d55a9e656dbd75170580e3550b1082d3973a733049ac69f4e2fa260a88d7"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136610/application/202151/d0.jpg",
+      "opis": "czyszczenie odplywu zlewu para",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 406690,
+      "sha256": "c024fec3154af9a0f74b0cbbdb8a0f20549650e9beb600eafa46180e04f8ebc8"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15136610/application/58166/d0.jpg",
+      "opis": "czyszczenie wanny szczotka okragla",
+      "width": 1600,
+      "height": 2400,
+      "bytes": 442116,
+      "sha256": "c4623fb354e16feb0321637b9f5dcb224b1e579f5ba5429c20696b8d6356560f"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "subtype": "logo",
+      "order": 7,
+      "sourceUrl": "repo: produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "opis": "logo Karcher na bialym plotnie",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ]
+}
