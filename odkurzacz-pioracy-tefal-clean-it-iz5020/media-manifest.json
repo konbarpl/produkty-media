@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:08:13.232955Z",
+  "sourcePage": "https://www.tefal.pl/odkurzacz-pioracy-tefal-clean-it (SKU 1830009515, Nr ref. IZ5020); odrzucone: digital-rwt_in5020_clean-it_print (plik Rowenta IN5020 — bramka tozsamosci)",
+  "slug": "odkurzacz-pioracy-tefal-clean-it-iz5020",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tfl_iz5020_clean-it_h1_1__1.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 103950,
+      "sha256": "74122c3d9e14938743c175fbf015e87d3e8830b653030c4cc8010ce8182ed4b0"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tfl_iz5020_clean-it_h2_1__1.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 101725,
+      "sha256": "3c00ecc9c2dcfc4886d778fd823d8f7dbbe788c0a18bce31cd488dc07bbe274e"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tefal_iz5020f0_1830009515_pwc1_pl_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 512634,
+      "sha256": "36867dfe402214b1577f829554b3b5d27fe8e2e3038b7a6c4c14e9fa4b8bfffa"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tefal_iz5020f0_1830009515_pwc3_pl_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 331001,
+      "sha256": "2ae4b8c7d3c2cf1773195dc93f00b6b0738af200754e1c07aa8b7385ae2c1bdf"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tefal_iz5020f0_1830009515_pwc2_pl_1__1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 177038,
+      "sha256": "3d7166752860b055db56d1800d508d4c91bf7f59404adf77e728b0cb2fbdc58e"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tefal_iz5020f0_1830009515_pwc5_pl_1__1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 162347,
+      "sha256": "5ae8d0905968a2a149b431311f5401a166ba14eee99b7217ac687f03a4137b89"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tefal_iz5020f0_1830009515_pwc4_pl_1__1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 255940,
+      "sha256": "411c3e685c7911cea50d08fb7cebcaf74696737611ce29e1c1bf20c16bf2297b"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "C:\\Users\\konra\\Documents\\claude code\\dropshipping\\materiały\\logo\\tefal-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ]
+}
