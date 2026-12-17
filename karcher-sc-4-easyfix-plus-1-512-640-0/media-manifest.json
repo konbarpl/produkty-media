@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:20:04.212484Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/parownice/sc-4-easyfix-plus-15126400.html",
+  "sourcePages": [
+    "https://www.karcher.com/pl/home-garden/parownice/sc-4-easyfix-plus-15126400.html"
+  ],
+  "slug": "karcher-sc-4-easyfix-plus-1-512-640-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "subtype": "packshot",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126400/mainproduct/6b9f6b3a-c8ff-4428-b8ca-4b44a9364235/d0.jpg",
+      "opis": "parownica SC 4 EasyFix Plus z kompletem akcesoriow na bialym tle",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 402509,
+      "sha256": "dd671e86b75b243b843a2d87a8de38366158ad80f2ea688ead6c4561d8ac23b3"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "subtype": "detail",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126400/detail/a5b1fa5f-52f5-4859-9d3d-1c1f3a71038b/d0.jpg",
+      "opis": "korpus parownicy przenoszony za uchwyt",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 148416,
+      "sha256": "9deb103a18fa6941a7692361322003e6ea1586cc96c416a296f1f49e17a57d3f"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "subtype": "detail",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126400/detail/3b8cd723-0948-4d27-be85-069a99e1eae0/d0.jpg",
+      "opis": "rury i dysza podlogowa przechowywane na korpusie",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 181278,
+      "sha256": "3a5028f6a59ef2d01852f52ba66f23522d1dafde832ada38e9023aafae7caee8"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "subtype": "detail",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126400/detail/85164/d0.jpg",
+      "opis": "wyjmowanie zbiornika na wode",
+      "width": 1600,
+      "height": 2274,
+      "bytes": 291225,
+      "sha256": "376e04e28f5e03df84254ac70e3bf348ef49497124f95820cc98921f7051db9a"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "subtype": "detail",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126400/detail/192d6cf9-7a25-4735-bde8-6246f6e318c8/d0.jpg",
+      "opis": "wlacznik i kontrolki na korpusie",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 177998,
+      "sha256": "cd05f69c058ab723fbe2fc86062c95c15ac0cb0e8b5ecafd91b7ececb1148311"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126400/application/af377292-5b75-4c27-91d1-c87b05c37fa8/d0.jpg",
+      "opis": "mycie podlogi w kuchni dysza EasyFix",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 363172,
+      "sha256": "aa295fe002755ebb0c11e614a84448c8020ecda5647d1e51fb919e368380d0f5"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126400/application/216987/d0.jpg",
+      "opis": "czyszczenie plyty grzewczej dysza reczna z powloczka",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 467372,
+      "sha256": "78c2484e288b5cc642580b96a5c7db3de26bc79d69e8f9fef94fc8d0dff365d6"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126400/application/58166/d0.jpg",
+      "opis": "czyszczenie umywalki szczotka okragla",
+      "width": 1600,
+      "height": 2400,
+      "bytes": 442116,
+      "sha256": "c4623fb354e16feb0321637b9f5dcb224b1e579f5ba5429c20696b8d6356560f"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "subtype": "application",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126400/application/215416/d0.jpg",
+      "opis": "czyszczenie baterii dysza punktowa ze szczotka",
+      "width": 1600,
+      "height": 2398,
+      "bytes": 1001667,
+      "sha256": "bf5ab5703ed35353965736da2d06eb95ed17b28327a07b05bca54231fa68e638"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "repo: produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "opis": "logo Karcher na bialym plotnie",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ]
+}
