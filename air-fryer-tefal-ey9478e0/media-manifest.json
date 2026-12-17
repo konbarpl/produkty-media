@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:36:57.814771Z",
+  "sourcePage": "https://www.tefal.pl/frytkownica-beztluszczowa-tefal-dual-air-fryer-ey9478e0-xxl-podczerwien-11l (karta TRESC tefal.pl, SKU 1510003214, Nr ref. EY9478E0)",
+  "slug": "air-fryer-tefal-ey9478e0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/1/5/1510003214.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 62733,
+      "sha256": "3332233eb0fdf6b3f20bfbb5fa323f6e6903f7d6fdbdfb002f6885ef33df480f",
+      "desc": "packshot na bialym tle (plik 1510003214 = SKU EY9478E0): czarny korpus, 2 wysuniete szuflady z kurczakiem i warzywami, plakietka 11 L"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9478e0_ever_fry_dual_xxl_pwcd_cs-cz_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 72513,
+      "sha256": "085cd278a49af5f22d516d605ee2e9f0e28583685e5a13c30f7ba24838260413",
+      "desc": "packshot front z wymiarami 33 cm / 36 cm / 45,7 cm (plik tfl_ey9478e0_..._pwcd)"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9478e0_ever_fry_dual_xxl_pwc_programs_pl-pl_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 375781,
+      "sha256": "70621c9aac365468c7093c8960e862930f16fba284f3e5dc12033708f44f3aa1",
+      "desc": "grafika 6 automatycznych programow + tryb manualny (kolaz potraw)"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9478e0_ever_fry_dual_xxl_pwc_sync_pl-pl_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 173618,
+      "sha256": "1f0c6dbe63405086d453d19d4652436975ac56728c0036f605a8d6799b1aa470",
+      "desc": "widok z gory: szuflady 6,5 L i 4,5 L, 2 potrawy 2 ustawienia gotowe jednoczesnie (SYNC)"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9478e0_ever_fry_dual_xxl_pwc_largest_pl-pl_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 155825,
+      "sha256": "ddd07d8c87c9fcb49a4fd9c8af9c6567120a56edfc554b053ee12bbc1f5d7732",
+      "desc": "front na blacie: najwieksza frytkownica Dual Tefal, laczna pojemnosc 11 L w dwoch komorach"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9478e0_ever_fry_dual_xxl_pwc_genius_pl-pl_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 194137,
+      "sha256": "4f5e05360bc3017749db1ac709400c09b9854d4e86b313ea3eeb160fa1349575",
+      "desc": "szuflady w zmywarce (system Genius)"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9478e0_ever_fry_dual_xxl_pwc_infraheat_pl-pl_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 183497,
+      "sha256": "923f44bffda62cc43ea451aae26551b50d27b8dade0698f4244475a27ca84727",
+      "desc": "potrawa w czerwonej poswiacie: technologia Infra Heat"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "dropshipping/materiały/logo/tefal-logo-plotno-v2.png (plik Konrada, plotno v2)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ],
+  "rejected": {
+    "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey947_dual-easy-fry-xxl-infraheat_h2_3_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200": "plik tfl_ey947_dual-easy-fry-xxl-infraheat_h2 — nazwa wskazuje rodzine EY947, nie kod EY9478E0; poza tym ten sam kadr co 01 bez plakietki (zbedny)",
+    "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9478-ey9488_dual-easy-fry-xxl-infraheat_h1bis_1_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200": "plik tfl_ey9478-ey9488_... — nazwa wskazuje takze INNY kod (EY9488); lekcja (b): odrzucone mimo zgodnego wygladu",
+    "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey947_ever_fry_xxl_dual_pxp_desktop_banner_pl-pl_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200": "plik tfl_ey947_ever_fry_xxl_dual_pxp_desktop_banner — baner strony (pasek z bialymi polami), rodzina EY947, nie zdjecie produktu tego kodu"
+  },
+  "note": "7 z 10 zdjec galerii tefal.pl: wszystkie z kodem EY9478E0 w nazwie pliku albo z SKU 1510003214; wzrokowo czarny korpus, 2 szuflady z okienkami, panel dotykowy, okragly znak INFRA HEAT. Brak duplikatow sha256; zadnych grafik sklepu, cen ani gwarancji."
+}
