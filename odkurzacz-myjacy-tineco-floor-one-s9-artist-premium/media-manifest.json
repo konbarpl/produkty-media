@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:45:57.143703+00:00",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/sprzatanie/odkurzacze-pionowe/odkurzacz-tineco-floor-one-s9-artist-premium",
+  "slug": "odkurzacz-myjacy-tineco-floor-one-s9-artist-premium",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "logo-tineco-plotno.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-zestaw.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 85824,
+      "sha256": "1543e079540e7c347baeb1d763869952b47f45c7cc6b1be33e714ef8e25b99ea"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 76610,
+      "sha256": "6070513720d074d7d3f7860ef3818270d01a5a916f7e4059f935c4f353808076"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 44628,
+      "sha256": "d4d78529be9a61088c43444ed965629182b35da3ae3b8d0a2801543a39077e2d"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 77253,
+      "sha256": "d38c6469829b7b68452f8813d8ef01e7302500453c91c2c9ad5dc1dca70d162d"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 46952,
+      "sha256": "e47d904d7adcfb4a79543e0d526af40dd8d4e9e23a48ce6a2843cd5dc2fac0c8"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-5.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 42680,
+      "sha256": "6779b08f358b10e1d91b434a682261b2ba65945239494640ad595558e42ca26f"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-6.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 48517,
+      "sha256": "9c24e3ead5a7af963d7d8e6612917e3a67c9acae95b2da0eaecec1cd9e98df21"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-lfestyle-1.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 147786,
+      "sha256": "b70f76a1edf93b082f1d71c054aa1800a06ddfb0ddf5d41d78acaa8f7ffabbc1"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-lfestyle-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 138301,
+      "sha256": "97acf4337ff67438738400fd35af289b287d226e3a22fa783901485f610e8213"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-lfestyle-7.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 297356,
+      "sha256": "58df60a27cf4ea065180253d06ee0b4f83c512d80d50c3085b2e6eb42f903461"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-lfestyle-8.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 175465,
+      "sha256": "c7c6f0e9adea402e917d67df64ee41fa71347d136f17740af6067a8b44f1a1ad"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "lifestyle",
+      "order": 12,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/75/7575010/Odkurzacz-TINECO-Floor-One-S9-Artist-Premium-lfestyle-11.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 216455,
+      "sha256": "d6c0a548561b9a9d03663f79412e1abbb31549336f9c460d54eacba3678f14e6"
+    },
+    {
+      "file": "logo-tineco-plotno.png",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "local: dropshipping/materiały/logo/TINECO LOGO.jpg (logo_plotno.py --napraw)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 25663,
+      "sha256": "4f3131dbface27dd76d32c9e411db4bb53fe11a3898af48db0e2ad5f79503dc0",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0,
+  "note": "Galeria z karty Media Expert (brak polskiej karty producenta: pl.tineco.com = strona zawieszona 17.12.2026). Odrzucone z galerii ME: raw 01 (prawie duplikat zestawu ze smartfonem), 10/13/14 (zielony pierścień LED - tożsamość wariantu niepotwierdzona), 12 (kolaż), 17 (urządzenie zbyt małe), 18/20 (limit galerii)."
+}
