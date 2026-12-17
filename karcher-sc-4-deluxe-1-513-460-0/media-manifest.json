@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T13:56:52.734Z",
+  "sourcePage": "https://www.karcher.com/de/de/home-and-garden/produkte/sc-4-deluxe-p15134600",
+  "slug": "karcher-sc-4-deluxe-1-513-460-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134600/mainproduct/216559/d0.jpg",
+      "width": 1600,
+      "bytes": 356041,
+      "sha256": "2db8e889c215e9d7177bd10591840ad85cb0c7a85fedd4b59d97bc9a21c73239",
+      "opis": "packshot: parownica z kompletem akcesoriow na bialym tle"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134600/detail/200204/d0.jpg",
+      "width": 1600,
+      "bytes": 247749,
+      "sha256": "a22c8f74fe2e76948a9d942a8ae0f678c12038655cae8a76d0800ec0ae00250d",
+      "opis": "korpus z wezem, uchwyt do przenoszenia"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134600/detail/200208/d0.jpg",
+      "width": 1600,
+      "bytes": 189642,
+      "sha256": "8ad3fa3fa51e60af8832a5c4f965a8586b719904ebc3169d8b74ecaa7b9f5768",
+      "opis": "wyjmowany zbiornik na wode"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134600/detail/200209/d0.jpg",
+      "width": 1600,
+      "bytes": 239344,
+      "sha256": "853e1b51209a0c51f2f27dee90f2e1655753eb6c2e89493847682071fb64345b",
+      "opis": "schowek na rury przedluzajace"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134600/detail/200276/d0.jpg",
+      "width": 1600,
+      "bytes": 470392,
+      "sha256": "66cadb2e2730d527ce3d6bd0b2a5afa6ffb8b5626cd6027db2fdc9286402e055",
+      "opis": "detal: pokretlo i podswietlana tasma LED"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134600/application/202144/d0.jpg",
+      "width": 1600,
+      "bytes": 353985,
+      "sha256": "d0101246f4326bdb059ec5d05a6a62d368c613067db0fa1f9cb95cb8ab3af0e8",
+      "opis": "aplikacja: czyszczenie baterii kuchennej"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134600/application/202150/d0.jpg",
+      "width": 1600,
+      "bytes": 420398,
+      "sha256": "356130b47c1b3e89cefcf29e11d32cfe01d7fe6008e5f3f9f97e4ad47f41d347",
+      "opis": "aplikacja: czyszczenie plyty kuchennej"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134600/application/202668/d0.jpg",
+      "width": 1600,
+      "bytes": 522955,
+      "sha256": "8a68dcba0ec02a6385d4067000e9e6ea18eeb9807ac967c7025051b6c7f25018",
+      "opis": "aplikacja: mycie podlogi dysza EasyFix"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134600/application/202684/d0.jpg",
+      "width": 1600,
+      "bytes": 1119574,
+      "sha256": "0303f38885d75a8bfe88e598e4d9c8a8f98a224bfcd4083160827cae2c4be550",
+      "opis": "urzadzenie w pozycji postojowej"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134600/application/210597/d0.jpg",
+      "width": 1600,
+      "bytes": 464506,
+      "sha256": "b2348bd9c020f1c74ca14cac66de8c2891769a889dab1b8317e4706a1298efa1",
+      "opis": "aplikacja: czyszczenie szyby piekarnika"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "repo: karcher-ad-2-1-629-711-0/logo-karcher.jpg (plotno 1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ],
+  "dropped": 0,
+  "sourcePages": [
+    "https://www.karcher.com/de/de/home-and-garden/produkte/sc-4-deluxe-p15134600",
+    "https://www.karcher.com/pl/discontinued_products/sc-4-deluxe-15134600.html"
+  ],
+  "identityNote": "Zdjecia spod /mam/15134600/ (numer katalogowy 1.513-460.0); obejrzane na kontaktowce 17.12.2026 - bialy korpus z podswietlana tasma LED i wyjmowanym zbiornikiem = SC 4 Deluxe."
+}
