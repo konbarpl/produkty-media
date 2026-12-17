@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:12:51.983Z",
+  "sourcePage": "https://www.tefal.pl/generator-pary-tefal-pro-express-vision-180-g-min-8-3-bar-led",
+  "slug": "tefal-gv9810",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tf_gv9810_e_purple_white_1_.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "width": 1200,
+      "bytes": 67245,
+      "sha256": "fc8100ca1adde7a932a04201d1895a0ff298e5d9765ab0efe11400ac96c5e185"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/7/1/71B29645-16E0-4E7B-8B2170B82BD0EEB8_optimized_2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "bytes": 79619,
+      "sha256": "d32911011e1e5739fb5dd3e692e6113a1f28cd4e18ce26cbd613eb8b74df88f7"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tf_gv9810_xploded_purple_white.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "width": 1200,
+      "bytes": 56709,
+      "sha256": "fcfd74a3f396e1e9c1fd45918406949a09ffbc690c5835aba8466038c6a88600"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/1/8/1830008264.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "bytes": 122864,
+      "sha256": "32533888c9c8d7f301c1ef32b43ac3dea2269a8d5bd57a0522c8c00c8896c6a6"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/g/v/gv9810e0_storytelling_pl_3_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "bytes": 157592,
+      "sha256": "4e23a10defa8fc155ea34f86539ff4910a113458d730c320d1f0a571852d485b"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/g/v/gv9810e0_storytelling_pl_2_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "bytes": 211038,
+      "sha256": "6bcc954d349a7ad902b2976a96417594a82d2152f6236893ca10afc677b75f69"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/g/v/gv9810e0_storytelling_pl_4_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "bytes": 203957,
+      "sha256": "23c60f88481e999b8faa4da36f2715a690a75f52925a02c607560c9329fa814d"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/g/v/gv9810e0_storytelling_pl_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "bytes": 209883,
+      "sha256": "0505d72b5a72b89a49aab2161e8a66b6b88dfd3e2e9a19ff467ee35a8efe11cb"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/g/v/gv9810e0_storytelling_pl.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "bytes": 200708,
+      "sha256": "272e941e2504093778616d9572d59d844309a9f9a26fb38ae8f50c6a4154aeb4"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "kopia z dropshipping/materiały/logo/tefal-logo-plotno-v2.png (plotno 1200x300, logo_plotno.py OK 4.0:1, znak 30%)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66"
+    }
+  ],
+  "dropped": 0
+}
