@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:47:13.065601Z",
+  "sourcePage": "https://www.sharkninja.pl/ninja-wyciskarka-wolnoobrotowa-z-filtrem-czarna-jc151eu/JC151EU.html (karta producenta; galeria Cloudinary JC151EU-MASTER-515558-large-pl-PL, kolor Ciemnoszary; wariant JC151EUBLBRN granatowy pominiety)",
+  "slug": "wyciskarka-wolnoobrotowa-ninja-jc151eu",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/JC151EU/JC151EU_gallery_pl-PL_02.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 44834,
+      "sha256": "b030bdee75a6ace8dabff15cddb732f42e7a23a6810988bec52acb406cc76bd6",
+      "desc": "packshot producenta na bialym tle (JC151EU_gallery_pl-PL_02): komplet zestawu rozlozony - podstawa z silnikiem, podajnik, tamper, slimak, 2 filtry miazszu (czarny i pomaranczowy), dzbanek na sok, pojemnik na miazsz"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/SharkNinja-EU/JC151EU_01.png",
+      "width": 2070,
+      "height": 2070,
+      "bytes": 327878,
+      "sha256": "757bc2a51da71137eb81a475c3d1870ae21bfff0af4997110d04780c617b8cc1",
+      "desc": "packshot producenta (JC151EU_01, PNG splaszczone na biel): zlozona wyciskarka ciemnoszara z dzbankiem i pojemnikiem na miazsz"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/JC151EU/JC151EU_gallery_pl-PL_03.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 142891,
+      "sha256": "2db1c19943a39a263e6bae14ec1f913ff8e6cb2876da50cd8a2e53d11b5e4ac2",
+      "desc": "grafika PL 'NINJA COLD PRESS JUICER' - wyciskarka w kuchni z owocami i warzywami"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/JC151EU/JC151EU_gallery_pl-PL_04.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 145715,
+      "sha256": "ca4c6dd7427aa74b30a6716afcff436cfd9daf925fc4934214fc0e2e7fec0288",
+      "desc": "grafika PL 'PELNA KONTROLA ILOSCI MIAZSZU' - dwa filtry miazszu i soki"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/JC151EU/JC151EU_gallery_pl-PL_05.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 165957,
+      "sha256": "3e96148d77902bc8038cf51969038426d99b583624f56c3d0187b9e28de38003",
+      "desc": "grafika PL 'NIEPRZERWANE WYCISKANIE SOKU' - tamper"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/JC151EU/JC151EU_gallery_pl-PL_06.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 173166,
+      "sha256": "a3527589f2e0c3a3b72b0b03ad37ce25b900e575f0d23df78dfcc5cefb741977",
+      "desc": "grafika PL 'WYDAJNY SLIMAK' - wkladanie owocow do podajnika"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/JC151EU/JC151EU_gallery_pl-PL_07.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 156305,
+      "sha256": "ddb40470890f2b1998629811da71f23fbab6b817f7355b3f966a753b8790f017",
+      "desc": "grafika PL 'SOKI BOGATE W SKLADNIKI ODZYWCZE'"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/JC151EU/JC151EU_gallery_pl-PL_08.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 208531,
+      "sha256": "b63095e3ee34dfe7eeb096612853a6bda26c7ea444b5fc4a289f0d5882262a5f",
+      "desc": "grafika PL 'LATWA W UZYCIU' - montaz"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/JC151EU/JC151EU_gallery_pl-PL_09.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 279856,
+      "sha256": "1186fe89113a692494173675ec8943c39e2cadbadf7f32841e5846b24ef389dd",
+      "desc": "grafika PL 'LATWE CZYSZCZENIE' - czesci w zmywarce"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/JC151EU/JC151EU_gallery_pl-PL_10.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 161020,
+      "sha256": "04f17dfa7c3698881fc6502ea30080a505af6df5ddbc7b5706b5a195b25b8e15",
+      "desc": "grafika PL 'NATURALNE, SWIEZE SOKI'"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "dropshipping/produkty listy/produkty-media/air-fryer-ninja-dz300eu/logo-ninja-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "desc": "logo Ninja na plotnie 4:1 (koniec galerii)",
+      "inkRatio": 0.298
+    }
+  ]
+}
