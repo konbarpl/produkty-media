@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:44:36.888673+00:00",
+  "sourcePage": "https://www.tefal.pl/generator-pary-tefal-express-power-125-g-min-6-5-bar-cichy",
+  "slug": "tefal-sv8130",
+  "kod": "SV8130 (Nr ref. SV8130E0, SKU tefal.pl 1830008619)",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tfl_sv8130e0_a.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "note": "packshot 3/4 na bialym tle: stacja + zelazko, napis Express Power, zbiornik 1,8 L (zdjecie glowne karty); komplet zestawu = sam generator wg karty",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 136117,
+      "sha256": "eb4500b2c22e764e402f6152247fd022706c5e5525a336c205612f2b0d8adff4"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_sv8130e0_b.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "note": "stopa od spodu (napis DURILIUM) na bialym tle",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 101933,
+      "sha256": "554b791293b44d296a5b25b7351d159c6bffbec7bde90ea3b4b1a3c3be515634"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/.renditions/wysiwyg/GABI_WORKSHOP/Linen_Care/Large-TFL_SV8130E0_PWCD.jpg",
+      "note": "wymiary stacji 32 x 19,5 x 26,5 cm (grafika SV8130E0 PWCD z opisu karty)",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 81697,
+      "sha256": "713bb1d358e02e1a1d3cc9ac3fd1546dbb2789c75928135b2bf11c5f1b86859c"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_sv8130e0_g1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "note": "prasowanie koszuli na desce, para",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 249597,
+      "sha256": "645b9f9ebb52968a6196cf856c586e66c0e7f10c530bec0d1b130a342ea1d7f6"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_sv8130e0_k.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "note": "zelazko z gory na pogniecionej tkaninie",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 473876,
+      "sha256": "b80866a6eecd7ba103622cacd32c11c504923b93697642f5f930e71fa2e9c9af"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_sv8130e0_l2_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "note": "panel stacji i wyjmowana szufladka na kamien",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 227217,
+      "sha256": "b2caba337e89e9a13a346ee72d0d3ac34950fc2068d72758ebce6e4ff5c3f6a4"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_sv8130e0_s1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "note": "prasowanie w pionie ubran na wieszaku",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 199019,
+      "sha256": "02e5c9e71a3f76e12d902c5be2413d3ff44033979d4cbf165c7f65f62a40b426"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_sv8130e0_v1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "note": "wyjmowany zbiornik na wode 1,8 L",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 182136,
+      "sha256": "11a3e4e098a13efce10b42bd8f73cf8bad4594439b42a396c9818960536a2b1f"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "kopia z dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "note": "logo Tefal na plotnie (koniec galerii)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ],
+  "dropped": 0
+}
