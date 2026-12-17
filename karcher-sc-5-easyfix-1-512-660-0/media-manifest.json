@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/parownice/sc-5-easyfix-15126600.html",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126600/mainproduct/56742d7b-c10c-4feb-ae72-1f47e46e684e/d0.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 371531,
+      "sha256": "c5ffb3f9f2f5fae74955b1f9578816dce1d7a29433b3035b993d24e4df904779"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126600/detail/1306e348-063c-4a29-889a-f56665bf9fbd/d0.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 254018,
+      "sha256": "983c9d74b9d5593ccf436713db9fb23415fbd5d80e06999f63a8f6527fdbd8e1"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126600/detail/aa13e353-fca3-43a4-8a0f-53cd85512823/d0.jpg",
+      "width": 1600,
+      "height": 1168,
+      "bytes": 282253,
+      "sha256": "401eb142373ecc7aac248c1a4dedffefe175489f92ee860c2a76fd6d1d892643"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126600/application/215752/d0.jpg",
+      "width": 1600,
+      "height": 1068,
+      "bytes": 548734,
+      "sha256": "f77129fecb0884df3b7b29afe52047a45a43c55e60fc730eb75b9495285424f7"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126600/application/215759/d0.jpg",
+      "width": 1600,
+      "height": 2394,
+      "bytes": 1108438,
+      "sha256": "7e846f178114e0736a610a726bf3aa0a30ee746eff3c901588887e28ae521fae"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126600/application/215763/d0.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 358324,
+      "sha256": "5e375795c33431e5aef96441fc05712f012f85f8f1e31dd83c19282c6912770d"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126600/application/215755/d0.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 378851,
+      "sha256": "3fa15b565b2925a65338e7d19e926e2b1c73336d4545d5d22a20b2011903071e"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126600/application/215416/d0.jpg",
+      "width": 1600,
+      "height": 2398,
+      "bytes": 1001667,
+      "sha256": "bf5ab5703ed35353965736da2d06eb95ed17b28327a07b05bca54231fa68e638"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126600/application/217142/d0.jpg",
+      "width": 1600,
+      "height": 2405,
+      "bytes": 969109,
+      "sha256": "4f185acc762bc7494d15bac36d0e928dbe591c25012155723b970b2c59b58c43"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15126600/application/217146/d0.jpg",
+      "width": 1600,
+      "height": 1066,
+      "bytes": 650148,
+      "sha256": "a218d53d6a826d5c221f799b16bd071ed3496d46edd906274626e96a3023e51a"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "kopia logo z karcher-ad-2-1-629-711-0/logo-karcher.jpg (plotno OK 16.12)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ]
+}
