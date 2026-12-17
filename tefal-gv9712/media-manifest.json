@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:35:48.671507+00:00",
+  "sourcePage": "https://www.tefal.pl/generator-pary-tefal-pro-express-ultimate-ii-160-g-min-7-7-bar-auto",
+  "slug": "tefal-gv9712",
+  "kod": "GV9712",
+  "ean": "",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tf_gv9712e0_1830008512_a.png",
+      "note": "packshot 3/4 na bialym tle: generator GV9712 (stacja + zelazko + przewod), granat + biel, napis Pro Express Ultimate; komplet zestawu = urzadzenie",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 144248,
+      "sha256": "db4b7d11f12b0c3e4d0b91f1d050d883dce99f83b5f8effe0b1389b9b2ab748f"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/t/f/tfl_gv9712e0_1830008512_pwc1_pl_1_.png",
+      "note": "grafika producenta: ULTRAWYDAJNA MOC PARY - zelazko z wyrzutem pary",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 223706,
+      "sha256": "d9ce70809dc9a0030e14512ca4403ead1d058b5c3ec8d4cc9f6ea088905fc99f"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/t/f/tfl_gv9712e0_1830008512_pwc2_pl_1_.png",
+      "note": "grafika producenta: DO WSZYSTKICH RODZAJOW TKANIN - prasowanie tkanin",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 251464,
+      "sha256": "e7eca9bee72e1e40b37133c078f420d84dcbb69e8ab4e77663c86eb468cdfa0e"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/t/f/tfl_gv9712e0_1830008512_pwc3_pl_1_.png",
+      "note": "grafika producenta: DLUZSZA ZYWOTNOSC GENERATORA - wyjmowanie Calc Collector",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 206514,
+      "sha256": "6a52da780b6ddd0e086493d932bea506dfaa1e8187c969771953b0c3bfdc0948"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/t/f/tfl_gv9712e0_1830008512_pwc4_pl_1_.png",
+      "note": "grafika producenta: KOMFORT PRASOWANIA - prasowanie w pionie na wieszaku",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 321118,
+      "sha256": "0b15798892e5b6f84d04231129b446bdb754f2f5011a07d8fb1e92b47d5debde"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/t/f/tfl_gv9712e0_1830008512_pwc5_pl_1_.png",
+      "note": "grafika producenta: LATWE I BEZPIECZNE PRZENOSZENIE - blokada zelazka na stacji",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 252183,
+      "sha256": "6f44f73b4eb650b5301eb0e1b2c3e6afefd340034b331c876e72ae4212e249d7"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 7,
+      "sourceUrl": "dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "note": "logo Tefal na plotnie 4:1, biale tlo, czerwony znak",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ]
+}
