@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/EP1200_00.assets",
+  "slug": "philips-ep1200-00",
+  "kod": "EP1200/00",
+  "ean": "5906063237511",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "lifestyle-01.jpg",
+    "lifestyle-02.jpg",
+    "lifestyle-03.jpg",
+    "lifestyle-04.jpg",
+    "lifestyle-05.jpg",
+    "lifestyle-06.jpg",
+    "lifestyle-07.jpg",
+    "logo-philips.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_7318eff3_3519_4e12_a70af7e5aaa6d27f?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips Standard Product Photo Philips Series 1200 Fully automatic espresso machines EP1200/00 — packshot 3/4 RTP EP1200_00 (biale tlo, czarny)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 171871,
+      "sha256": "32b9eb5dc84efdcb43e61b45d7045224430df50691989d8492cc056522eddd1f"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_3235e301_b768_43f8_96b17ba3869a186b?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips Front Product Photo Philips Series 1200 Fully automatic espresso machines EP1200/00 — front _FP EP1200_00",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 157987,
+      "sha256": "70f09aaa8968063d40f373a41c9251c5e01429749391cad1bf9032d0f294efe9"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_7e1f74e6_b85e_4a44_a303acc68fa686ad?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips Alternative Product Photograph Philips Series 1200 Fully automatic espresso machines EP1200/00 — 3/4 z prawej A3P EP1200_00",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 165695,
+      "sha256": "7c806573c86e393ce7fbcf7ab49244add5f4137806f2480c11f37cae59d29eef"
+    },
+    {
+      "file": "lifestyle-01.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_02497e5a_a2de_445c_9b6c7d1cb6d55110?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips Product in Use Photo Philips Series 1200 Fully automatic espresso machines EP1200/00 — EP1200_00 w kuchni (U1P)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 154824,
+      "sha256": "43d98279564aae96e7906c0cd06ab712cb3eeca2ac460722cbb7815d53f194c2"
+    },
+    {
+      "file": "lifestyle-02.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_7cb4aa39_c9fe_41b7_80c7d32e20628076?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips Product in Use Photo Philips Series 1200 Fully automatic espresso machines EP1200/00 — EP1200_00 parzenie 2 kaw (U2P)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 130599,
+      "sha256": "a2bb15efbd13ea04dbc2e6e90cabc283915f57a6add0b6fc9ba376b0077d9ab5"
+    },
+    {
+      "file": "lifestyle-03.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_5e337a0d_18cb_47b7_ad1e1df8e24cc779?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips Emotional Benefit Photo Philips Series 1200 Fully automatic espresso machines EP1200/00 — emocjonalne A6P EP1200_00 (mezczyzna z kawa)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 157377,
+      "sha256": "f3f814fe93c7a3342e7ab8690a1028f076605fae75b31d22e5d9a629d66303c3"
+    },
+    {
+      "file": "lifestyle-04.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_1194d635_4d72_4a73_b9e6be849a9b9831?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips Feature Image CO-FA-PHILIPS 2016 - Removable brew group — wyjmowany blok zaparzajacy",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 125856,
+      "sha256": "098204ac5b286cb45c1cc756a78548efd6744cc632240676c78913e9e724280c"
+    },
+    {
+      "file": "lifestyle-05.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_344dd3af_0895_46a9_a174fe51d51b615a?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips Feature Image CO-ESPRESSO_12-step grinder adjustment — ziarna w pojemniku mlynka",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 448958,
+      "sha256": "e87c7d0363379a0ca9bda78e1361cabf35bc2945106ae4565bd3aa650113cf5a"
+    },
+    {
+      "file": "lifestyle-06.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_085879c0_5bad_43d9_8ba341305095562f?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips Feature Image CO-FA-PHILIPS 2016 - AquaClean filter — zbiornik wody z filtrem AquaClean",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 147226,
+      "sha256": "0d283fef11b282d449f2f114cd0bb30a1e095f8f77fb5e1a4f2947c2f334cb0b"
+    },
+    {
+      "file": "lifestyle-07.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f9f6d2ef_68e3_444a_b722727d0b778bdf?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips None — odkamienianie Calc/Clean",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 106046,
+      "sha256": "27c33558092279bf908af0dc17614ec2c0715e8ea5b89ab8e0d5054e181f513e"
+    },
+    {
+      "file": "logo-philips.png",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ]
+}
