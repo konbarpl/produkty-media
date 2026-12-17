@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:42:42.371206Z",
+  "sourcePage": "https://www.sharkninja.pl/shark-hydrovac-odkurzacz-bezprzewodowy-z-mopem-2-w-1-wd210eu/WD210EU.html",
+  "slug": "odkurzacz-myjacy-shark-hydrovac-wd210eu",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "logo-shark-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_auto/SharkNinja-EU/WD210EU_01.jpg",
+      "width": 2070,
+      "height": 2070,
+      "bytes": 41846,
+      "sha256": "4ca46770c976b83c50943da470d30989e60bf38901737cb2952e8dad28eac899"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_auto/storefront/products-PL/WD210EU/WD210EU_gallery_pl-PL_02.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 118998,
+      "sha256": "47b05747ded4652e976a50ea9997353dfbdb65387caa1b81fb06700e83ea56c3"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_auto/storefront/products-PL/WD210EU/WD210EU_gallery_pl-PL_03.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 99925,
+      "sha256": "ad03699c1992dee2aacd00dbda6b17c62b822668faad1f3be9c7c41116e789fb"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_auto/storefront/products-PL/WD210EU/WD210EU_gallery_pl-PL_04.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 108863,
+      "sha256": "6b28ed5119cdc4c9fb41f91e6bf0ccebc4021c34dea32b86d476c8025f048437"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_auto/storefront/products-PL/WD210EU/WD210EU_gallery_pl-PL_05.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 93421,
+      "sha256": "ec13ec589a64cd8ce72d64db8a4402c23fb5456a7856d648789ad00ad69467b2"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_auto/storefront/products-PL/WD210EU/WD210EU_gallery_pl-PL_06.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 161306,
+      "sha256": "617dadf276b7d06623eb9e4ee53d8432b018704c0297d71104bc88c33189a850"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_auto/storefront/products-PL/WD210EU/WD210EU_gallery_pl-PL_07.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 351458,
+      "sha256": "f1a4bc0e98c4b01987bbf8fbac441fdec1b980931e69133c3ca7bf9b8b9ae598"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_auto/storefront/products-PL/WD210EU/WD210EU_gallery_pl-PL_08.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 391813,
+      "sha256": "d92663a7c4a1c6045615986468fbf6056b23f1b673730830223d281e7948caf4"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_auto/storefront/products-PL/WD210EU/WD210EU_gallery_pl-PL_09.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 325516,
+      "sha256": "80899b52a77292856d8c711c874767bf1bb85d37998d1b61ed0650238ea42a5e"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_auto/storefront/products-PL/WD210EU/WD210EU_gallery_pl-PL_10.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 264034,
+      "sha256": "b9411babdf268e901544075d9e1f5cbef9dd63eace5cf0314284cc764200724f"
+    },
+    {
+      "file": "logo-shark-plotno-v2.png",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "dropshipping/materiały/logo/Shark_Logo.jpg (logo_plotno.py --napraw)",
+      "bytes": 36731,
+      "sha256": "e43295b694fbaf7b5b86582aaf68ad7dd20f5964cada95e71bb62a4852ed5d0b",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.297
+    }
+  ],
+  "note": "ETAP 1 G132 17.12.2026: zdjecia z oficjalnej karty sharkninja.pl WD210EU (folder Cloudinary storefront/products-PL/WD210EU + SharkNinja-EU/WD210EU_01 packshot). SharkNinja-EU/WD210EU_02 = duplikat pikselowy gallery_pl-PL_09 -> pominiety. Pozycja 01 w Cloudinary 404 (brak). Logo: plotno 1200x300 ze Shark_Logo.jpg."
+}
