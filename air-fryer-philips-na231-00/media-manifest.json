@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:23:20.547097Z",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/NA231_00.assets (PRX API, CTN NA231/00)",
+  "slug": "air-fryer-philips-na231-00",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_c9cb4219_e285_4e9e_82a807b0d8d89f2a?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 132908,
+      "sha256": "306ea377aa41a81d10161196d14f10e8b60c26f35cedf4a712e5fad8a3b45641",
+      "type": "RTP",
+      "desc": "RFT_NA231_1x1_SRGB"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_bd204f34_8146_443d_9cfaf91801e4d9bc?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 165332,
+      "sha256": "2bbde0f1e05ff98dae355a5765ad6f33059ded9a230b7109e2c495c8212b697d",
+      "type": "A3P",
+      "desc": "APS_NA231_1x1_SRGB"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_4e70669f_89c6_4fd2_bddbe008073d4036?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 158437,
+      "sha256": "ca9ea4bf2e7caa0202e6550c703de138ead31287c55e0a1251f0c149984e9adf",
+      "type": "A4P",
+      "desc": "A1_NA231_1x1_SRGB"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_dc79c75b_1655_4604_9d50edc2210dd4a8?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 107781,
+      "sha256": "672f67139de05e42d1dfd17f1b0e2f267a945889d87aa45e1dd7496c88f5a736",
+      "type": "A2P",
+      "desc": "F_NA231_1x1_SRGB"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_08693836_c999_4cd3_80f41ce8972f6c52?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 174778,
+      "sha256": "dc2eee7ae5e294e5883a6af3427506fce987ecbbb45a6ba02caf744f46802d46",
+      "type": "MI1",
+      "desc": "MIP_NA231_1x1_SRGB"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_85ef8cd9_99c7_44e8_a6c7847552034e9f?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 137792,
+      "sha256": "c02f26a2b5cfa04385fa505ad18a0755e0287647526af4ca3a2f74b0b7d91463",
+      "type": "A1P",
+      "desc": "TEC__NA231_1x1_SRGB"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_98313a36_e818_44a4_98280aec07d74767?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 147828,
+      "sha256": "9d22a5952e6fee716f8effdc659473b9d82d39807b8adb0394d35a48a2a207c2",
+      "type": "FIL",
+      "desc": "F4_NA231_16x9_icon_SRGB"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_7d830c7a_ac0e_4c7d_9522bf90bc2f9782?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 328626,
+      "sha256": "7624be2fba7bb176ceca4102c671b0885d3e4aa50c42646a3b136176bda81ad1",
+      "type": "FIL",
+      "desc": "F6_NA231_13in1_Icon_16x9_SRGB"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_70c8e688_594f_44bb_a23e4864682ae0f2?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 150792,
+      "sha256": "918c1525c3563a77e482dbd356ce54a025ca79d6bfcf9c658c3d619b94363567",
+      "type": "FIL",
+      "desc": "HomeID_AppScreens_all_logos_16-9_non_connected.tif"
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png (plik projektu, wzorzec logo Philips plotno v2)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ],
+  "rejected": {
+    "IMS": "ten sam URL co RTP (vrs_c9cb4219...) - duplikat, nie pobierany",
+    "BRP": "logo PRX - logo z dropshipping/materialy/logo zamiast",
+    "7": "FIL F3 -90% frytki - zdjecie ogolne bez urzadzenia",
+    "9": "FIL F1_NA230 - nazwa pliku wskazuje INNY model NA230 (na zdjeciu ciemny uchwyt) - bramka tozsamosci",
+    "12": "FIL F9_NA2xx kran/zmywarka - zdjecie ogolne bez urzadzenia, kod serii nieokreslony",
+    "13": "FIL F5_NA230 6.2L - nazwa pliku wskazuje INNY model NA230 - bramka tozsamosci",
+    "14": "FIL F8 kula ziemska - zdjecie ogolne bez urzadzenia",
+    "15": "FIL F1 NA110 - nazwa pliku wskazuje INNY model NA110 - bramka tozsamosci"
+  }
+}
