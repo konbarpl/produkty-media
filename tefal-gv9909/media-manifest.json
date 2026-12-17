@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:13:47.475035+00:00",
+  "sourcePage": "https://www.tefal.pl/generator-pary-tefal-pro-express-vision-max-zloty",
+  "slug": "tefal-gv9909",
+  "kod": "GV9909 (nr ref. GV9909, SKU 1830009920)",
+  "ean": "",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "opis-06.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tfl_gv9909e0_pro-express-vision-max_h1.png",
+      "note": "packshot 3/4 na bialym tle, stacja + zelazko czarno-zlote, logo Tefal (zdjecie glowne karty tefal.pl GV9909, isMain); komplet zestawu = sam generator wg karty",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 130814,
+      "sha256": "cab28a46c7e53c834e0a240e20e717f02b74deddf7d986d04728122a2bc312e7"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gv9909e0_pro-express-vision-max_h2.jpg",
+      "note": "stopa Durilium od spodu, zloto-czarna, napis DURILIUM (plik gv9909e0_h2)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 105619,
+      "sha256": "2a615f937b8da6bd206ff12ca6c9f695d1df4ca72d94bf8ee942abdc0eb17baf"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/.renditions/wysiwyg/GABI_WORKSHOP/Linen_Care/Large-TFL_GV9909_1830009920_PWCD_pl-PL.jpg",
+      "note": "wymiary stacji 29,6 x 24,5 x 41,5 cm (plik GV9909 PWCD z opisu karty)",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 72360,
+      "sha256": "dc3a6c5383166b4b99c1755ed672f7e501900932aa060f5741c04dbe14e8d90e"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "description",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gv9909_1830009920_pwc1_pl-pl.jpg",
+      "note": "infografika WYJATKOWA MOC PARY: pompa 9 barow, 210 g/min, 820 g/min (plik GV9909 pwc1)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 189376,
+      "sha256": "a0d09946f587c0873539889ac47bcc2658f1bea794e72320ed60542b00ac6087"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "description",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gv9921e0_1830009772_pwc2_pl-pl.jpg",
+      "note": "infografika oswietlenie LED o 50% mocniejsze (plik GV9921E0 pwc2 z galerii karty GV9909; ten sam korpus czarno-zloty)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 224001,
+      "sha256": "f8d34d3b46b8d22573158af4f69209c372ec8f7351bcb3fe57197829e70b4001"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "description",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gv9921e0_1830009772_pwc3_pl-pl.jpg",
+      "note": "infografika pionowe prasowanie para, zelazko ponizej 1 kg (plik GV9921E0 pwc3 z galerii karty GV9909)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 216365,
+      "sha256": "29ffc81f459a2be0bd24d6f43269536995d9e3d1de4144375a0edac79dc19dd3"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "description",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gv9921e0_1830009772_pwc4_pl-pl.jpg",
+      "note": "infografika panel na raczce Smart/Vertical/Max/Normal/Eco + Mode (plik GV9921E0 pwc4 z galerii karty GV9909)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 168323,
+      "sha256": "3e582fa018027232d76e962de80d6af41175b58132e5931fd23cbac63a03acea"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "description",
+      "order": 8,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gv9921e0_1830009772_pwc5_pl-pl.jpg",
+      "note": "infografika Smart Steam, 0 ryzyka przypalenia (plik GV9921E0 pwc5 z galerii karty GV9909)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 249917,
+      "sha256": "d2faf640b6276b0fecb12c5b3437e96f46374fc400153d0027ae321e6812559e"
+    },
+    {
+      "file": "opis-06.jpg",
+      "kind": "description",
+      "order": 9,
+      "sourceUrl": "https://www.tefal.pl/media/.renditions/wysiwyg/GABI_WORKSHOP/Linen_Care/Large-TFL_GV9909E0_PRO-EXPRESS-VISION-MAX_SMART-ASSISTANCE.jpg",
+      "note": "lifestyle prasowanie koszuli, stacja czarno-zlota (plik GV9909E0 SMART-ASSISTANCE z opisu karty)",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 153837,
+      "sha256": "6822f5d9e448d2b8baa8e3e52becc87554b150eba798cc3e646c5e9c745d9c9b"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "note": "logo Tefal na plotnie (koniec galerii)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ]
+}
