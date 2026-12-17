@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/EP5541_50.assets",
+  "slug": "philips-ep5541-50",
+  "kod": "EP5541/50",
+  "ean": "5906063223347",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "lifestyle-01.jpg",
+    "lifestyle-02.jpg",
+    "lifestyle-03.jpg",
+    "lifestyle-04.jpg",
+    "lifestyle-05.jpg",
+    "logo-philips.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_9ef9a297_0354_4aed_b62899e847c213f6?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips CO_2023_EP5541_50_RFT_FullFrame_Core — packshot 3/4 RTP EP5541_50 (biale tlo, czarny)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 105730,
+      "sha256": "234d1fa2d84f685d83a48525113d49d4ad313d17de1944d937bf359752b3b9a0"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_7dc3de8c_08a8_4f07_afcf4b4f84005a7e?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips CO_2023_EP5541_50__F_FullFrame_Core — front A1P EP5541_50",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 86680,
+      "sha256": "82c969afd52162fafb8aa55460edace53603c3ce582b4b51e3cbe133f734d3e1"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_550fa855_e575_4285_b0b4c74a43579812?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips CO_2023_EP5541_50_APS_FullFrame_Core — 3/4 z lewej APS EP5541_50",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 105707,
+      "sha256": "a37ab66264ff16959d4ccd4961120bf7bcf9e201b1e92009391de01ff3bab1b4"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_a93bb5ea_cd90_4de2_8bb273bd1922f6ae?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips CO_2023_EP5541_50_A1_FullFrame_Core — front A1 EP5541_50 bez napoju",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 83621,
+      "sha256": "eb0cc951313784bebca9bc0915e00b1b00c8936a8c261ea4f1393a4a8733431c"
+    },
+    {
+      "file": "lifestyle-01.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_61fed332_fe0d_4606_9ef78c2385de45d8?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips CO_2023_EP5500LG_FIM_20_DeliciousDrinks_1x1_Core — EP5500LG 20 napojow (same napoje)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 137259,
+      "sha256": "675e17f8c365998e8a243e943d4d3ae6b4be8813809cecb4410f248a5112d670"
+    },
+    {
+      "file": "lifestyle-02.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_7e3f478a_0f9a_4de2_baa3d862263f7842?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips CO_2023_EP5500LG_FIM_ExtraShot_Function_16x9_Core — EP5500LG funkcja Extra Shot (lifestyle)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 131272,
+      "sha256": "00564db92c99d15db47c715c2f39886b1f63119258b41ae9c6bb7ec5cd20c6dd"
+    },
+    {
+      "file": "lifestyle-03.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_41be3924_6f99_4009_a92604a56ca8bba5?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips CO_2023 _Ceramic Grinder_16x9_Core.jpg — ceramiczny mlynek (ujecie mechanizmu)",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 106508,
+      "sha256": "531618e5ab17ce466bdc3ed63567c6350355a9fb2830b44d669b91b84eed86d6"
+    },
+    {
+      "file": "lifestyle-04.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_113aeef4_68ce_4d14_a79c46c2d6bf3595?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips CO_23_LG3300_LatteGo_easy_to_clean_fullframe.tif — LatteGo mycie pod kranem",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 159945,
+      "sha256": "9fbc6af2c0ec58549aa38dfae3deddd69d1a448c1c67e8b8b8e8df3bf5d5478f"
+    },
+    {
+      "file": "lifestyle-05.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_cc9dcf56_9887_4c54_8e1db5cb9bfb6430?wid=1500&hei=1500&fmt=jpeg&qlt=92",
+      "note": "PRX Philips CO_23_LG3300_Aquaclean_horizontal_16x9.tif — zbiornik wody z filtrem AquaClean",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 95671,
+      "sha256": "e899e140d88a57e58f8ca11ff48ece8e9d556f70c1b98bf9775d46371d497aa3"
+    },
+    {
+      "file": "logo-philips.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ]
+}
