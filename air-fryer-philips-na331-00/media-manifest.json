@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:22:53.715716Z",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/NA331_00.assets (PRX API, CTN NA331/00)",
+  "slug": "air-fryer-philips-na331-00",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-philips-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f6b0b5c7_83a3_4c8c_8f3c1dbbcf318530?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 139827,
+      "sha256": "c0e638f6db5e6888138291e86253c3696364d31a14dc8875287f96cfd873c74b",
+      "type": "RTP",
+      "desc": "Standardowe zdjęcie produktu"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_6dc37e51_4df0_46d2_abe8e01b6f0079b7?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 160969,
+      "sha256": "fa6ce54a05535d5ca049909fcfba0948524f49243c1facab320bd5720967fce9",
+      "type": "FIL",
+      "desc": ""
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_ede30153_a6e8_41c4_92ca6e877ae35748?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 149569,
+      "sha256": "c9e0a0d25579ed7d09de96596808f8ce5b976fd5e8954930a56ac7c6fed02dae",
+      "type": "FIL",
+      "desc": ""
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f1e92620_4cf3_4f79_be8ab31a93b4dc9a?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 139760,
+      "sha256": "d8cb5594fdfe0c5ec17d362208882f54c43e5e93416f7ca86a35842ce56998e3",
+      "type": "FIL",
+      "desc": ""
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_b0ce9548_5ee9_4e70_8c87a56dbb8f31e7?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 136786,
+      "sha256": "7bed14f20ac33012abbf293a31ccb1a2183fc8bb547c9e5c496075d344c5aae4",
+      "type": "FIL",
+      "desc": ""
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_a20289f9_c060_4d3c_8f49f23e5e43b162?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 298560,
+      "sha256": "11f1268cf618c43c8b9766c725fe5b6b902fa5cdbe04da0599f336cc26dec806",
+      "type": "FIL",
+      "desc": ""
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_f63c9207_f94a_488e_a406297489529754?wid=1200&hei=1200&fmt=jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 150792,
+      "sha256": "918c1525c3563a77e482dbd356ce54a025ca79d6bfcf9c658c3d619b94363567",
+      "type": "FIL",
+      "desc": ""
+    },
+    {
+      "file": "logo-philips-plotno-v2.png",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png (plik logo marki Konrada, plotno v2)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "inkRatio": 0.3
+    }
+  ],
+  "rejected": {
+    "4": "IMS - ten sam URL zasobu co RTP (k01) i pikselowy duplikat",
+    "2": "U1P - ten sam kadr co FIL k07 (okienko) bez ikony - duplikat wizualny",
+    "3": "U2P - ten sam kadr co FIL k11 (6.2L) bez ikony - duplikat wizualny",
+    "5": "BRP logo PRX (logo z pliku philips-logo-plotno-v2.png zamiast)",
+    "12": "FIL plik KA_2024_NA321_00_F2_digital_UI - nazwa pliku wskazuje INNY model NA321/00 - odrzucone bramka tozsamosci",
+    "13": "FIL kula ziemska (oszczednosc energii) - zdjecie ogolne bez urzadzenia",
+    "14": "FIL zmywarka - zdjecie ogolne bez urzadzenia",
+    "15": "FIL krojenie piersi kurczaka - zdjecie ogolne bez urzadzenia"
+  }
+}
