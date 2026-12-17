@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:06:47.768Z",
+  "sourcePage": "https://www.sharkninja.pl/ninja-creami-scoop-swirl-maszynka-do-lodow-tradycyjnych-i-wloskich-13-w-1-srebrna-nc701eu/NC701EU.html (karta producenta; galeria Cloudinary https://assets.sharkninja.com/image/list/NC701EU-MASTER-a7a9ab-large-pl-PL.json)",
+  "slug": "maszynka-do-lodow-ninja-creami-nc701eu",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "produkt-13.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/SharkNinja-EU/NC701EU_01.png",
+      "width": 2070,
+      "height": 2070,
+      "bytes": 365126,
+      "sha256": "4ad076f3577ce1590c9224df11f964a1bb7cdc1a463fb4accba932c761408555",
+      "desc": "packshot producenta na bialym tle (SharkNinja-EU/NC701EU_01, PNG splaszczone na biel): srebrno-szara podstawa z silnikiem, pojemnik w misie, dozownik, 2 pojemniki z pokrywkami obok"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_02.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 229960,
+      "sha256": "24803537708f318c6922574fc996f54c703c5d9623d14c5fd7513f32fe66851f",
+      "desc": "grafika producenta: panel sterowania, 6 programow CREAMi na klasyczne lody"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_03.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 296403,
+      "sha256": "b1cf52de9ed3a95eaf68ebcc2f74c59cd6b89039810c7eadc865559852ed4793",
+      "desc": "grafika producenta: 6 programow do lodow kreconych (Soft Serve)"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_13.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 259971,
+      "sha256": "f58cb96c7bc6e2aae9cc8b593984237fb168527f40af48953729548bb790c8d9",
+      "desc": "grafika producenta: technologia Soft Serve Creamify, uchwyt do lodow wloskich"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_08.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 235109,
+      "sha256": "e115e1f4edda0938f29e0c5550e581f14ca5acbd8c4e89f7f015b9c10ed56e23",
+      "desc": "lifestyle producenta: nakladanie lodow kreconych z dozownika urzadzenia"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_04.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 238065,
+      "sha256": "4cb58068b1619c4e52f012ef19dbe28df4793d936d455d62264531b9340042ec",
+      "desc": "lifestyle producenta: urzadzenie i lody w galkach lub krecone"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_06.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 455106,
+      "sha256": "7675e5accab814c4130a0515a822eb0c0d13c7b6638e00396b8d939a5ce8275a",
+      "desc": "grafika producenta: funkcja Mix-Ins (dodatki)"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_07.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 166435,
+      "sha256": "3e98338eba97b7e9a9c1a441181c8d9ceb2a20d09b3d2f6a8378ff2d2009be97",
+      "desc": "grafika producenta: program CreamiFit, lody proteinowe"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_10.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 268280,
+      "sha256": "0026006d41180e93ab143bf0c96a3f53340296d7d9a0b48a42e87174588d67dc",
+      "desc": "grafika producenta: latwe czyszczenie, czesci w zmywarce"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_12.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 255681,
+      "sha256": "65508dfdc6de57cb774ce564ccc014fe87bcdb1d2c99e4ca168431b54f2da7c9",
+      "desc": "lifestyle producenta: urzadzenie na blacie, przygotowanie mrozonych przysmakow"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_09.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 403084,
+      "sha256": "38f05ee284c43424c321c6b8524e4f161426e0b36a33c30cdf01eebe055fb947",
+      "desc": "grafika producenta: desery z dowolnych skladnikow (bez produktu)"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_05.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 363036,
+      "sha256": "ec14e6c5bc5dcb81fd073a5c57e66fa40318ffbcb910942dd161fea278892dbe",
+      "desc": "lifestyle producenta: mrozone przysmaki dla kazdego (bez produktu)"
+    },
+    {
+      "file": "produkt-13.jpg",
+      "kind": "product",
+      "order": 13,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_11.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 361654,
+      "sha256": "291d83a6472a22c290a8f95d08a700d98257bb7e9b83658c540c1f4a9d96baef",
+      "desc": "lifestyle producenta: lodziarnia w kuchni (bez produktu)"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "kopia produkty-media/air-fryer-ninja-dz300eu/logo-ninja-plotno.jpg (z dropshipping/materiały/logo/ninja logo.jpg -> logo_plotno.py --napraw 1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "inkRatio": 0.298
+    }
+  ],
+  "rejected": {},
+  "note": "Wszystkie 13 zdjec galerii producenta z tagu NC701EU-MASTER-a7a9ab (srebrny) maja w nazwie kod NC701EU (SharkNinja-EU/NC701EU_01, storefront/products-PL/NC701EU/NC701EU_gallery_pl-PL_02..13); wzrokowo srebrno-szary korpus — brak zdjec wariantow STGD/BR/PU/GN2 ani NC702EU. Brak duplikatow pikselowych; brak grafik sklepu (ceny, promocje). Zdjecia bez produktu (09, 05, 11) na koncu przed logo."
+}
