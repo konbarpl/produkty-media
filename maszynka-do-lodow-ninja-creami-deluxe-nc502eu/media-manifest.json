@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:05:13.857683Z",
+  "sourcePage": "https://www.sharkninja.pl/ninja-creami-deluxe-maszynka-do-lodow-10-w-1-srebrna-nc502eu/NC502EU.html (karta producenta; galeria Cloudinary https://res.cloudinary.com/sharkninja-sfcc-prod/image/list/NC502EU-MASTER-99a6b0-large-pl-PL.json)",
+  "slug": "maszynka-do-lodow-ninja-creami-deluxe-nc502eu",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/SharkNinja-EU/NC502EU_01.png",
+      "width": 2070,
+      "height": 2070,
+      "bytes": 318970,
+      "sha256": "4a3eae863b3b748f6027c7481f4bab49e088da42f563e53f701bed21409dc04c",
+      "desc": "packshot producenta na bialym tle (NC502EU_01, PNG splaszczone na biel): srebrna podstawa z silnikiem, misa zewnetrzna z pojemnikiem, obok 2 pojemniki z pokrywami"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/NC502EU/NC502EU_gallery_pl-PL_02.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 149230,
+      "sha256": "92530374731261ed9ed07fddbc727b628e381701174481a64e17c05724488b28",
+      "desc": "grafika producenta PL 'POZNAJ NINJA CREAMI DELUXE' - urzadzenie z deserami i napojami"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/NC502EU/NC502EU_gallery_pl-PL_03.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 94483,
+      "sha256": "a93b5cf54bdc890dd749cdfbb8d34eced67d84516520489c07cad6ac3700d8f3",
+      "desc": "grafika producenta PL 'LODY DO NABIERANIA' - urzadzenie w kuchni"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/NC502EU/NC502EU_gallery_pl-PL_04.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 109202,
+      "sha256": "7a619f7bc541f52bbaa87e850403e5c0175723488b2aac3bc501e3820cdb782d",
+      "desc": "grafika producenta PL '10 PROGRAMOW ONE-TOUCH' - zblizenie panelu sterowania"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/NC502EU/NC502EU_gallery_pl-PL_05.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 94941,
+      "sha256": "7ccc3785e56f7acdefdf1eb29023ab9fe20d7e2b3e84e8212c170047e826a91a",
+      "desc": "grafika producenta PL 'OSZCZEDNOSC MIEJSCA' - urzadzenie na blacie"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/NC502EU/NC502EU_gallery_pl-PL_06.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 84856,
+      "sha256": "f216f3babeed70d772cf8852164340080139cdc50341c7b3b28a8d59016ebe56",
+      "desc": "zdjecie aranzacyjne producenta: urzadzenie na blacie kuchennym"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/NC502EU/NC502EU_gallery_pl-PL_07.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 106666,
+      "sha256": "fa3bca4529f99b3b9598c63f9929b8857dc7648c155caffbc57df3f53a84d788",
+      "desc": "zdjecie aranzacyjne producenta: kobieta z mrozonym napojem obok urzadzenia"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://res.cloudinary.com/sharkninja-sfcc-prod/image/upload/storefront/products-PL/NC502EU/NC502EU_gallery_pl-PL_08.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 84687,
+      "sha256": "b3cf307c8a155863f2acbc13f8086e386f0cf23b0e3e31b2780ba550b812f3d0",
+      "desc": "zdjecie aranzacyjne producenta: urzadzenie z pojemnikiem lodow"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "dropshipping/produkty listy/produkty-media/air-fryer-ninja-dz300eu/logo-ninja-plotno.jpg (kopia logo marki)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "desc": "logo Ninja na plotnie (koniec galerii)",
+      "inkRatio": 0.298
+    }
+  ]
+}
