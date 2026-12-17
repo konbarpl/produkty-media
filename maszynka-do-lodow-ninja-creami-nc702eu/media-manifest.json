@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:05:08.288637Z",
+  "sourcePage": "https://www.sharkninja.pl/ninja-creami-scoop-swirl-maszynka-do-lodow-13-w-1-niebieska-nc702eu/NC702EU.html (karta producenta; galeria Cloudinary https://sharkninja-sfcc-prod-res.cloudinary.com/any/list/NC702EU-large-pl-PL.json)",
+  "slug": "maszynka-do-lodow-ninja-creami-nc702eu",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/SharkNinja-EU/NC702EU_01.png",
+      "width": 2070,
+      "height": 2070,
+      "bytes": 378955,
+      "sha256": "44ef48239a14838d6d906ebd8d3037317881447fb047451a1d504f7980929613",
+      "desc": "packshot producenta (NC702EU_01, PNG splaszczone na biel): niebieska maszynka z dozownikiem Soft Serve, 2 pojemniki, narzedzie do mieszania dodatkow"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/storefront/products-PL/NC702EU/NC702EU_gallery_pl-PL_02.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 213485,
+      "sha256": "0fe9651bed98c19ec46e700a7b397cc0e5c88618478cf7b33a1a25c6c12aca6a",
+      "desc": "infografika PL 'OTO NINJA CREAMI SCOOP & SWIRL' - urzadzenie w kuchni, narzedzie do mieszania dodatkow w zestawie"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/storefront/products-PL/NC702EU/NC702EU_gallery_pl-PL_03.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 159284,
+      "sha256": "3193a6560652f4f91be0b396d5d19c54ca555298e70bda25808dedeb81919455",
+      "desc": "infografika PL 'LODY W GALKACH LUB KRECONE'"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/storefront/products-PL/NC702EU/NC702EU_gallery_pl-PL_04.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 126684,
+      "sha256": "13e56a5d145c7242456016301858cfdb74170b35adac80d77877750008c9b3f7",
+      "desc": "infografika PL 'PROGRAM CREAMIFIT' - lody proteinowe"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/storefront/products-PL/NC702EU/NC702EU_gallery_pl-PL_05.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 288401,
+      "sha256": "d3cad2d7b6004e00108b6538aa3125d46212af998097d22bf35c991e65193f6e",
+      "desc": "infografika PL 'TWORZ TO, NA CO MASZ OCHOTE' - mozaika deserow"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/storefront/products-PL/NC702EU/NC702EU_gallery_pl-PL_06.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 259738,
+      "sha256": "087fc9d8f8b8988368b6ba66e6d140ab2224192c8286ea1da2cee735a182ef64",
+      "desc": "lifestyle PL 'MROZONE PRZYSMAKI DLA KAZDEGO'"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/storefront/products-PL/NC702EU/NC702EU_gallery_pl-PL_07.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 155919,
+      "sha256": "29395c20e43f90549d352325c8232d1b517709be1cfab63f136101ee0bf89c9f",
+      "desc": "infografika PL 'PRZYGOTOWANIE MROZONYCH PRZYSMAKOW W DOMU'"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/storefront/products-PL/NC702EU/NC702EU_gallery_pl-PL_08.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 164152,
+      "sha256": "413d8801f88c23ee474b39d37f8bca90f625d2126284fd7da7d2c6652fb7457e",
+      "desc": "infografika PL 'TECHNOLOGIA 2 W 1 CREAMIFY' - uchwyt Soft Serve"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://sharkninja-sfcc-prod-res.cloudinary.com/image/upload/storefront/products-PL/NC702EU/NC702EU_gallery_pl-PL_09.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 165507,
+      "sha256": "2116d5cbe44f1a42d13781b3ec0c66e2c6d17f42582db7f5cfacb73abebe4c18",
+      "desc": "infografika PL 'NIESKONCZONE MOZLIWOSCI MIESZANIA DODATKOW' - narzedzie do dodatkow"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "produkty-media/air-fryer-ninja-dz300eu/logo-ninja-plotno.jpg (plotno 1200x300 z dropshipping/materiały/logo/ninja logo.jpg, logo_plotno.py --napraw; w materiały/logo brak pliku logo-ninja-plotno.jpg)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "inkRatio": 0.298
+    }
+  ],
+  "rejected": [],
+  "note": "Wszystkie 9 zdjec z galerii karty NC702EU (niebieska) - tozsamosc i kolor zgodne. Logo na koncu galerii (ETAP 1 SZKIELET)."
+}
