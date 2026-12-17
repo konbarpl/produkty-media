@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:07:28.768651+00:00",
+  "sourcePage": "https://www.tefal.pl/bezprzewodowy-odkurzacz-myjacy-tefal-x-clean-2",
+  "slug": "odkurzacz-myjacy-tefal-x-clean-2-gf2251",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tfl_gf2251_x-clean2_h1.png",
+      "note": "packshot GF2251 z kompletem zestawu (stacja, wałek, filtry, szczotka); PNG z przezroczystością złożony na białe tło",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 122206,
+      "sha256": "6b042c0c10f05fad5b3628af522b449f71f4d78e5fab46295ae3273cc5edee8d"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gf2251_x-clean2_h2.jpg",
+      "note": "packshot GF2251 front",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 31730,
+      "sha256": "8309cb981d48d4f261947cc7420fab6fb8309706f98f92c18c658d5421918360"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/.renditions/wysiwyg/GABI_WORKSHOP/X-Cleany/Large-TFL_GF2251F3_X-CLEAN-2_Video-Carousel_PL.jpg",
+      "note": "wymiary 115 x 21 x 28 cm",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 24486,
+      "sha256": "a610d0988fb26d05daa113ce758dda38b2a78d56b32fe464384547e608a2d11e"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gf2251f3_x-clean-2_video-carousel_pl_5_.jpg",
+      "note": "sprzątanie 2w1, tryby ECO i MAX",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 191096,
+      "sha256": "803b5173b16e9701abc97753ccbcf726d85de3cbe1617fe0ff35ebf0fa26f334"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gf2251f3_x-clean-2_video-carousel_pl_4_.jpg",
+      "note": "odczuwalna waga 1,1 kg, samobieżny wałek",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 162322,
+      "sha256": "b7b47e6d80bb5322b4457d3259b4498d5d726a152057affc2b6838aea692cd35"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gf2251f3_x-clean-2_video-carousel_pl_1_.jpg",
+      "note": "sprzątanie do krawędzi",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 95670,
+      "sha256": "d4f1babdf856ee2a1d4b689d1f47e9392fc94003274aed3dcf14bbeed4917d77"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gf2251f3_x-clean-2_video-carousel_pl_3_.jpg",
+      "note": "samoczyszczenie 90 s na stacji",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 96009,
+      "sha256": "690dbce88c23890a92c264eae864983e3df0da22f719dd6846784d968da3f8af"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gf2251f3_x-clean-2_video-carousel_pl_2_.jpg",
+      "note": "sprzątanie bez przerw (grafika: 35 min w trybie eko — rozjazd z danymi technicznymi 30 min)",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 165033,
+      "sha256": "7bc2226ef2c984e35edf9af1dee8c8824a34e7b44d389218685d3c158e0a2709"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "kopia: dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.297
+    }
+  ],
+  "dropped": 1,
+  "sourceNote": "Zdjecia z oficjalnej karty tefal.pl X-Clean 2 (Nr ref. GF2251, SKU 2211401417, kolor Czarny); kazdy plik ma GF2251/GF2251F3 w nazwie. produkt-01 = packshot z kompletem zestawu na bialym tle. ODRZUCONE: TFL_GF2251_X-CLEAN2_SLIDER-MOBILE1.png (600x450, za mala, temat powielony). Pominiete obce produkty z karty (GF1022 X-Wash, GF5846, GF7116, akcesoria ZR335/ZR340). Logo marki na koncu galerii."
+}
