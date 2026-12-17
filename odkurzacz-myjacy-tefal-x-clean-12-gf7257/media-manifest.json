@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:08:10.638092+00:00",
+  "sourcePage": "https://www.tefal.pl/bezprzewodowy-odkurzacz-myjacy-tefal-x-clean-12-bialy",
+  "slug": "odkurzacz-myjacy-tefal-x-clean-12-gf7257",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tfl_gf7257e0_x-clean-12_h1.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 47453,
+      "sha256": "ebc028d6d8fe18a649f56a75655faac5e8cbff9251fd248bc3ea2d7fda508092"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gf7257f1_x-clean-12_effortless-cleaning_pwc3.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 160284,
+      "sha256": "bfcc2d9df36071337618fd6fbbc4043a389d648b7ea8f8bfe7d3f532602a4733"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gf7257f1_x-clean-12_deep-maintenance_pwc4.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 174721,
+      "sha256": "6eaa176b7dcfc7d46a2ef907b3fed95fd4c01ddc86ec359473ed1a23a48e6582"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gf7257f1_x-clean-12_anti-tangle_pwc2.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 218753,
+      "sha256": "94ee3c22800cce9a3349c54ee64812331251378c140cee6f190005fb106f3b24"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_gf7257f1_x-clean-12_smart-guidance_pwc1.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 126801,
+      "sha256": "91689cf917ac0d4c682cf92825a8332ec9a18ba6440fa65642fc93b13f121e9c"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-no-brand_gf72-gz72_x-clean-12_lifestyle-dog-kitchen2_1.1.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 149650,
+      "sha256": "27ece2ad1a5844ffaee2f90d8108f3e5ca89cb7ff30bb09383fdcdeacb17609a"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/.renditions/wysiwyg/GABI_WORKSHOP/X-Cleany/Large-TFL_GF7257F1_X-CLEAN-12_PWCD.jpg",
+      "width": 1000,
+      "height": 1000,
+      "bytes": 120208,
+      "sha256": "6df5fc2a5f339212dfc046e147ed60f87187a23a1db24ac12b96be95857d767c"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.297
+    }
+  ],
+  "note": "Bramka tozsamosci: wszystkie zdjecia produktowe z karty tefal.pl GF7257 (pliki tfl_gf7257f1/e0 x-clean-12; produkt-06 = lifestyle gf72-gz72_x-clean-12, wizualnie bialy X-Clean 12). Odrzucono TFL_GF7257F1_X-CLEAN12_Hotspot.png (panorama 1464x600 z drobnym tekstem). produkt-01 = packshot z kompletem zestawu (baza, filtr, plyn, szczoteczka)."
+}
