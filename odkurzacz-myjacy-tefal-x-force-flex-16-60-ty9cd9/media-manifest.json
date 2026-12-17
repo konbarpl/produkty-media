@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:08:12.411780+00:00",
+  "sourcePage": "https://www.tefal.pl/odkurzacz-bezprzewodowy-tefal-x-force-flex-16-60",
+  "slug": "odkurzacz-myjacy-tefal-x-force-flex-16-60-ty9cd9",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tfl_ty9cd9_x-force-flex-16.60_h1_3_.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 138266,
+      "sha256": "e8943d25c648441054da649885a409b7248dbb3bad02ca01291f94099a23674a"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/d/i/digital-tfl_ty9cd9_x-force-flex-16.60_h2.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 62905,
+      "sha256": "510c74a28c74b2574132fc878153686e7f3eb47ceaeda6f3a9aad680cc2223e7"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ty9cd9e0_x-force-flex-16.60_extreme-vacuuming_pwc1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 233533,
+      "sha256": "b526f6de08f2fa21493b317418b7d7b1cccfb1e70f1a4ce1b0ed5144bf1c24b8"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ty9cd9e0_x-force-flex-16.60_best-in-class-brush_pwc2.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 359683,
+      "sha256": "9584aa9b241d7d6874cbcdd6a5f5d5c4f6e730cffdaec8aa5c1ba87764f274fd"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ty9cd9e0_x-force-flex-16.60_intelligent-cleaning_pwc5.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 323578,
+      "sha256": "574c4c4889c1fa1535214211ffcd2af7b28e1e9c681b326a470073d9456d3083"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ty9cd9e0_x-force-flex-16.60_ultra-long-cleaning_pwc3.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 173889,
+      "sha256": "74568229b1ac55e56b15d463ef463c282d3f8ee3e52731f7374a3ddb53280608"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ty9cd9e0_x-force-flex-16.60_comfortable-deep-cleaning_pwc4.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 241818,
+      "sha256": "35370094e72bc9504c0f5e689e8747b08fceb5b87c5cd6e42ae72a9ffe6e187b"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://www.tefal.pl/media/wysiwyg/Large-X-FORCE_FLEX_16.60_LIFESTYLE_PICTURES_3_.jpg",
+      "width": 1575,
+      "height": 1051,
+      "bytes": 414676,
+      "sha256": "12ed232ea13b9885662404dce0ac53dddd1d127d2586df3dfcf05f30e0629ece"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "kopia: dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.297
+    }
+  ],
+  "dropped": 1,
+  "sourceNote": "Zdjecia z oficjalnej karty tefal.pl X-Force Flex 16.60 (Nr ref. TY9CD9, SKU 2211401422, EAN karty 3221616163515 - nie uzyty). produkt-01 = packshot TY9CD9 na bialym tle z kompletem (stacja dokujaca, glowica Aerospin Aqua z 2 padami, turboszczotka do siersci, ssawki, filtr). produkt-02..07: grafiki galerii tej karty z kodem ty9cd9/ty9cd9e0 w nazwie pliku; produkt-08: lifestyle X-FORCE_FLEX_16.60 z opisu karty. ODRZUCONE: Hotspot/XForce_1660.png (grafika punktow interaktywnych, przezroczyste tlo, tresc dubluje produkt-01). Logo marki na koncu galerii."
+}
