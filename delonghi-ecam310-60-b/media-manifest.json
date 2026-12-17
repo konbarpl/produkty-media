@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:11:52.420926Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/ekspresy-i-kawa/ekspresy-cisnieniowe/ekspres-delonghi-magnifica-evo-next-ecam310-60-b-czarny",
+  "slug": "delonghi-ecam310-60-b",
+  "uwaga": "ETAP 1 (17.12.2026, GRUPA 134): 13 z 14 zdjec galerii karty Media Expert (gallery_1500_1500), wszystkie z kodem ECAM310.60.B-Czarny w nazwie pliku, sprawdzone wzrokiem (czarny Magnifica Evo Next z karafka LatteCrema Hot). Odrzucone: lifestyle-10 zrodla (same filizanki na blacie, bez urzadzenia). Packshot na bialym tle = produkt-01. Logo marki na koncu.",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "lifestyle-01.jpg",
+    "lifestyle-02.jpg",
+    "lifestyle-03.jpg",
+    "lifestyle-04.jpg",
+    "lifestyle-05.jpg",
+    "lifestyle-06.jpg",
+    "lifestyle-07.jpg",
+    "lifestyle-08.jpg",
+    "lifestyle-09.jpg",
+    "lifestyle-10.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-5.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-5.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 156290,
+      "sha256": "d0657577d61d55a637eea674e070126375c22d3d84f58c1641c9a19f32847d63"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-skos.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-skos.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 166102,
+      "sha256": "e279cda8c1311d0b9bf9727352919d106eb93cc4c6f004e75dfa6f54e9e75dc2"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-akcesoria.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-akcesoria.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 125683,
+      "sha256": "2370cb81ee65649a0139efc65f002f584cefe5c80b90155b5cb6a59119f1b850"
+    },
+    {
+      "file": "lifestyle-01.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-2.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-2.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 174314,
+      "sha256": "040a134347caca9f9ed94a499037a61016c9f7406534517460b4e8016777d0d0"
+    },
+    {
+      "file": "lifestyle-02.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-3.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-3.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 204833,
+      "sha256": "922149e2525325f8805e7a464392fc52660b0606597c2a9c0ac52a5673c8fad0"
+    },
+    {
+      "file": "lifestyle-03.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 250723,
+      "sha256": "54eb27f9b98948214623c91d69ca488e93069f5d91cb1158faa9988bb20af513"
+    },
+    {
+      "file": "lifestyle-04.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-4.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-4.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 160081,
+      "sha256": "896f460226bf87f806e18c1b516cf559990bd2947efc23d32b2b1ac325cf49d3"
+    },
+    {
+      "file": "lifestyle-05.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-6.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-6.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 236506,
+      "sha256": "cdd3e0b85c2935bbfa1a7053eefb236d5e32cb7b8244f0d4886778b38a45e96b"
+    },
+    {
+      "file": "lifestyle-06.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-7.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-7.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 204009,
+      "sha256": "02a50b9a9b970dba17a9c10dc2cb89262f1e65786d28a3bcdc8f0d155c605238"
+    },
+    {
+      "file": "lifestyle-07.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-8.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-8.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 225377,
+      "sha256": "acb6cf6cf6a9b585a967794619297752e13966e66d39855e1ce1ec1da606238a"
+    },
+    {
+      "file": "lifestyle-08.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-9.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-9.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 256461,
+      "sha256": "c5cc0f0644c6f6ccf3515c60f21a9a22dccb040d7b327fbd4e1c1dfc96b972cf"
+    },
+    {
+      "file": "lifestyle-09.jpg",
+      "kind": "lifestyle",
+      "order": 12,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-11.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-11.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 197113,
+      "sha256": "429764bfae734b6cb236bd763d4b4a83335bf5aef441dc9df083aab3b991febd"
+    },
+    {
+      "file": "lifestyle-10.jpg",
+      "kind": "lifestyle",
+      "order": 13,
+      "sourceUrl": "https://prod-api.mediaexpert.pl/api/images/gallery_1500_1500/thumbnails/images/65/6559562/Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-12.jpg",
+      "sourceFile": "Ekspres-DELONGHI-ECAM310.60.B-Czarny-lifestyle-12.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 170594,
+      "sha256": "de4efd1cc2a0b6eca1a03f5069381acba5ec464a892e94725c762b065778cb58"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "dropshipping/materiały/logo/delonghi-logo-male-1200x300.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 23588,
+      "sha256": "f5d924f6f24b10e4b40d2d3948566dff7d98f56219efa477c7f20c16d620311a",
+      "inkRatio": 0.301
+    }
+  ]
+}
