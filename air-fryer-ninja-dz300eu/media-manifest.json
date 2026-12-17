@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:30:58.792015Z",
+  "sourcePage": "https://www.sharkninja.pl/ninja-dual-zone-air-fryer-dwustrefowy-76-l-ciemnoszary-dz300eu/DZ300EU.html (karta producenta; galeria Cloudinary https://assets.sharkninja.com/image/list/DZ300EU-large-pl-PL.json)",
+  "slug": "air-fryer-ninja-dz300eu",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/SharkNinja-EU/DZ300EU_01.png",
+      "width": 2070,
+      "height": 2070,
+      "bytes": 308882,
+      "sha256": "98a4fda9f4d95f9fad274f56ce395679c3ea0913b2973b0b05eb572bde4fb2bd",
+      "desc": "packshot producenta na bialym tle (DZ300EU_01, PNG splaszczone na biel): front, ciemnoszary korpus, 2 szuflady bez okienek, panel z wyswietlaczem stref 1 i 2"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_02.jpg",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 152247,
+      "sha256": "6e7b24feef231aaf638777d6447e4f2426d6fe3d6dfcf0bdb016916b10dc24ca",
+      "desc": "packshot 3/4: obie szuflady wysuniete (frytki, kurczak), wyswietlacz 200/15"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_05.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 74391,
+      "sha256": "90d4237ea896608110142ab491c9b2105f54a92e3908deb75885f55e4deec020",
+      "desc": "grafika producenta: tryb MATCH (dopasowanie), obie szuflady z frytkami"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_07.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 67356,
+      "sha256": "4bed842feb15524a122f284650fa24828a3e2f4315775d1cd88e1e7502633e50",
+      "desc": "grafika producenta: tryb SYNC (synchronizacja), dwie potrawy"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_08.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 59072,
+      "sha256": "8cbeddd588020468169f4e1dbc331453d67302cb64aacd5e78a0b28d72963a5b",
+      "desc": "grafika producenta: 6 funkcji gotowania (Air Fry, Max Crisp, Roast, Bake, Reheat, Dehydrate)"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_03.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 56257,
+      "sha256": "e8236d1f116286aa1c561fa48cc1ecdacfc4143bf36f3fe2577e550e266228c8",
+      "desc": "grafika producenta: 240 °C, technologia Max Crisp, automatyczna regulacja wentylatora"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_09.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 68394,
+      "sha256": "f3b1ad5510285675139a491223b19fc064ad7d02218cd6c17449a356be2c2b45",
+      "desc": "grafika producenta: zawartosc opakowania (2 szuflady 3,8 l, 2 plyty grillowe, ksiazka kucharska)"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_06.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 52477,
+      "sha256": "2aedec222124b8d348fc836e8b0eb3e3fb1d91352859d0054f7cd81df1815808",
+      "desc": "lifestyle producenta: urzadzenie na blacie, napis Nowy wyglad / technologia DualZone"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_10.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 67772,
+      "sha256": "246ce186dc965fccdb2f00aeed3bc09288e11f145d26e6c0e21a9905b51ab8a4",
+      "desc": "lifestyle producenta: do 75% szybciej niz piekarniki z termoobiegiem (z przypisem)"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_11.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 60632,
+      "sha256": "f25af21cfb25493c50b74e95b0bbb5f22b0171e4ad74608cea614e78e371a6ea",
+      "desc": "lifestyle producenta: szuflada 3,8 l miesci do 1 kg frytek lub kurczaka 1,6 kg"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_12.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 60586,
+      "sha256": "e63d1e2b857a2f86f12aaf6081dc093b1ce512da4e33e25c9808a92d72b3d0ad",
+      "desc": "lifestyle producenta: latwe czyszczenie, szuflada i plyty grillowe w zmywarce"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_04.jpg",
+      "width": 600,
+      "height": 600,
+      "bytes": 49066,
+      "sha256": "c3edeceff71aacee9d00ddc0d8dbf0c40949145f869981ea98d4ef0749156fb3",
+      "desc": "grafika producenta: oszczednosc do 75% energii wzgledem piekarnika (z przypisem), bez produktu — na koniec"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "dropshipping/materiały/logo/ninja logo.jpg (plik Konrada) -> logo_plotno.py --napraw 1200x300",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "inkRatio": 0.298
+    }
+  ],
+  "rejected": {},
+  "note": "Wszystkie 12 zdjec galerii producenta maja w nazwie kod DZ300EU (SharkNinja-EU/DZ300EU_01, storefront/products-PL/DZ300EU/DZ300EU_gallery_pl-PL_02..12); wzrokowo zgodne: ciemnoszary korpus, 2 szuflady bez okienek, srebrne uchwyty, panel z dwiema strefami. Brak duplikatow pikselowych; brak grafik sklepu (ceny, promocje, gwarancja). Grafika 04 (bez produktu) przesunieta na koniec."
+}
