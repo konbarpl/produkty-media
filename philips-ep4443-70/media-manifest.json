@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:53:20.569450Z",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/EP4443_70.assets",
+  "slug": "philips-ep4443-70",
+  "uwaga": "ETAP 1 (17.12.2026): zdjecia z PRX assets CTN EP4443/70 (Malowane biale srebro), sprawdzone wzrokiem. Odrzucone: PID (pudelko z czarno-srebrnym ekspresem), A4P (wymiary 377 mm na grafice vs 371 mm w specyfikacji), FIL Milk System (ciemny wariant), FIL AromaExtract (czarny ekspres w tle), FIL Energy (ogolny), FIL Coffee+App (seria 3300, WiFi — EP4443 bez WiFi), FIL EP4441_50 (inny model, czarny, znak Quiet Mark). Packshot na bialym tle = produkt-01. Logo na koncu.",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "lifestyle-01.jpg",
+    "lifestyle-02.jpg",
+    "lifestyle-03.jpg",
+    "lifestyle-04.jpg",
+    "lifestyle-05.jpg",
+    "lifestyle-06.jpg",
+    "logo-philips.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_4d8f54ff_6424_4950_970b8bb8d2b93e56?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 120482,
+      "sha256": "ee4ce49da74bc0ad50c047ec0c70c96c31459894aa5574a0a472f051f1d2b875",
+      "note": "RTP packshot EP4443/70 bialy, biale tlo"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_e0053be7_b271_4937_847cbbf179f222be?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 113396,
+      "sha256": "d73a721b1b6306cd3b8ef6d7ad6f17141e7c98c5a9e86e1276dc1b1e3b04097f",
+      "note": "A1P EP4443/70 bok, bialy"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_3854365f_b920_406a_b53e33e49c304e48?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 99512,
+      "sha256": "c2c57de9516c5af0c262f9075ec097eb172c1c4780bc3453152f050e394e1191",
+      "note": "A2P EP4443/70 front, bialy"
+    },
+    {
+      "file": "lifestyle-01.jpg",
+      "kind": "description",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_d360b10c_779a_471f_88ba32e5afa3219f?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 147152,
+      "sha256": "da1f30a748e5c43c407b87e83068a1e100d317e346fdfda58d472efd121216d0",
+      "note": "FIL 12 napojow (seria 4400 LatteGo)"
+    },
+    {
+      "file": "lifestyle-02.jpg",
+      "kind": "description",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_5bce80b2_391d_474b_aa2b7ac26cc866e3?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 87189,
+      "sha256": "d7018739ad22ffdf5a2952216d4dc020a972bf41a36116102db7a20d360becd0",
+      "note": "FIL szybki start / wyswietlacz (seria 4400)"
+    },
+    {
+      "file": "lifestyle-03.jpg",
+      "kind": "description",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_41be3924_6f99_4009_a92604a56ca8bba5?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 119581,
+      "sha256": "84be76cfb64cd157e47a0cc19eed8975ad57a99d0d611a3cdee4584e9decb0ce",
+      "note": "FIL mlynek ceramiczny"
+    },
+    {
+      "file": "lifestyle-04.jpg",
+      "kind": "description",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_cc9dcf56_9887_4c54_8e1db5cb9bfb6430?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 104627,
+      "sha256": "d3cbd318f1b8d65483bbaae8f51e36dcaf82636190abd1fca1ae1f677da43843",
+      "note": "FIL filtr AquaClean / zbiornik wody"
+    },
+    {
+      "file": "lifestyle-05.jpg",
+      "kind": "description",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_113aeef4_68ce_4d14_a79c46c2d6bf3595?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 176636,
+      "sha256": "46a4959ac3009bd583d4a1983c2e61c380a99af4a13d9cf7c5c7bfa291bfa21a",
+      "note": "FIL LatteGo latwe mycie"
+    },
+    {
+      "file": "lifestyle-06.jpg",
+      "kind": "description",
+      "order": 9,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_c42966bd_736f_4a94_8cebce0ad1d9e0b2?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 192698,
+      "sha256": "fcef7d2f21eeb27a7c060904a207a1e34ac47ba94ca3d68520e7d2922b5d3964",
+      "note": "FIL intuicyjny dotykowy wyswietlacz (seria 4400)"
+    },
+    {
+      "file": "logo-philips.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "note": "logo marki Philips (plotno v2) na koncu galerii",
+      "inkRatio": 0.3
+    }
+  ]
+}
