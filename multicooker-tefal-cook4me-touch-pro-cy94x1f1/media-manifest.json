@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T15:18:04.860090Z",
+  "sourcePage": "https://www.tefal.pl/multicooker-tefal-cook4me-z-pokrywa-do-zapiekania (karta TRESC tefal.pl, SKU 7211419749, Nr ref. CY94X1F1, kolor Bialy)",
+  "slug": "multicooker-tefal-cook4me-touch-pro-cy94x1f1",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_cy94x1_cook4me_extra_crisp_h1_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 117701,
+      "sha256": "cac9c152f0cd7a4077f3c0a84b7566b17e3658677fa08bb24103e2016f44079b",
+      "desc": "packshot na bialym tle: bialy Cook4me Touch Pro + pokrywa Extra Crisp + kosz do gotowania na parze + ruszt (komplet zestawu; smartfon z aplikacja jako rekwizyt), plik tfl_cy94x1_cook4me_extra_crisp_h1",
+      "localSrc": "src-01.jpg"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-moulinex_cy94x1f1_visual4_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 54723,
+      "sha256": "8376d1c2c74bfc04551101b27b9ee738904ca7d96c40a2816718db02102d0032",
+      "desc": "packshot na bialym tle: multicooker + pokrywa Extra Crisp obok (plik moulinex_cy94x1f1_visual4)",
+      "localSrc": "src-03.jpg"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tefal_cy943130_visual26a_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 62930,
+      "sha256": "c679647c4c8bbfa917173db2c80fba4ff0b9cb3567d1fd545713a9de2c0fb4e3",
+      "desc": "packshot front na bialym tle: bialy korpus z ekranem dotykowym i logo Tefal (plik tefal_cy943130_visual26a — galeria karty CY94X1F1; ten sam bialy korpus Touch Pro)",
+      "localSrc": "src-04.jpg"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-moulinex_cy94x1f1_visual1_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 248912,
+      "sha256": "d5d99d98b90fb01bfa49b96019e5b71a95b9c29bae63ab3b226717db41c407aa",
+      "desc": "aranzacja kuchenna: multicooker z zalozona pokrywa Extra Crisp, kurczak z frytkami, ciasto, zapiekanka (plik moulinex_cy94x1f1_visual1)",
+      "localSrc": "src-02.jpg"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/t/f/tfl_cy94x_cook4me_touch_pro__extracrisp_hotspot_1_.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 87912,
+      "sha256": "112f5546bbcd6d4ad7282262dceee0788a2fb233078bd3d2e1566cb6a94ffe88",
+      "desc": "kolaz: bialy multicooker przy daniu + zblizenie panelu pokrywy Extra Crisp (plik tfl_cy94x_cook4me_touch_pro__extracrisp_hotspot)",
+      "localSrc": "src-08.jpg"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/m/u/multicooker_tefal_cook4me_touch_pro_cy9431_3_1_.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200&format=jpeg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 134843,
+      "sha256": "c1fa28b19fd74c4355295fa7e31a408c2f7666543869cec7ff532541fbcd66fd",
+      "desc": "aplikacja z przepisami na smartfonie przy bialym korpusie (plik multicooker_tefal_cook4me_touch_pro_cy9431_3 — galeria karty CY94X1F1)",
+      "localSrc": "src-06.jpg"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 7,
+      "sourceUrl": "dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "desc": "logo Tefal na plotnie (koniec galerii)",
+      "inkRatio": 0.297
+    }
+  ],
+  "odrzucone": [
+    "src-05 (cy9431_2) i src-07 (cy9431_4): korpus srebrno-szary, inny wariant kolorystyczny niz bialy CY94X1F1 — bramka 2 STOP",
+    "src-09 (wysiwyg MOULINEX_CY94X1F1_Visual1): ta sama scena co produkt-04 (duplikat tresci)"
+  ]
+}
