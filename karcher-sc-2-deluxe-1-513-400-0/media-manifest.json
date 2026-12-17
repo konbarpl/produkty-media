@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:19:16.508Z",
+  "sourcePage": "https://www.karcher.com/de/de/home-and-garden/produkte/sc-2-deluxe-p15134000",
+  "slug": "karcher-sc-2-deluxe-1-513-400-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134000/mainproduct/216547/d0.jpg",
+      "width": 1600,
+      "bytes": 428097,
+      "sha256": "e15dd9f7037bcf3585eedb7cf44dc2441b491c50272e69cb1b60d067fb791688",
+      "opis": "packshot: parownica z kompletem akcesoriow i torba na bialym tle"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134000/detail/87766/d0.jpg",
+      "width": 1600,
+      "bytes": 204861,
+      "sha256": "959c4dc6bed8731de661c2f701d0f1f7257c87f07ebef79f2a4a57974c36e382",
+      "opis": "korpus z wezem i torba na akcesoria"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134000/detail/87781/d0.jpg",
+      "width": 1600,
+      "bytes": 242471,
+      "sha256": "83d239278ab6c323681022de1cb23d5d834580f4196fa908e07e0e1eebb97b10",
+      "opis": "detal: podswietlany pierscien LED i pokretlo"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134000/application/196426/d0.jpg",
+      "width": 1600,
+      "bytes": 287564,
+      "sha256": "1b61b4e17efcd91e2419a3c2cf180eb9b71fed7812aaacf8bbe9738ca91bed9b",
+      "opis": "aplikacja: mycie podlogi dysza EasyFix"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134000/application/202153/d0.jpg",
+      "width": 1600,
+      "bytes": 342820,
+      "sha256": "b1b898a0db75210fb4d1f71381a0e6d8d37790fe1aeef368dcae27580735d7c6",
+      "opis": "aplikacja: czyszczenie plyty kuchennej"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134000/application/208876/d0.jpg",
+      "width": 1600,
+      "bytes": 536071,
+      "sha256": "4990e5a5fe5ca1464d40006efe0f976882da4c8a9b6dfed17c9f29562bc2c690",
+      "opis": "aplikacja: czyszczenie lustra/umywalki w lazience"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134000/application/216974/d0.jpg",
+      "width": 1600,
+      "bytes": 686719,
+      "sha256": "f20864df4f73a892d163f7370e742f9b43246268dd64d6b396edcc61b27dd955",
+      "opis": "aplikacja: czyszczenie plytek pod prysznicem dysza reczna"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/15134000/application/86058/d0.jpg",
+      "width": 1600,
+      "bytes": 352718,
+      "sha256": "fcfed8f646efd8873119abe58d7ecfaae799e4648cc9dbe9d4bc997204305800",
+      "opis": "aplikacja: urzadzenie w lazience, mycie podlogi"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "repo: karcher-ad-2-1-629-711-0/logo-karcher.jpg (plotno 1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ],
+  "dropped": 0,
+  "sourcePages": [
+    "https://www.karcher.com/de/de/home-and-garden/produkte/sc-2-deluxe-p15134000",
+    "https://www.karcher.com/pl/home-garden/parownice/sc-2-deluxe-15134000.html"
+  ],
+  "identityNote": "Zdjecia spod /mam/15134000/ (numer katalogowy 1.513-400.0); packshot 216547 identyczny na karcie PL; obejrzane na kontaktowce 17.12.2026 - kompaktowy bialy korpus z zoltym pierscieniem LED i torba na akcesoria = SC 2 Deluxe."
+}
