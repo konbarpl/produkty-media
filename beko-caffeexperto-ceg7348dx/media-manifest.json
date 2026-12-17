@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:05:38.816206+00:00",
+  "sourcePage": "https://www.euro.com.pl/ekspresy-cisnieniowe/beko-caffeexperto-ceg7348dx.bhtml",
+  "slug": "beko-caffeexperto-ceg7348dx",
+  "model": "CEG7348DX",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "logo-01.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/db4acf4ec9105a32acb75dab704f5bb1/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 246810,
+      "sha256": "00f5df756bde6a0f1e6b05f4650861760c8bc317af0c0fc0075bec04b5eed884"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/b584a267892b4e562b7de61801460953/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 333528,
+      "sha256": "6f3a44eb12d362e245a53583e593f6287ab0381ca6adff2af847adaf6dfcf369"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/f23ffb2d1324fd01aedea6e165c9949c/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 1444,
+      "height": 1600,
+      "bytes": 237493,
+      "sha256": "05a1049aa9368b521443d8b7b95f5ef763e78671fca374f954fe3c96ba2939be"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/8c74d648b718967007018e374ac971fb/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 1401,
+      "height": 1600,
+      "bytes": 359249,
+      "sha256": "017eded7c2bed74891c99c429448b89df455529178176c54afd42a8b812cc9b8"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/e527a7158864039f9653befba390bbb/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 907,
+      "height": 680,
+      "bytes": 69802,
+      "sha256": "3d5f7d0e78b7fa69922badd92bd99ac53ec499611f45b669a6f4c155b30c382f"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/3a8145493a279e3f7e739a92df106c7f/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 242479,
+      "sha256": "340d1eeae8f1b7189e919be8f58f0a020bdf366e5ad1b0190520190ac6746cc8"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/24e881fd9909a8c1a5e18a454a626a28/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 243440,
+      "sha256": "98d888e3c55eb5c76f103f9218a6ec7c846dc541248e7c332173fa98217dacea"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/fabb7002af86c12e3562a3dd82727bc/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 261814,
+      "sha256": "1596a267a0bc1c149b5285eee91102538f7e99f1abd23b6b2011d31b043ad2ac"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/fbd77d97e5330a41b4ef7e0c869c54d/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 198119,
+      "sha256": "5359f3f432118667c2167ddaed316fa2c0d43036655472afe65794ad17c973b5"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/634b7259313ca1d9cd2cf7f1a0545a6a/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 157253,
+      "sha256": "b380debec932d08ea8ac52ec9457f0667494b91501f5eac3c9a28901292578f6"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/de466d5b7c15e8a3e76202575d40691c/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 184770,
+      "sha256": "591bdb5989e4a7c54ca0eae2386b5b631c02ddca6642400cd72af07f18ccdace"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://f00.esfr.pl/foto/6/147340786745/37e9b69e3b13de1120094633f427bd6f/beko-caffeexperto-ceg7348dx,147340786745_5.webp",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 184100,
+      "sha256": "92796578a0aa6c9fad6031c3e48e1a8f42e24bb2e628a956ba1b41f2b693dc01"
+    },
+    {
+      "file": "logo-01.jpg",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "logo marki BEKO z repo produkty-media/beko-ceg7304x/logo-01.png, plotno 4:1 (logo_plotno.py --napraw)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15724,
+      "sha256": "dd789643ea7ab3b8ebddf4110a0a64f71915d6b1ed129eb361a4b1861022a2c3",
+      "inkRatio": 0.301
+    }
+  ],
+  "dropped": 3,
+  "visualIdentityCheck": "PASS (kontaktowka karty Euro obejrzana 17.12.2026: ciemna obudowa CEG7348DX na wszystkich zdjeciach; pominiete 06-08 powtorzenia ekranu)"
+}
