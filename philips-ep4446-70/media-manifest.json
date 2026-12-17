@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T11:11:05.641756Z",
+  "sourcePage": "https://www.philips.pl/prx/product/B2C/pl_PL/CONSUMER/products/EP4446_70.assets",
+  "slug": "philips-ep4446-70",
+  "uwaga": "ETAP 1 (17.12.2026): zdjecia z PRX assets CTN EP4446/70 (czarny chrom), sprawdzone wzrokiem. Odrzucone: A4P (alternatywny produkt, inny kolor), FIL EP4441_50 (inny model), FIL Coffee+App (seria 3300, WiFi — EP4446 bez WiFi), FIL Energy (ogolny). Packshot na bialym tle = produkt-01. Logo na koncu.",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "lifestyle-01.jpg",
+    "lifestyle-02.jpg",
+    "lifestyle-03.jpg",
+    "lifestyle-04.jpg",
+    "lifestyle-05.jpg",
+    "lifestyle-06.jpg",
+    "lifestyle-07.jpg",
+    "lifestyle-08.jpg",
+    "lifestyle-09.jpg",
+    "opakowanie-01.jpg",
+    "logo-philips.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_7247955d_f145_4810_b122ef122c2222b8?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 119534,
+      "sha256": "ca6395f03eaecc0b4d70c5b4d36ea0d70d6e1072e7662849fa6bbd3c5c2c36e5",
+      "note": "RTP packshot EP4446/70 bialy fon"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_a572cc2c_5bef_4870_98d7e3de3dcf0598?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 121018,
+      "sha256": "05954471a3b181f7f8cbca5311218cf7abfd5eb9b8f04ca65f2c72b0ad7482e9",
+      "note": "A1P EP4446/70 bok"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_93ef904a_b0d0_42f4_bd6ea84f3ef98543?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 100204,
+      "sha256": "eb83ed4a711d22444d297892d702ca51bdccb15477c8ef0b6ff11a3cb627e239",
+      "note": "A2P EP4446/70 front"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_0b7736e8_2ddb_4eae_b5568755c5058f07?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 98950,
+      "sha256": "c86794a0feccb49add4dcc32d3f0d426ff885d705ade50f891c2d94dcc83820f",
+      "note": "A3P EP4446/70 bez LatteGo"
+    },
+    {
+      "file": "lifestyle-01.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_dd1e2668_6c7b_4929_aa5e925c13f5a9c9?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 146313,
+      "sha256": "2dcc4bf8d3a4ea22aefa60e705616644ae1a0378d71c098913cc9cea2cd07454",
+      "note": "MIP seria 4400 LatteGo"
+    },
+    {
+      "file": "lifestyle-02.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_c4e8ad5e_ef75_4d7f_a12986bdb5eb1f90?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 165304,
+      "sha256": "3fc2a96e25d5327e17173e904855adb2524c8eb3caa44ac6a0be270b718ca9cb",
+      "note": "FIM LatteGo pianka 4400"
+    },
+    {
+      "file": "lifestyle-03.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_c42966bd_736f_4a94_8cebce0ad1d9e0b2?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 192698,
+      "sha256": "fcef7d2f21eeb27a7c060904a207a1e34ac47ba94ca3d68520e7d2922b5d3964",
+      "note": "FIM wyswietlacz 4400"
+    },
+    {
+      "file": "lifestyle-04.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_d360b10c_779a_471f_88ba32e5afa3219f?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 147152,
+      "sha256": "da1f30a748e5c43c407b87e83068a1e100d317e346fdfda58d472efd121216d0",
+      "note": "FIM 12 napojow 4400"
+    },
+    {
+      "file": "lifestyle-05.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_41be3924_6f99_4009_a92604a56ca8bba5?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 119581,
+      "sha256": "84be76cfb64cd157e47a0cc19eed8975ad57a99d0d611a3cdee4584e9decb0ce",
+      "note": "FIM ceramiczny mlynek"
+    },
+    {
+      "file": "lifestyle-06.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_113aeef4_68ce_4d14_a79c46c2d6bf3595?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 176636,
+      "sha256": "46a4959ac3009bd583d4a1983c2e61c380a99af4a13d9cf7c5c7bfa291bfa21a",
+      "note": "FIM mycie LatteGo"
+    },
+    {
+      "file": "lifestyle-07.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_cc9dcf56_9887_4c54_8e1db5cb9bfb6430?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 104627,
+      "sha256": "d3cbd318f1b8d65483bbaae8f51e36dcaf82636190abd1fca1ae1f677da43843",
+      "note": "FIM filtr AquaClean"
+    },
+    {
+      "file": "lifestyle-08.jpg",
+      "kind": "lifestyle",
+      "order": 12,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_5bce80b2_391d_474b_aa2b7ac26cc866e3?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 87189,
+      "sha256": "d7018739ad22ffdf5a2952216d4dc020a972bf41a36116102db7a20d360becd0",
+      "note": "FIM ekran przepisu 4400"
+    },
+    {
+      "file": "lifestyle-09.jpg",
+      "kind": "lifestyle",
+      "order": 13,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_911b6df3_a5a9_4a76_a2a1cd8d26a32bec?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 183348,
+      "sha256": "82dd4c9c8750f1d41cf0a7c3777484d82b88aea29b117cb69d775ba882015fd1",
+      "note": "FIM aroma 4400"
+    },
+    {
+      "file": "opakowanie-01.jpg",
+      "kind": "product",
+      "order": 14,
+      "sourceUrl": "https://images.philips.com/is/image/philipsconsumer/vrs_8302786e_b916_4109_a28c92c6429de419?wid=1600&hei=1600&fit=fit,1&bfc=off&fmt=jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 163542,
+      "sha256": "2985de68a70e326179243108c974d9ac312bbfaa9842280d5e00296813fdeea2",
+      "note": "PIM opakowanie seria 4400"
+    },
+    {
+      "file": "logo-philips.png",
+      "kind": "logo",
+      "order": 15,
+      "sourceUrl": "dropshipping/materiały/logo/philips-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 10355,
+      "sha256": "6611f16b86a28928b7701f1d3854d855e88a6dd234cb54dfe3791f8b7fb9dcec",
+      "note": "logo Philips plotno v2",
+      "inkRatio": 0.3
+    }
+  ]
+}
