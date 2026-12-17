@@ -4,10 +4,10 @@
   "sourcePage": "https://sklep.dreame-polska.pl/product-pol-63782-Odkurzacz-pionowy-DREAME-T16-Pro-Steam-z-funkcja-pary.html",
   "slug": "odkurzacz-myjacy-dreame-t16-pro-steam",
   "galleryOrder": [
+    "produkt-04.webp",
     "produkt-01.webp",
     "produkt-02.webp",
     "produkt-03.webp",
-    "produkt-04.webp",
     "produkt-05.webp",
     "produkt-06.webp",
     "opis-01.jpg",
@@ -157,5 +157,5 @@
     }
   ],
   "dropped": 6,
-  "uwaga": "ETAP 1 (17.12.2026): 6 zdjec produktu z karty sklep.dreame-polska.pl (data-img_high_res, harvest_idosell_universal.mjs; harvest_images.js padl - brak Chromium Playwright). Lifestyle: 7 z 13 plikow innpro z opisu karty (folder 23644/31117 T16 Pro Steam), filtr szerokosci >900 px (gotchas); odrzucone 6 wezszych, w tym plik '9 - ... T16 Pro z rodzina' (nazwa bez Steam). Zdjecia komponentow zestawu pominiete. Logo na koncu (plotno z dreame-ecceluxe-slim)."
+  "uwaga": "ETAP 1 (17.12.2026): 6 zdjec produktu z karty sklep.dreame-polska.pl (data-img_high_res, harvest_idosell_universal.mjs; harvest_images.js padl - brak Chromium Playwright). Lifestyle: 7 z 13 plikow innpro z opisu karty (folder 23644/31117 T16 Pro Steam), filtr szerokosci >900 px (gotchas); odrzucone 6 wezszych, w tym plik '9 - ... T16 Pro z rodzina' (nazwa bez Steam). Zdjecia komponentow zestawu pominiete. Logo na koncu (plotno z dreame-ecceluxe-slim). Kolejnosc: produkt-04 (packshot w stacji z kompletem: zapasowy walek, szczoteczka) = nr 1."
 }
