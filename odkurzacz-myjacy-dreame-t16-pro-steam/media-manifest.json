@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T14:41:39.777Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-63782-Odkurzacz-pionowy-DREAME-T16-Pro-Steam-z-funkcja-pary.html",
+  "slug": "odkurzacz-myjacy-dreame-t16-pro-steam",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "produkt-06.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "opis-06.jpg",
+    "opis-07.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/b69565813458d1dc49d81dfe100227f1/pol_pl_Odkurzacz-pionowy-DREAME-T16-Pro-Steam-z-funkcja-pary-63782_1.webp",
+      "width": 800,
+      "bytes": 30098,
+      "sha256": "7f7f8e319678cc2eceaf8cd52f30f23745eb94f515ae56ea19c5fbd7c4f0dd04"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/30565690db2ff3190167198f7e822e83/pol_pl_Odkurzacz-pionowy-DREAME-T16-Pro-Steam-z-funkcja-pary-63782_2.webp",
+      "width": 800,
+      "bytes": 9090,
+      "sha256": "fe091a55164a08598b073eaef3bd666c2e0ad9eb911ffd14d678e2b5f8f80542"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/b6a8aa863b3ce1f1ba3cd5921556edb1/pol_pl_Odkurzacz-pionowy-DREAME-T16-Pro-Steam-z-funkcja-pary-63782_3.webp",
+      "width": 800,
+      "bytes": 12996,
+      "sha256": "04a71f16f1450e7937c9fa2d4260fe5207824f3a763562bf4ccbef9c249e1665"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/ffcccf017719c926f1ce6b09c9b2b6b4/pol_pl_Odkurzacz-pionowy-DREAME-T16-Pro-Steam-z-funkcja-pary-63782_4.webp",
+      "width": 800,
+      "bytes": 12176,
+      "sha256": "e9df86e5e7729c0e3fbfed6f7ca911b773833496a7d77887fe7e935065eb5800"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/7fda304bad27d707a4ba1255df445bae/pol_pl_Odkurzacz-pionowy-DREAME-T16-Pro-Steam-z-funkcja-pary-63782_5.webp",
+      "width": 800,
+      "bytes": 48828,
+      "sha256": "cf21cb2191ed1cc9590aa6a7c57897ad17e5ebaee4d27215323443886c25aed6"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/18bb0eb67c3ee30b6b5fcba5c6c6f0d8/pol_pl_Odkurzacz-pionowy-DREAME-T16-Pro-Steam-z-funkcja-pary-63782_6.webp",
+      "width": 800,
+      "bytes": 28448,
+      "sha256": "fa65e4c6184795ebb638b276afd6f028870f6d429a53a679900c3944d7ecb352"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://assets.innpro.pl/23644/31117/0%20-%20baner%20Dreame%20T16%20Pro%20Steam.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 53371,
+      "sha256": "94ec70c72dabb340db256c844d4f55217b62f8a9e70511d8bdfd585c2957b3bb"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://assets.innpro.pl/23644/31117/1%20-%20Kobieta%20odkurza%20plamy%20po%20psie%20i%20u%C5%9Bmiecha%20si%C4%99%20do%20dziecka%20odkurzaczem%20Dreame%20T16%20Pro%20Steam.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 83715,
+      "sha256": "615e47fedf84ea7ed2094a6c81eb320e7244f3ca7998f1538b8db6fc46fed76d"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://assets.innpro.pl/23644/31117/3%20-%20Odkurzacz%20Dreame%20T16%20Pro%20Steam%20odkurza%20plam%C4%99%20i%20myje%20wa%C5%82ek.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 65123,
+      "sha256": "217c5161b32aea76e4755876e1f176f9d7628d8e4f8b535313fb2cc0a2e20a17"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://assets.innpro.pl/23644/31117/5%20-%20Odkurzacz%20Dreame%20T16%20Pro%20Steam%20odkurza%20mi%C4%99dzy%20meblami.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 85996,
+      "sha256": "c2d3dd28886ac061f00142b39d005fa8be5caeaa0ac0a2172e2a656029e5a74a"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://assets.innpro.pl/23644/31117/6%20-%20Odkurzacz%20Dreame%20T16%20Pro%20Steam%20po%C5%82o%C5%BCony%20na%20p%C5%82asko%20pod%20skosem.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 55093,
+      "sha256": "cfd71f0ee82348df423b21bb0f8e30e28d476bc9069add244ec64cc2c6fe5175"
+    },
+    {
+      "file": "opis-06.jpg",
+      "kind": "lifestyle",
+      "order": 12,
+      "sourceUrl": "https://assets.innpro.pl/23644/31117/7%20-%20Odkurzacz%20Dreame%20T16%20Pro%20Steam%20wje%C5%BCdza%20pod%20st%C3%B3%C5%82%20i%20%C5%9Bwieci%20a%20pies%20patrzy.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 62383,
+      "sha256": "dc8fe98ce907a0c09911fb080cb8adc93d378fb42dd31f43c3892e735670cffe"
+    },
+    {
+      "file": "opis-07.jpg",
+      "kind": "lifestyle",
+      "order": 13,
+      "sourceUrl": "https://assets.innpro.pl/23644/31117/8%20-%20Odkurzacz%20Dreame%20T16%20Pro%20Steam%20czy%C5%9Bci%20szczotk%C4%99.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 42872,
+      "sha256": "6abb28ced937c66c17caf1e6c982c2c7d593495031f889489aa5b21c063d250c"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "dropshipping/produkty listy/produkty-media/dreame-ecceluxe-slim/logo-dreame-plotno.jpg (plotno 1200x300 z logo_plotno.py --napraw, kopia)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 6,
+  "uwaga": "ETAP 1 (17.12.2026): 6 zdjec produktu z karty sklep.dreame-polska.pl (data-img_high_res, harvest_idosell_universal.mjs; harvest_images.js padl - brak Chromium Playwright). Lifestyle: 7 z 13 plikow innpro z opisu karty (folder 23644/31117 T16 Pro Steam), filtr szerokosci >900 px (gotchas); odrzucone 6 wezszych, w tym plik '9 - ... T16 Pro z rodzina' (nazwa bez Steam). Zdjecia komponentow zestawu pominiete. Logo na koncu (plotno z dreame-ecceluxe-slim)."
+}
