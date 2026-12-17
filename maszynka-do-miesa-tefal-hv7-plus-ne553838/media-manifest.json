@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T15:11:48.313173Z",
+  "sourcePage": "https://www.tefal.pl/maszynka-do-mielenia-hv7-ne553838-2000w-6w1 (karta TRESC tefal.pl, SKU 8010001204, Nr ref. NE553838, kolor Czarny)",
+  "slug": "maszynka-do-miesa-tefal-hv7-plus-ne553838",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tefal_ne553838_visual1_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 71299,
+      "sha256": "030134c74344225aa100fa07e1db6d8463883c7f687979545ef71f4f8ba67ff0",
+      "desc": "packshot na bialym tle: czarna maszynka HV7 z logo Tefal + komplet zestawu (3 sitka, nasadki do kielbas, kebbe, przecierow), plik tefal_ne553838_visual1"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ne553838_hv7-plus_8010001204_h1bis_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 43856,
+      "sha256": "c655fe2092e8987ddd55577a1aff6b56a75f79aea9bc16456684bcfbd2c941bd",
+      "desc": "packshot na bialym tle: sama maszynka z zalozonym sitkiem, plik tfl_ne553838_hv7-plus_8010001204_h1bis"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tefal_ne553838_visual4_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 43837,
+      "sha256": "d297dccf432deddfb9b1ab2e227ece4aa9c68770932b3d704171c1129873c234",
+      "desc": "maszynka niesiona za uchwyt, biale tlo, plik tefal_ne553838_visual4"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ne553838_hv7-plus_b1_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 89675,
+      "sha256": "52c18abb0096a65e0f58e78d26ac758b0fec2478309e49dd04addb013e5b06b2",
+      "desc": "aranzacja kuchenna: maszynka z sitkiem + miska mielonego miesa, plik tfl_ne553838_hv7-plus_b1"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ne553838_hv7-plus_b2_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 121809,
+      "sha256": "21b439da110b6b59e8fe9842c4d22a5c8d9652bd649a394372b31564c19bc348",
+      "desc": "aranzacja kuchenna: maszynka + burgery i kotlety, plik tfl_ne553838_hv7-plus_b2"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ne553838_hv7-plus_b7_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 100828,
+      "sha256": "8dbcb9b250096c1f2da32065fd013f5d557de530108d533b0c84519775c3f6fe",
+      "desc": "aranzacja kuchenna: maszynka z nasadka do kielbas + kielbaski, plik tfl_ne553838_hv7-plus_b7"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ne553838_hv7-plus_b6_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 91249,
+      "sha256": "3ffc6814ebe70af6b062821fc78af3ce0da8fa48810b79229e48958dd16d1d75",
+      "desc": "aranzacja kuchenna: maszynka z nasadka do kebbe + kebbe, plik tfl_ne553838_hv7-plus_b6"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ne553838_hv7-plus_b5_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 80686,
+      "sha256": "3c1ce2f7d6083d50b586943f4f50309e88554fa9aabbe272ab2ce840dd19943a",
+      "desc": "aranzacja kuchenna: maszynka z nasadka do przecierow + przecier, plik tfl_ne553838_hv7-plus_b5"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ne553838_hv7-plus_b3_1_.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=1200&width=1200&canvas=1200:1200",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 100676,
+      "sha256": "604391b44c241ea64a5112937309a7c1daaecc8c5f5dde87b3fa2041e625f5be",
+      "desc": "zblizenie: metalowe polaczenie glowicy z korpusem, sitko, ciemne tlo, plik tfl_ne553838_hv7-plus_b3"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "dropshipping/materiały/logo/tefal-logo-plotno-v2.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "desc": "logo Tefal na plotnie (wylacznie plik v2 wg zlecenia G137)",
+      "inkRatio": 0.297
+    }
+  ]
+}
