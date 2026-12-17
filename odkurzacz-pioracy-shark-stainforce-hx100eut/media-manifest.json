@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T15:23:41.555Z",
+  "sourcePage": "https://www.sharkninja.pl/shark-stainforce-bezprzewodowy-odkurzacz-pioracy-bialy-hx100eut/HX100EUT.html",
+  "slug": "odkurzacz-pioracy-shark-stainforce-hx100eut",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "produkt-13.jpg",
+    "logo-shark-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_02.jpg",
+      "width": 1400,
+      "bytes": 109352,
+      "sha256": "e09ca569ed0b88f02e93c66141b6187504d6c5919264a4c59198aec4ba77e499"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/SharkNinja-EU/HX100EUT_01.png",
+      "width": 2070,
+      "bytes": 268883,
+      "sha256": "b3964b5604a6f11e021f8afb5ec081fc1b6cd83d4c0139dc2cf402bce76dbbc0"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_04.jpg",
+      "width": 1400,
+      "bytes": 379672,
+      "sha256": "e3e0b891d06dff868a5469932560ca80a9bff811218d7674b86bb0125cdeff1b"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_05.jpg",
+      "width": 1400,
+      "bytes": 339593,
+      "sha256": "e72cd21ca3b4da827bf4e5d9891809f39a5fff3dfb435128bb395b98484c8c46"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_06.jpg",
+      "width": 1400,
+      "bytes": 383865,
+      "sha256": "c36f97275d4357bf2208132af9dcc1d2a0e7200b016bec9ed5231c9da2b4209f"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_07.jpg",
+      "width": 1400,
+      "bytes": 336436,
+      "sha256": "d1af2e9bc794868e9ec0c78d48c22196f5c75cd577722fe77e10569cbcf41292"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_08.jpg",
+      "width": 1400,
+      "bytes": 200869,
+      "sha256": "eb878e6bd6f25d2a2a3393569846c2d9539a6f4c0ee804155f5d4a8fbba0ba3a"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_09.jpg",
+      "width": 1400,
+      "bytes": 207901,
+      "sha256": "1164a6273cdf7a63005b7c3d8c4aa76f8e531b6e435604c207086253631508d7"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_10.jpg",
+      "width": 1400,
+      "bytes": 436623,
+      "sha256": "aa56393ee43a8e7c045c62dad2e00bbea6d24f87a0e0addff3ec0da820557eaf"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_11.jpg",
+      "width": 1400,
+      "bytes": 208587,
+      "sha256": "3fa246b9ff716a9876986107d39f03d5d0858def249e55b81daa74f5f879a893"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_12.jpg",
+      "width": 1400,
+      "bytes": 292955,
+      "sha256": "7e61435df33ba9965d41d55890724d3abe49b0aca5d09f5d8f6ac1e0e82b800b"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_13.jpg",
+      "width": 1400,
+      "bytes": 117781,
+      "sha256": "196d7391aed57bc26ca81def28f6bfaaabfbdaef8ca1e211f9b3495146d11046"
+    },
+    {
+      "file": "produkt-13.jpg",
+      "kind": "product",
+      "order": 13,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_95/storefront/products-PL/HX100EUT/HX100EUT_gallery_pl-PL_14.jpg",
+      "width": 1400,
+      "bytes": 150115,
+      "sha256": "82c0679e3ac90e88ebbb794d58f3c15edd76538b1c480a825d4df2e16c76d29d"
+    },
+    {
+      "file": "logo-shark-plotno-v2.png",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-shark-hydrovac-wd210eu/logo-shark-plotno-v2.png (płótno v2)",
+      "bytes": 36731,
+      "sha256": "e43295b694fbaf7b5b86582aaf68ad7dd20f5964cada95e71bb62a4852ed5d0b",
+      "width": 1200,
+      "height": 300,
+      "inkRatio": 0.297
+    }
+  ],
+  "dropped": 0
+}
