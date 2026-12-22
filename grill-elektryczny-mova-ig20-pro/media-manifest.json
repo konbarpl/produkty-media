@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T13:04:39.505Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-55907-Grill-elektryczny-MOVA-IG20-Pro.html",
+  "slug": "grill-elektryczny-mova-ig20-pro",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "produkt-06.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-mova-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/0fcf9428a9392963b7d728ec7bc49c3b/pol_pl_Grill-elektryczny-MOVA-IG20-Pro-55907_11.webp",
+      "width": 800,
+      "bytes": 32030,
+      "sha256": "83fbda812834d90034a52369f428c51781605f2797447888a02a0c4c68eb9034",
+      "height": 800,
+      "desc": "packshot na bialym tle, 3/4 z prawej: czarna obudowa, srebrny uchwyt z logo MOVA, okno podgladu, panel z pokretlem, boczny uchwyt"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/e2dc044b5190a4557652cc5c823daf18/pol_pl_Grill-elektryczny-MOVA-IG20-Pro-55907_8.webp",
+      "width": 800,
+      "bytes": 23874,
+      "sha256": "3ffe52911978006a084ea0bda2740783cd0b090f853d6451f84c06a48df8c317",
+      "height": 800,
+      "desc": "packshot front: okno podgladu, uchwyt z logo MOVA, panel z wyswietlaczem, lista 8 programow i pokretlem"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/4c24a265b456a8c65b7fd0d565310075/pol_pl_Grill-elektryczny-MOVA-IG20-Pro-55907_9.webp",
+      "width": 800,
+      "bytes": 38824,
+      "sha256": "7a9c472c8c3c5a5a5da48090ee178c925372fb0e61470f2f33d32f0f6e7c6ebb",
+      "height": 800,
+      "desc": "packshot z gory 3/4: przez okno widac zebrowana plyte grillowa, czytelny panel sterowania"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/6702398df35a64b508e7db4cb1bd4e8e/pol_pl_Grill-elektryczny-MOVA-IG20-Pro-55907_7.webp",
+      "width": 800,
+      "bytes": 27768,
+      "sha256": "267a1701dee6f00603b291f884b10ca1fe4d469dcbbf32d61862c89368982a35",
+      "height": 800,
+      "desc": "packshot 3/4 nizszy kat: okno podgladu z oswietlonym wnetrzem, panel, boczny uchwyt"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/29902e45e864fcd8ef3c7e295016da08/pol_pl_Grill-elektryczny-MOVA-IG20-Pro-55907_10.webp",
+      "width": 800,
+      "bytes": 15724,
+      "sha256": "bcc0ae941e2b1e1b551ce0a74e2d58e87f429dde04b2ca89789ee3cf69edb7c8",
+      "height": 800,
+      "desc": "packshot z boku: profil z uchwytem bocznym i wysunietym uchwytem przednim"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/c5295488f245b13b78e1bd34c29e1368/pol_pl_Grill-elektryczny-MOVA-IG20-Pro-55907_12.webp",
+      "width": 800,
+      "bytes": 14616,
+      "sha256": "66de3b5bb551cecde1b76e331255fcaa0059798a11011e66ad2ae59672988d30",
+      "height": 800,
+      "desc": "packshot z tylu: kratka wentylacyjna i zawias pokrywy"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/18552/24685/10.jpg",
+      "width": 1000,
+      "bytes": 68705,
+      "sha256": "a4939b2d7a4ae95f756573aa2ccfe89fb937d79090049452e915d905736ede70",
+      "height": 637,
+      "desc": "kobieta przy blacie, grill z otwarta pokrywa i kurczakiem w srodku, obok talerze z gotowymi potrawami (m.in. frytki)"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/18552/24685/3.jpg",
+      "width": 1000,
+      "bytes": 59589,
+      "sha256": "7d8a7870b13494ea1fd262c93dd084824faaa71052c073d639b1743751bcaae0",
+      "height": 637,
+      "desc": "wizualizacja na czarnym tle: gorna grzalka z obiegiem powietrza, kurczak, dolna grzalka (podwojne grzanie)"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/18552/24685/5.jpg",
+      "width": 1000,
+      "bytes": 63353,
+      "sha256": "3a937bed6291bbb61e0f8f48027ea29dbd053e023516f76be282b4a8d7407893",
+      "height": 637,
+      "desc": "kobieta w fartuchu kroi skladniki na blacie, po prawej grill MOVA z zamknieta pokrywa"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/18552/24685/7.jpg",
+      "width": 1000,
+      "bytes": 66639,
+      "sha256": "be8c61a380b3aaadc7b9ea99a8f58c10a5f697ecca0a61ed91d8fa795cd0342d",
+      "height": 637,
+      "desc": "kobieta z talerzem przy blacie, na nim zamkniety grill MOVA z podlaczonym przewodem, na pierwszym planie glowa dziecka"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/18552/24685/9.jpg",
+      "width": 1000,
+      "bytes": 57438,
+      "sha256": "09ef5e397452ae1c2d38fa084b8bda587a7c7ff19ecf0269fe92c850cbe43c73",
+      "height": 637,
+      "desc": "szeroki kadr kuchni: kobieta z polmiskiem, grill na blacie za nia (maly w kadrze), dziecko"
+    },
+    {
+      "file": "logo-mova-plotno.jpg",
+      "kind": "logo",
+      "order": 12,
+      "sourceUrl": "claude/erli-research/_tmp/g143-etap1-2026-12-22/logo-mova-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 16071,
+      "sha256": "4ce2f131e758abe9424a6b09e04e8cbb2c1361224d6945b12fbee1523c58b7b5",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
