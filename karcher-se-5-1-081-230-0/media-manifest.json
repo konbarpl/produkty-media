@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:36:05.577Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/odkurzacze-piorace/se-5-10812300.html",
+  "slug": "karcher-se-5-1-081-230-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "produkt-13.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/mainproduct/38810b7a-f210-4251-a694-0062e54c8b7a/d0.jpg",
+      "width": 1600,
+      "bytes": 299579,
+      "sha256": "38ecb26a2b2e6fc129e41cac14e3006f1158ca045c8b940a4e15c15a57506d51",
+      "opis": "packshot: urządzenie i cały zestaw na białym tle"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/turntable/aabd15c9-cf98-4e8a-9af4-f707069b1ae4/1081230_turntable_0013.jpg",
+      "width": 2000,
+      "bytes": 172766,
+      "sha256": "c32480f1362d58e63ddb9f532dd73744a8f3eb527b1abeaeffd792ec16ceaf84",
+      "opis": "przód urządzenia, białe tło"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/turntable/aabd15c9-cf98-4e8a-9af4-f707069b1ae4/1081230_turntable_0025.jpg",
+      "width": 2000,
+      "bytes": 222223,
+      "sha256": "c9ab76a7948f2eb192da0da08a856482ef41b9d691f5722e042fc7ef469c711b",
+      "opis": "tył i bok urządzenia, białe tło"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/turntable/aabd15c9-cf98-4e8a-9af4-f707069b1ae4/1081230_turntable_0034.jpg",
+      "width": 2000,
+      "bytes": 170616,
+      "sha256": "d3badf9f197a5073eb8a72d6fa0c397d30a1784c960c107e8666e80bde014d29",
+      "opis": "tył z uchwytami na akcesoria, białe tło"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/application/9c9dfb70-a489-4d00-b588-ef18a648eb9d/d0.jpg",
+      "width": 1600,
+      "bytes": 452436,
+      "sha256": "22223f5a5402719fe05fe7f5b6a9946b4fcbef4411ddffb93739365030285c4a",
+      "opis": "pranie dywanu w salonie"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/application/3bfea5f1-c087-4ff5-8d8b-5a68c38403ed/d0.jpg",
+      "width": 1600,
+      "bytes": 662578,
+      "sha256": "86f582c263435941de14d0d46b2e6eb22ef0c315d85189f7e6f0a6dafd047284",
+      "opis": "pranie dywanu dyszą podłogową, pion"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/application/b5d3a754-1894-4c7f-b9d8-a2d9fb8c64d8/d0.jpg",
+      "width": 1600,
+      "bytes": 852849,
+      "sha256": "dc5c1b1efe55dd4a770043346ea0eca0782e5ac94ec47a621e222191f725c455",
+      "opis": "zbliżenie dyszy piorącej na dywanie, pion"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/application/7bbde472-8022-409a-9774-aa30cb92747d/d0.jpg",
+      "width": 1600,
+      "bytes": 447034,
+      "sha256": "b3810c877c1006670191b0b408b257e44e08fa440ca5be565a1e8afa0c92751a",
+      "opis": "odkurzanie szczeliny kanapy ssawką szczelinową, plan szeroki"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/application/5a7b88f7-5cc0-420a-8006-8b67661c3ed3/d0.jpg",
+      "width": 1600,
+      "bytes": 360251,
+      "sha256": "df472908a6975dbd1a11afeb69f38b085708726f173926d10fde576b05a83a1c",
+      "opis": "ssawka szczelinowa w kanapie, zbliżenie"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/application/a5cf7a4e-3bbf-49e6-abb2-0a28e6af2df1/d0.jpg",
+      "width": 1600,
+      "bytes": 415762,
+      "sha256": "6e827bd29c341c086a0913ef9e048b267ec6cf31e6b46cf22955787f67c2a6e2",
+      "opis": "ssawka do tapicerki na pufie (okruchy, na sucho)"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/application/81b261e0-b479-4238-a1d3-cc49c5b28471/d0.jpg",
+      "width": 1600,
+      "bytes": 439348,
+      "sha256": "a5b133bdeec1fbc33b4bfdfe415e99fca9d9923d987dd3b9b23efd2076a2822f",
+      "opis": "ssawka do tapicerki na fotelu auta (okruchy, na sucho)"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/application/9de7d6aa-4354-41c2-b8f5-574503149751/d0.jpg",
+      "width": 1600,
+      "bytes": 369940,
+      "sha256": "c2390e11b9858ed1b27c4764ac1dcd6b3b48ecb35f6ee01df4cf302691488915",
+      "opis": "odkurzanie podłogi na sucho"
+    },
+    {
+      "file": "produkt-13.jpg",
+      "kind": "product",
+      "order": 13,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812300/application/3b96b4a9-cbbf-4b8e-afbf-c55189557cec/d0.jpg",
+      "width": 1600,
+      "bytes": 446371,
+      "sha256": "a4bcd32beb8f3ff117066f616b68d019a0438efa69e2bf135ed60c7f97a0e34c",
+      "opis": "ssawka podłogowa z przełącznikiem nożnym, zbliżenie"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "opis": "logo marki Kärcher",
+      "width": 1200,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "height": 300,
+      "inkRatio": 0.299
+    }
+  ],
+  "dropped": 0
+}
