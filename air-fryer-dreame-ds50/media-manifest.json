@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T13:15:57.185Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-65498-Air-Fryer-Dreame-DS50-czarny.html",
+  "slug": "air-fryer-dreame-ds50",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/60c94751d2c6983d8f290fe0e26d29e9/pol_pl_Air-Fryer-Dreame-DS50-czarny-65498_1.webp",
+      "width": 800,
+      "bytes": 27464,
+      "sha256": "0961542da6e6ad2abbf936efff24b23201d61b19d58db8449ce6b97c32bf7a29"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/75ed0fe6d083bbad62400bdd35c076aa/pol_pl_Air-Fryer-Dreame-DS50-czarny-65498_3.webp",
+      "width": 800,
+      "bytes": 29648,
+      "sha256": "b2b6b2a56e4b36f95e3a1fbfcd011db7921f5a3f47113f169535c39dba7d50e2"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/0820ef79d7799c338ee36db10f1f4ecd/pol_pl_Air-Fryer-Dreame-DS50-czarny-65498_2.webp",
+      "width": 800,
+      "bytes": 17606,
+      "sha256": "2ccc5a2f013aa75ff96f29f21fc6d711cccbba6bd63dc22fa14a5e92471de76a"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/a12eb8d9b86cd59d9c01faff4e5fd350/pol_pl_Air-Fryer-Dreame-DS50-czarny-65498_4.webp",
+      "width": 800,
+      "bytes": 23220,
+      "sha256": "7bf5072a21e8327b699a9243490dd33ddb2eb3d73d71b331b1d1f05f2729fc45"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/a7e6a8a9e8a94cd306f50faf1dec2284/pol_pl_Air-Fryer-Dreame-DS50-czarny-65498_5.webp",
+      "width": 800,
+      "bytes": 12978,
+      "sha256": "b68ea08d184787dcc7757df034c063d76b4227751ddc158bc29ee0f2162ead14"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
