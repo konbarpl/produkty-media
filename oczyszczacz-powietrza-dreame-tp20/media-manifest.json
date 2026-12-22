@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T11:55:13.676821+00:00",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-65496-Oczyszczacz-powietrza-Dreame-TP20.html",
+  "slug": "oczyszczacz-powietrza-dreame-tp20",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "produkt-06.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "opis-06.jpg",
+    "opis-07.jpg",
+    "opis-08.jpg",
+    "opis-09.jpg",
+    "opis-10.jpg",
+    "opis-11.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/894092435e7dfae172c6335042ebc556/pol_pl_Oczyszczacz-powietrza-Dreame-TP20-65496_1.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 67338,
+      "sha256": "9c9f1632971fcb02c572bb15976c52c569c1c2ae8f8586548222ae2fb7213603"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/7b475e3bf556478fc640c78002f6ec5f/pol_pl_Oczyszczacz-powietrza-Dreame-TP20-65496_2.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 59090,
+      "sha256": "55a722ef4bd3df37af922f5bfbfc194a5856c732dd9aa8a971e84b312f391ede"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/dc6893a1b38ce90263de701c02cb4cbc/pol_pl_Oczyszczacz-powietrza-Dreame-TP20-65496_3.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 56894,
+      "sha256": "affc95dc354f14b302953c731547f13f135b49da76cef4f10f7c291e7db94c3b"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/a3c8ba33ec77f617ea5f372c0b87224c/pol_pl_Oczyszczacz-powietrza-Dreame-TP20-65496_4.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 73376,
+      "sha256": "e4362c5a91e4317360a9bd91466f859019af30edaaad76036d1b36c981e1aa6c"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/1881776c6083da06aeb229c49a54c1de/pol_pl_Oczyszczacz-powietrza-Dreame-TP20-65496_5.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 57218,
+      "sha256": "b4c20964b10ccf64d60beb7508781ff5562fa949cc2e8ec5dc8f4c29e8da372b"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/8495ac455caa30e24aceacecf044a9e3/pol_pl_Oczyszczacz-powietrza-Dreame-TP20-65496_6.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 111624,
+      "sha256": "385059bcd150507c1d209db35c15cd53ebf6ac45097bc63d62b8feb3adf30eec"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/24795/33135/1-matka-z-corka-przybijaja-piatke-w-salonie-obok-oczyszczacza-dreame-tp20-6897ac92-2da7-4f8a-8567-c02ea952a878.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 84706,
+      "sha256": "f783cbeebf45d67e16ea70edb0f0192ea553bb335c9cde5b63095ee83dd5cff4"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/24795/33135/2-matka-z-corka-w-kuchni-obok-oczyszczacz-dreame-tp20-0785c1a9-3b51-49b9-a767-69217fec2288.jpg",
+      "width": 554,
+      "height": 750,
+      "bytes": 32879,
+      "sha256": "c475c4c2eb48b034f2eb62cafa7752b3890e7cfb4a2a6bad80c09462a96eb03b"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/24795/33135/2-oczyszczacz-dreame-tp20-w-duzym-salonie-138556e3-d70e-435b-b742-9dc9d466abea.jpg",
+      "width": 554,
+      "height": 260,
+      "bytes": 16857,
+      "sha256": "50c75882b5200e2ecb0d3268478d8797c5108535fe593241edbb9eb8bc3940c3"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/24795/33135/3-renderowa-ilustracja-przedstawiajaca-proces-pozbywania-sie-brzydkich-zapachow-na-ciemnym-tle-a4041a82-0b4f-4abd-875a-e6f25dbb84df.jpg",
+      "width": 554,
+      "height": 750,
+      "bytes": 76506,
+      "sha256": "7d695cb8e52127063ae6a25f06dc8ca0a0e28fd177800808c399c136c2734efd"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/24795/33135/3-filtracja-w-oczyszczaczu-powietrza-dreame-tp20-5b143311-b972-49e4-96ba-4ae80f4606a1.jpg",
+      "width": 554,
+      "height": 260,
+      "bytes": 13571,
+      "sha256": "a03c3694e30db757e2b8e7d157ce7f35c6fabbb8663f324730e6426c1ec0ab0d"
+    },
+    {
+      "file": "opis-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://assets.innpro.pl/24795/33135/4-matka-z-dzieckiem-siedza-w-salonie-obok-oczyszczazca-powietrza-dreame-tp20-2c3f4d5f-f63f-4b60-befe-8ef41191fa95.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 81901,
+      "sha256": "d2c4a8bb2073b43aa89570c04b9ec3fd60c936d2eb932a9e1be741774ce461f3"
+    },
+    {
+      "file": "opis-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://assets.innpro.pl/24795/33135/5-filtr-w-dreame-tp20-na-zlotawym-tle-e165cb06-9072-4f1d-b009-37562e644f0c.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 74073,
+      "sha256": "68daf25350866289102915516c65185b6b8c593dae84415eea5ddb893131fa68"
+    },
+    {
+      "file": "opis-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://assets.innpro.pl/24795/33135/6-damska-dlon-wciska-tryb-ai-na-wyswietlaczu-dreame-tp20-efeae6cc-24eb-40dc-b322-38f1984592cc.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 52671,
+      "sha256": "f1a5a2dc96e582224c3bc2667948894686614eb2a3b5959404abc2332e698672"
+    },
+    {
+      "file": "opis-09.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://assets.innpro.pl/24795/33135/7-matka-z-dzieckiem-spi-w-lozku-obok-stoi-oczyszczacz-powietrza-dreame-tp20-81a1af2f-b77b-4cf4-8433-336d88b7d0ad.jpg",
+      "width": 1171,
+      "height": 578,
+      "bytes": 66584,
+      "sha256": "983891b7465186851d7db9da0f4bc15b1e76ec3bfb53ce888f09f0b9933371a3"
+    },
+    {
+      "file": "opis-10.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://assets.innpro.pl/24795/33135/8-kobieta-steruje-oczyszczaczem-powietrza-dreame-tp20-za-pomoca-aplikacji-w-telefonie-f13fd22c-bd15-49c5-835c-200f2054047c.jpg",
+      "width": 554,
+      "height": 508,
+      "bytes": 31222,
+      "sha256": "3de09bd388bf77f8f9b65eee1a630b61e75aa7dcdd11270645708dd0c03e9861"
+    },
+    {
+      "file": "opis-11.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://assets.innpro.pl/24795/33135/9-kobieta-korzysta-z-laptopa-w-biurze-a-obok-stoi-oczyszczacz-powietrza-dreame-tp20-19d609eb-da17-444d-a7a9-2949c8cd8d93.jpg",
+      "width": 554,
+      "height": 508,
+      "bytes": 34333,
+      "sha256": "ca81f038c275fb73e120c70e8651aa0248e1d906bc0f9d3d6d7939aa5f76d6aa"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 1,
+      "sourceUrl": "kopia z repo mediow: odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "note": "logo marki na koniec galerii",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": [
+    {
+      "source": "0-baner-dreame-tp20-…jpg",
+      "reason": "baner karty"
+    },
+    {
+      "source": "oczyszczacz/filtr/aroma-clip/adapter-…jpg",
+      "reason": "elementy „W zestawie” — reguła Dreame: bez drobnicy w galerii"
+    }
+  ]
+}
