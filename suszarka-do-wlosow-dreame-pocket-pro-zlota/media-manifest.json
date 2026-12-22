@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:32:43.956Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-54054-Suszarka-do-wlosow-Dreame-Pocket-Pro-zlota.html",
+  "slug": "suszarka-do-wlosow-dreame-pocket-pro-zlota",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.webp",
+    "produkt-09.webp",
+    "produkt-10.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/2107faf3d7fd29f3ea2e8525104bf4dd/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-zlota-54054_1.jpg",
+      "width": 800,
+      "bytes": 55279,
+      "sha256": "2a0d2bbef24816724cb49bd56ef6d9eb315228185baea09d5096a27ec5925ae7"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/438802881f8ccce3459d7c87cde856d2/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-zlota-54054_6.jpg",
+      "width": 800,
+      "bytes": 52300,
+      "sha256": "9689d0ba21f385b2cdaf3e848b5f1a64e205dd5420d4f8b123b8d05be1cac802"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/726f2b887ba00c360687250109274d75/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-zlota-54054_5.jpg",
+      "width": 800,
+      "bytes": 36949,
+      "sha256": "6c0261833f3cb10e10218da214781905422fa1c420ed94c2fd92bb03bb2105fd"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/8051ab4c654188a24be5771c288f4ea7/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-zlota-54054_8.jpg",
+      "width": 800,
+      "bytes": 58588,
+      "sha256": "5c0242f660364a5480d5805c76fb2fb9191776ed304512e0d06385623f3a0d63"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/38a81c88a647d175b4dccf63419a9ae3/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-zlota-54054_4.jpg",
+      "width": 800,
+      "bytes": 48601,
+      "sha256": "7558f7da9cb34c1301d21d428a98003bd312a7a8a35c4ba3e006e62a5f281f11"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/be3c8a13f8e3616ef6cde4106a4cd504/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-zlota-54054_2.jpg",
+      "width": 800,
+      "bytes": 49546,
+      "sha256": "ee7cc65bed418a2259d13a1711b76ced3514e40a076568ffbe7e2e1a92991254"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/57438a940598425ac176b3db49924af2/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-zlota-54054_7.jpg",
+      "width": 800,
+      "bytes": 48210,
+      "sha256": "50d3b5dea65c450849631aab592a8a60c7d62b300a05e854fd012ed9b4a18f95"
+    },
+    {
+      "file": "produkt-08.webp",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/9a86a2d4e0d74a80a2a44b933162b048/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-zlota-54054_10.webp",
+      "width": 800,
+      "bytes": 38844,
+      "sha256": "3ac7baa2dbc5e1def3427909e29253753008f965af3ea3acc87cacd3d88b0702"
+    },
+    {
+      "file": "produkt-09.webp",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/8da45632fc8a037e252b772f524ca3c5/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-zlota-54054_9.webp",
+      "width": 800,
+      "bytes": 15098,
+      "sha256": "daaef56a6cc60a084675d4356436b2913634c840e5010c8c39655422ea4ec846"
+    },
+    {
+      "file": "produkt-10.webp",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/f89025b37cb5b6d92f2dde07a4858276/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-zlota-54054_11.webp",
+      "width": 800,
+      "bytes": 44080,
+      "sha256": "46973b0c66af388444b7598f8d218574bdb7831feada9304d801778516613f1c"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/17757/23570/dziewczyna%20suszy%20w%C5%82osy%20suszark%C4%85%20Dreame%20Pocket%20Pro%20siedzi%C4%85c%20na%20ziemi,%20obok%20niej%20le%C5%BCy%20pies.jpg",
+      "width": 1171,
+      "bytes": 88525,
+      "sha256": "d56d299e43c0715d3c6535fdabada68c895a5b6144f89153cfd4ffaf5db5454c"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/17757/23570/ciemnow%C5%82osa%20kobieta%20suszy%20w%C5%82osy%20suszark%C4%85%20Pocket%20Pro%20ze%20specjaln%C4%85%20nak%C5%82adk%C4%85%20wyg%C5%82adzaj%C4%85c%C4%85.jpg",
+      "width": 1171,
+      "bytes": 68827,
+      "sha256": "b0e7a52549d0a9c0e0b449776b20c6c0bc75973a9462edb368fe146eca541bcc"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/17757/23570/jasnow%C5%82osa%20kobieta%20kr%C4%99ci%20w%C5%82osy%20suszark%C4%85%20Pocket%20Pro%20ze%20specjaln%C4%85%20nak%C5%82adk%C4%85%20do%20lok%C3%B3w.jpg",
+      "width": 1171,
+      "bytes": 75229,
+      "sha256": "d72a1a4fe8b3b6acfb2e557f5966652a7ffe53b2c41cdaec8400238747bb6317"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/17757/23570/Renderowe%20przedstawienie%20specjalnej%20konstrukcji%20suszarki%20Pocket%20Pro,%20kt%C3%B3ra%20t%C5%82umi%20ha%C5%82as.jpg",
+      "width": 1171,
+      "bytes": 46809,
+      "sha256": "ef0dce67dc900a4b2c59512a72dadc0d9b161486bcdd95ed3eacd6dd76a31e3a"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/17757/23570/renderowe%20przedstawienienie%20dzia%C5%82ania%20czujnika%20NTC,%20kt%C3%B3ry%20chroni%20w%C5%82osy%20przed%20spaleniem.jpg",
+      "width": 1171,
+      "bytes": 48219,
+      "sha256": "a41b29d6fbcd43795516d89d53f10ce80431244d26b0aba71ac8f460f63f27c6"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 16,
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
