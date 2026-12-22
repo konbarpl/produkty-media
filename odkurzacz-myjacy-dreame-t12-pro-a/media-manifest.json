@@ -1,0 +1,119 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T07:18:25.378470+00:00",
+  "sourcePage": "https://global.dreametech.com/products/t12-pro",
+  "slug": "odkurzacz-myjacy-dreame-t12-pro-a",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "MHTML Konrada DREAME T12 Pro-A.mhtml, obraz 035 (61IF0aklSGL)",
+      "note": "554x679 na bialym 800x800, bez powiekszania",
+      "width": 800,
+      "height": 800,
+      "bytes": 54483,
+      "sha256": "b2832b4f4d85887e42392bff1d3b6922626bc11897e02982f9ae733e01a5fbf6"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://global.dreametech.com/cdn/shop/files/t12-pro-item4-big.webp",
+      "note": "stacja, tlo przezroczyste->biale",
+      "width": 1088,
+      "height": 1088,
+      "bytes": 45795,
+      "sha256": "0686e14e83af13a1343b47aa2de4f497e60ca3699d061d5432c4fee0cefb44dd"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://global.dreametech.com/cdn/shop/files/t12-pro-item3-big.webp",
+      "note": "szczotka do czyszczenia, tlo przezroczyste->biale",
+      "width": 1088,
+      "height": 1088,
+      "bytes": 37036,
+      "sha256": "13419b5d5d852b9855293a9a6888c0b8cfd74f0124ecd6f89f3d42d5c53dc047"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "description",
+      "order": 4,
+      "sourceUrl": "https://global.dreametech.com/cdn/shop/files/t12-pro-refresh.webp",
+      "note": "kadr (500, 0, 3100, 2336)",
+      "width": 1600,
+      "height": 1438,
+      "bytes": 241264,
+      "sha256": "5f7351396e7aa6afdcf9030d78caa3a6f6887991a5fd52fc9d89ab074674990a"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "description",
+      "order": 5,
+      "sourceUrl": "https://global.dreametech.com/cdn/shop/files/t12-pro-full.webp",
+      "note": "kadr (1200, 0, 5120, 2160)",
+      "width": 1600,
+      "height": 882,
+      "bytes": 154500,
+      "sha256": "93532ba87bf62d195d2b0fa560cdf481f0454597cf2168e59d074a932a19dfe3"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "description",
+      "order": 6,
+      "sourceUrl": "https://global.dreametech.com/cdn/shop/files/t12-pro-clean.webp",
+      "note": "kadr (900, 0, 3900, 2450)",
+      "width": 1600,
+      "height": 1307,
+      "bytes": 254201,
+      "sha256": "ed867f1ef5356968af8adfdd3a5bd4c019a876ce679bf9ed04f1f24b33680b58"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "description",
+      "order": 7,
+      "sourceUrl": "https://global.dreametech.com/cdn/shop/files/t12-pro-move2.webp",
+      "note": "kadr (30, 30, 1154, 655)",
+      "width": 1124,
+      "height": 625,
+      "bytes": 93708,
+      "sha256": "5ee848c0eee4c129287753c2600d190625679ce8fcff7c941b6861e65aeacbb1"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "description",
+      "order": 8,
+      "sourceUrl": "https://global.dreametech.com/cdn/shop/files/t12-pro-nohair1.webp",
+      "note": "kadr (25, 25, 1127, 561)",
+      "width": 1102,
+      "height": 536,
+      "bytes": 104581,
+      "sha256": "4e43d63a78bc52e7326cd47df1a228a89fdff0a3bf7db3dc4464085ae2598e07"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "repo: odkurzacz-myjacy-dreame-t16-pro-steam",
+      "note": "",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ]
+}
