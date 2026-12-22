@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:50:19.177Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/odkurzacze/ds-6-11952500.html",
+  "slug": "karcher-ds-6-1-195-250-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11952500/mainproduct/6f008ca9-a83b-4f28-85e9-0556295d5b0d/d0.jpg",
+      "width": 1600,
+      "bytes": 293040,
+      "sha256": "7f4fa905be099bbc95921549e0703fdd6235259a30b3e12d454455d897fb43c5",
+      "opis": "packshot całego zestawu na białym tle",
+      "height": 1600
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/bb3e5f36-36b0-4e80-b8d8-ac485be94752.jpg",
+      "width": 2000,
+      "bytes": 126982,
+      "sha256": "39c53af967aadfec16922c791984268d9bafcb2d8606236a71a40b7267e869fb",
+      "opis": "odkurzacz z rurą i ssawką w pozycji parkowania",
+      "height": 2000
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/DS_6000_washbasin_app_3_CI15502x502_1.jpg",
+      "width": 2000,
+      "bytes": 299409,
+      "sha256": "6a3e703aacaffbc8a37ba0eb77a659b623a5e66b26677a9cb125664eb7995efe",
+      "opis": "płukanie zbiornika filtra wodnego pod kranem",
+      "height": 2000
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/daf505fd-0aed-4bab-8987-1f5d8225a382.jpg",
+      "width": 2000,
+      "bytes": 260945,
+      "sha256": "e9bf6e2f70fc6e1d96b3334732ff9dfb6ddabbe4b950e7cac45e65c05ae5062b",
+      "opis": "schemat filtracji: 1 filtr wodny, 2 filtr pośredni, 3 filtr HEPA 13",
+      "height": 2000
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11952500/application/213365/d0.jpg",
+      "width": 1600,
+      "bytes": 587624,
+      "sha256": "5994db58d0d2b9eecdbace316821a9d19e9b6278ac1ad4a5de4da256b4f474c3",
+      "opis": "odkurzanie dywanu w salonie, cała sylwetka",
+      "height": 1065
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11952500/application/213366/d0.jpg",
+      "width": 1600,
+      "bytes": 464275,
+      "sha256": "9c0a40cddce803bc1e9f88846273e53327aff4d26819b0c34ec3a07265bbf143",
+      "opis": "przełączana ssawka podłogowa na dywanie, zbliżenie",
+      "height": 1065
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11952500/application/213369/d0.jpg",
+      "width": 1600,
+      "bytes": 319819,
+      "sha256": "a150cdc4250886d0b218b2ab11cf271c3c7c84328de121db2d8e850cb39df177",
+      "opis": "ssawka do tapicerki na pufie, zbliżenie",
+      "height": 1065
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11952500/application/213371/d0.jpg",
+      "width": 1600,
+      "bytes": 395839,
+      "sha256": "a540f04eefd8483ab75ddf1031bf4e402c33c70245cbfc63eb159f6a8fe35828",
+      "opis": "odkurzanie kanapy ssawką do tapicerki",
+      "height": 1065
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "opis": "logo marki Kärcher",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ],
+  "dropped": 0
+}
