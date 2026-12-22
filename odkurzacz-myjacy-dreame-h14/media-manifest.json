@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T07:20:23.430810Z",
+  "sourcePage": "https://www.dreametech.com/products/h14-wet-and-dry-vacuum",
+  "slug": "odkurzacz-myjacy-dreame-h14",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "opis-06.jpg",
+    "opis-07.jpg",
+    "opis-08.jpg",
+    "opis-09.jpg",
+    "opis-10.jpg",
+    "opis-11.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/H14_f43daee8-6984-4ed5-80a6-0974d784520e.png?v=1782467679&width=1600",
+      "width": 1642,
+      "bytes": 156766,
+      "sha256": "56ea7396a0cd6e601a99ad0edcf2094424bdfc337ee6540d89214b0b102496c8",
+      "note": "biale tlo w miejscu ramki z dodatkiem, przyciete do kwadratu"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/h14-pc-big-image_3.png?v=1716521171&width=1600",
+      "width": 1200,
+      "bytes": 66828,
+      "sha256": "218301ef53f8040a32081af0ad47f6162473c3bbe1f8e9af242741fed845c356",
+      "note": "tlo przezroczyste -> biale, kwadrat"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/h14-pc-frame_17.png?v=1716521060&width=1600",
+      "width": 1488,
+      "bytes": 237555,
+      "sha256": "e54c64535ee3298858f0d5b414be96a6f6e318ede9f9e5820750ad0465a26e2a"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/h14-pc-frame_16.png?v=1716532379&width=1600",
+      "width": 1184,
+      "bytes": 322496,
+      "sha256": "9658a7b20bb4e390d4abbfd7a9c29888f8b28f98004a95def1d8ff411c710942"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/h14-pc-frame_13.png?v=1716186150&width=1600",
+      "width": 1103,
+      "bytes": 187858,
+      "sha256": "cb938d681901af4978eef72b193db5bec4c2334135b95a340ee816d151d0ff8a"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/h14-pc-frame_15.png?v=1716530102&width=1600",
+      "width": 1099,
+      "bytes": 126060,
+      "sha256": "2ea0fa4a193e80a153454f702d1261d0160577ea269ed6051b38458c583c81ff"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/h14-pc-frame_23.png?v=1716532266&width=1600",
+      "width": 1100,
+      "bytes": 132437,
+      "sha256": "fefc00ad7765af95e2ef6df7907d31ba6ad4f546cd0be7a96c6dff69f91b8461"
+    },
+    {
+      "file": "opis-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/H14_M_768_06_1.jpg?v=1717738916&width=1600",
+      "width": 760,
+      "bytes": 76993,
+      "sha256": "0112c59bf225267dad5345d02ba8837aad919a16dbfb3174e374fdbb89dc5927"
+    },
+    {
+      "file": "opis-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/h14-pc-frame_18.png?v=1716532284&width=1600",
+      "width": 1100,
+      "bytes": 257568,
+      "sha256": "6bb19ba31f60fdc74759c51797baeb06c63c1adbeca1e198465983c4bd46a81a"
+    },
+    {
+      "file": "opis-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/h14-pc-frame_19.png?v=1716530561&width=1600",
+      "width": 1600,
+      "bytes": 277275,
+      "sha256": "9590f37d1bec73f4eabfcc7bcaaa21b5f14fd1c081fa3746ba41dc4b0ffb330f"
+    },
+    {
+      "file": "opis-09.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/h14-pc-frame_24.png?v=1716531643&width=1600",
+      "width": 1600,
+      "bytes": 107492,
+      "sha256": "18659d7f4672b118b2600c716dbb23c2442b076cee441279260a1d1b5d38db37"
+    },
+    {
+      "file": "opis-10.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/h14-pc-frame_25.png?v=1716447807&width=1600",
+      "width": 1600,
+      "bytes": 156984,
+      "sha256": "6191f913326a1c752ff1acc060d905240b62decefe825077f8bfe597acc87e7a"
+    },
+    {
+      "file": "opis-11.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://www.dreametech.com/cdn/shop/files/h14-pc-frame_20.png?v=1716186150&width=1600",
+      "width": 760,
+      "bytes": 93681,
+      "sha256": "b832a2c57c4e8ba31ae218d8f443b24f0b69eecc1eb7d9603fb971ce878fab4f"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 99,
+      "sourceUrl": "produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08"
+    }
+  ],
+  "dropped": 39
+}
