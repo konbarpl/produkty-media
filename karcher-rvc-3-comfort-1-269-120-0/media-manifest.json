@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T13:00:00.000Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/roboty-sprzatajace/rvc-3-comfort-12691200.html",
+  "slug": "karcher-rvc-3-comfort-1-269-120-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/12691200/mainproduct/4b4a25ea-bc56-4540-bdde-4dc50c472508/d0.jpg",
+      "width": 1600,
+      "bytes": 147168,
+      "sha256": "fb8a676a03e5a7d5158501e45ce0dfd5f506eff7b5a08fa0d7fc1741818c162b",
+      "opis": "packshot: robot i stacja opróżniająca na białym tle"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/12691200/application/c8a3b138-56fc-4e48-b9f1-2bb424ba0312/d0.jpg",
+      "width": 1600,
+      "bytes": 293194,
+      "sha256": "df86f3c16466427ec0b102d749806781e26d1b907661d40ae5f77b103f95c946",
+      "opis": "robot na granicy twardej podłogi i dywanu"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/12691200/detail/82e47f74-50ce-473a-af4b-6db6adee7bbd/d0.jpg",
+      "width": 1600,
+      "bytes": 220038,
+      "sha256": "afe1b15e22e8098ed989541286b19704bb28e8bb6c6ae5f7cc817af57f7cce71",
+      "opis": "przekrój: stacja odsysa brud z pojemnika robota do worka"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/12691200/detail/c2a1acdd-8dbd-4ae4-b99d-41daa797171f/d0.jpg",
+      "width": 1600,
+      "bytes": 298455,
+      "sha256": "7f263c49812cb96d70b83d6793742cf0c2a651cbe8d72da3dfc470185fe25d97",
+      "opis": "spód robota: ssanie, ściereczka mopująca, szczotka boczna"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/12691200/detail/e93f3161-7308-4f26-8f80-98728f62febe/d0.jpg",
+      "width": 1600,
+      "bytes": 144465,
+      "sha256": "941e4a6d77c77a73afea310a10e9a3ef8a8e3500e340aea4b084d201f04eb105",
+      "opis": "przekrój: zbiornik 2w1 na kurz i wodę oraz ściereczka"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/12691200/detail/4b4245ca-5055-4eb7-8253-8583ed03a07d/d0.jpg",
+      "width": 1600,
+      "bytes": 198829,
+      "sha256": "4295dacdbec2e50ba0922bd24a43b947e2a8994e60eb91043db29a47d58b8823",
+      "opis": "przekrój: szczotka główna i boczna, włosy i kurz"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/12691200/application/1aa78e0c-a920-4002-80d7-42c29794a826/d0.jpg",
+      "width": 1600,
+      "bytes": 539433,
+      "sha256": "b71bdebdaab7ab7ab51b9c27ecc76f62a7b22d2ab0e891ae84a3cea18eea3594",
+      "opis": "robot zbiera okruchy z dywanu o krótkim włosiu"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/12691200/application/c56ddebc-844e-42d3-98e2-e4d286dead85/d0.jpg",
+      "width": 1600,
+      "bytes": 491650,
+      "sha256": "1c675ca977f41b7afb1c6b25c2cf1f04c307a350ebe5d1971f69d3df9251aa4b",
+      "opis": "robot wjeżdża pod mebel na podłodze drewnianej"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/12691200/application/17d09d32-e58f-4992-89b5-4014e98840ac/d0.jpg",
+      "width": 1600,
+      "bytes": 719154,
+      "sha256": "01f080745335b199a4fe90e898fac1c8242b81250f003b0ed7ed57b0d4efc14d",
+      "opis": "obszar pominięty: dywan oznaczony siatką, robot jedzie obok"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "width": 1200,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "opis": "logo Kärcher",
+      "height": 300,
+      "inkRatio": 0.299
+    }
+  ]
+}
