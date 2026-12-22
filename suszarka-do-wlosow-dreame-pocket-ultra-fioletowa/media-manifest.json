@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:30:11.581Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-55122-Suszarka-do-wlosow-Dreame-Pocket-Ultra-fioletowa.html",
+  "slug": "suszarka-do-wlosow-dreame-pocket-ultra-fioletowa",
+  "galleryOrder": [
+    "produkt-01.png",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "produkt-06.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.png",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/15d08f0d16e3a6ac6a492cd8dd0b6264/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Ultra-fioletowa-55122_1_13.png",
+      "width": 800,
+      "bytes": 221973,
+      "sha256": "d76f258dc8d4635747e08aa40beb196dda1fdd31cc4347ca285e734fbf5e8a60"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/ebea82c2e3df3b4c44c4ee2ad18bad21/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Ultra-fioletowa-55122_8.webp",
+      "width": 800,
+      "bytes": 16144,
+      "sha256": "af6261e2d9374bcd4a5b251070b8fa75ff978426f34b78219ea46559e481a774"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/5b5d2ad21a9e9baad1d1e3e9175273b1/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Ultra-fioletowa-55122_6.webp",
+      "width": 800,
+      "bytes": 9608,
+      "sha256": "1d487e3f238f897099aa4eeac0f287001a94a3c1fcca001e65f269dc758ca191"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/38dd28d62efd4fc59655d0e9a5550f76/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Ultra-fioletowa-55122_7.webp",
+      "width": 800,
+      "bytes": 22136,
+      "sha256": "5cffc96240e712eb20e9c0e066fc5f128aa54ffa55a55ddc4071826542e6e634"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/a28f23e059d259346efc00754d42d152/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Ultra-fioletowa-55122_9.webp",
+      "width": 800,
+      "bytes": 16616,
+      "sha256": "87fd4524678a25018bec66176addc875508808418bdd0837c7ec583cc163f7b9"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://assets.innpro.pl/18227/24373/suszarka.jpg",
+      "width": 800,
+      "bytes": 13813,
+      "sha256": "0c81316ee709c533a4a9bb34b56127880ee9fddcaa858b6edb5844af81b38a4d"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/18227/24373/kobieta-chowa-suszarke-pocket-ultra-do-torebki.jpg",
+      "width": 1171,
+      "bytes": 83973,
+      "sha256": "f04e19de2afd1b31466bf6d0f7ed7af95110b27c3400fb91c0a59953a2ba15ba"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/18227/24373/kobieta-wygladza-wlosy-suszarka-pocket-ultra.jpg",
+      "width": 1171,
+      "bytes": 42055,
+      "sha256": "c983d6adad483aa146794fac5468feb1d68d6572fc72315a92b1666e7c364082"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/18227/24373/zestaw-suszarka-pocket-ultra-na-fioletowym-tle.jpg",
+      "width": 1171,
+      "bytes": 53000,
+      "sha256": "3ec0afff22d206ada3a8bec8dff0fd3dc4e9fbbccda6d0954788d5160d83e9b6"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
