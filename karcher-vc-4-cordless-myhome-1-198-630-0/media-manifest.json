@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:36:51.488Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/odkurzacze/vc-4-cordless-myhome-11986300.html",
+  "slug": "karcher-vc-4-cordless-myhome-1-198-630-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11986300/mainproduct/209576/d0.jpg",
+      "width": 1600,
+      "bytes": 164122,
+      "sha256": "5fab9bc36af4896c167f2442b34c23f7656dd0fbc10121c563cca524e614aa26",
+      "opis": "odkurzacz, uchwyt scienny, ssawka szczelinowa, ssawka 2 w 1 - bialy packshot",
+      "subtype": "packshot"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11986300/application/191960/d0.jpg",
+      "width": 1600,
+      "bytes": 949691,
+      "sha256": "7a5b09edd367c2ed6f18e2aa32da0a3d874e1c822bfebdec33ee4ab68edb8924",
+      "opis": "odkurzanie drewnianej podlogi, cale urzadzenie z bliska",
+      "subtype": "application"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11986300/application/191951/d0.jpg",
+      "width": 1600,
+      "bytes": 474997,
+      "sha256": "6a09090f88ca1ea4b8e50c52da258d7f61fb85818cf48d6a0a3b76e003e0b1a1",
+      "opis": "odkurzanie dywanu w salonie",
+      "subtype": "application"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11986300/application/191948/d0.jpg",
+      "width": 1600,
+      "bytes": 459445,
+      "sha256": "ba9ffad89ec8c9a226bedfea8c90333aab8e9e01d313c07550c4c2d2d29f1ff6",
+      "opis": "odkurzanie podlogi w kuchni pod barem",
+      "subtype": "application"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11986300/application/191964/d0.jpg",
+      "width": 1600,
+      "bytes": 542559,
+      "sha256": "8ee15bd00c34ce2d3eaac20d40a5b82ef6fa634b6a56b876c19d7625dcd6030e",
+      "opis": "ssawka podlogowa pod sofa",
+      "subtype": "application"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11986300/application/191954/d0.jpg",
+      "width": 1600,
+      "bytes": 465879,
+      "sha256": "3ab4cf9e95ed30403a9c9ac8ff86f523cac5e3fcc6e7ee97ad40b7beb35ddb7f",
+      "opis": "odkurzanie sofy bez rury, tryb reczny",
+      "subtype": "application"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 7,
+      "sourceUrl": "repo: karcher-ad-2-1-629-711-0/logo-karcher.jpg (plotno 1200x300)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ],
+  "dropped": 0
+}
