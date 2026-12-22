@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:30:08.445Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-55121-Suszarka-do-wlosow-Dreame-Pocket-Ultra-biala.html",
+  "slug": "suszarka-do-wlosow-dreame-pocket-ultra-bialo-rozowa",
+  "galleryOrder": [
+    "produkt-01.png",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.png",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/7e4aecbbb6cb60e70baf32bd46dd194c/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Ultra-biala-55121_2_13.png",
+      "width": 800,
+      "bytes": 245634,
+      "sha256": "90a1f8e98bfe5f0806f0bfe42585c4d6758e68e6385b333d5f1c9a20c3d59acb"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/b04a31dc7850f43c1b37b34cd424cf5c/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Ultra-biala-55121_8.webp",
+      "width": 800,
+      "bytes": 13450,
+      "sha256": "ad4e3be1ddc063f79df8a06d6c6eddb74b786aa46d18b343cf318449542212b9"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/ecfba235b5f5c559ea7bc76b1ab435dc/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Ultra-biala-55121_9.webp",
+      "width": 800,
+      "bytes": 13424,
+      "sha256": "b790aee42a8774ea6d1bc45556e69af0859cdd841308aa1621e9812f57c7be80"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/e0ad2ba745ca6af9b5667ef7d16e5005/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Ultra-biala-55121_7.webp",
+      "width": 800,
+      "bytes": 18778,
+      "sha256": "9be6cd3168d05085960004dd8f18a1fade90158542b36ba2bbf0579ea0a00a6a"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/eeb82838c40712589f8c2381b552ae78/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Ultra-biala-55121_6.webp",
+      "width": 800,
+      "bytes": 13582,
+      "sha256": "8393e90daf7f2b03bcc911e575e380ae1b6096d4cd36d6c33ad7625f96118314"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/18233/24370/Suszarka do włosów Dreame Pocket Ultra (biała) wkładana do torebki przez dziewczynę z długimi czarnymi włosami, ubraną w białą bluzkę, w tle salon.jpg",
+      "width": 1171,
+      "bytes": 48317,
+      "sha256": "8118df07cbdae7482096eae1be0c1e89df1944ef8d2f30a99aa59ac978df4698"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/18233/24370/Suszarka do włosów Dreame Pocket Ultra (biała)  wkładana do torebki przez kobietę, która ma na sobie ubraną sportową bluzkę, całość pokazana w jasnym oświetleniu.jpg",
+      "width": 1171,
+      "bytes": 32868,
+      "sha256": "75bae4edd6cf3ae5427221613687531eabeda044e8d05464f9c5fd70356a15e8"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
