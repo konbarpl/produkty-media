@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:29:56.304Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-54609-Suszarka-do-wlosow-Dreame-Miracle-Pro.html",
+  "slug": "suszarka-do-wlosow-dreame-miracle-pro",
+  "galleryOrder": [
+    "produkt-01.png",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "produkt-06.webp",
+    "produkt-07.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "opis-06.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.png",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/e34d1b7a7444c2b4472266f184201764/pol_pl_Suszarka-do-wlosow-Dreame-Miracle-Pro-54609_1_13.png",
+      "width": 800,
+      "bytes": 412988,
+      "sha256": "4bc412108fcfed8f7a40a8da71103e9266d89a79cdb9b0c7f18cfdca6203e847"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/152b4b817bdb3c74b3990d77a1082efe/pol_pl_Suszarka-do-wlosow-Dreame-Miracle-Pro-54609_1.webp",
+      "width": 800,
+      "bytes": 24816,
+      "sha256": "4c10bb02be69a1ae973ae1c34b66d42a1e96978f57e709f247bd6eaf8aae464a"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/9f360add2ace21c26ea423667a42c7c9/pol_pl_Suszarka-do-wlosow-Dreame-Miracle-Pro-54609_2.webp",
+      "width": 800,
+      "bytes": 25992,
+      "sha256": "5dd67ce28e98fed63d759b4e1a7bdba1542eb12e20ccaf878f9de9d8a0ebb11f"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/f876c79d65037e101aab6e80b7f0cbf4/pol_pl_Suszarka-do-wlosow-Dreame-Miracle-Pro-54609_3.webp",
+      "width": 800,
+      "bytes": 25398,
+      "sha256": "bdef3d51864a078189469adb809f4b8a4d98289951b184e5a14a26241cb7e3a3"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/1ce5b75dc2a3350536ced7533e073b23/pol_pl_Suszarka-do-wlosow-Dreame-Miracle-Pro-54609_4.webp",
+      "width": 800,
+      "bytes": 19624,
+      "sha256": "931134081521999d199553e34fdec7e40ce906d649fa843a188adfe9ab5749cb"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/5ecf73421e15f1469a55e7da3bfbe737/pol_pl_Suszarka-do-wlosow-Dreame-Miracle-Pro-54609_5.webp",
+      "width": 800,
+      "bytes": 26668,
+      "sha256": "c1801b4cbcfd25c32b4612964c1ce2436875d6bc94a09792b588112a949652d1"
+    },
+    {
+      "file": "produkt-07.webp",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/73dd9dd113c32c0377e1719fe9d9cf06/pol_pl_Suszarka-do-wlosow-Dreame-Miracle-Pro-54609_6.webp",
+      "width": 800,
+      "bytes": 27134,
+      "sha256": "a23d20fc49e65d68fdc9636287ca0c79f02b7169575a0710568ffce47b42e110"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/17950/23983/Kobieta%20siedz%C4%85ca%20na%20bia%C5%82ej%20wannie%20suszy%20swoje%20kr%C4%99cone%20w%C5%82osy%20suszark%C4%85%20Dreame%20Miracle%20Pro.jpg",
+      "width": 1171,
+      "bytes": 86643,
+      "sha256": "1c6020ffe5273f62cbf5cdb3cf1f4952852c6d65d26f2997f17ce33ee6c7c793"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/17950/23983/Kobieta%20w%20br%C4%85zowej%20sukience%20patrzy%20w%20lustro%20i%20suszy%20swoje%20w%C5%82osy%20suszark%C4%85%20Dreame%20Miracle%20Pro.jpg",
+      "width": 1171,
+      "bytes": 83222,
+      "sha256": "f625e793120723835e73511f529518efe591d72eb53a2a20028f4a7466eca08c"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/17950/23983/Kobieta%20k%C5%82adzie%20suszark%C4%99%20Dreame%20Miracle%20Pro%20na%20szklanym%20stoliku.jpg",
+      "width": 1171,
+      "bytes": 78796,
+      "sha256": "11e487e63cbe53eb63d5138c4ecf8ee505d6dfc0b34ffb13548fed2531a20c79"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/17950/23983/Kobieta%20opieraj%C4%85ca%20si%C4%99%20o%20toaletk%C4%99%20stylizuje%20swoje%20w%C5%82osy%20suszark%C4%85%20Dreame%20Miracle%20Pro.jpg",
+      "width": 1171,
+      "bytes": 70783,
+      "sha256": "0764dca7005430d9b315177d3451f7745f1c58aad2446120d2ee60242ce82acb"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/17950/23983/Kobieta%20z%20d%C5%82ugimi%20br%C4%85zowymi%20w%C5%82osami%20korzysta%20z%20suszarki%20Dreame%20Miracle%20Pro.jpg",
+      "width": 1171,
+      "bytes": 70943,
+      "sha256": "8581d664be12e83f1917fe942e1347ef4de9870a7808337ca67add75c77d585b"
+    },
+    {
+      "file": "opis-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://assets.innpro.pl/17950/23983/Kobieta%20w%20ciemnych%20kr%C4%99conych%20w%C5%82osach%20korzystaj%C4%85ca%20z%20suszarki%20Dreame%20Miracle%20Pro.jpg",
+      "width": 1171,
+      "bytes": 75546,
+      "sha256": "2c37a4a7a3f1381ed4744df275cd1b5b3d499056d2619eaa45a64a22da2ebefb"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 5
+}
