@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:30:01.869Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-55915-Suszarka-do-wlosow-Dreame-Pilot.html",
+  "slug": "suszarka-do-wlosow-dreame-pilot",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/9c8975162da887a608a0b7e8a5a79fcd/pol_pl_Suszarka-do-wlosow-Dreame-Pilot-55915_10.webp",
+      "width": 800,
+      "bytes": 24030,
+      "sha256": "88be0bf97564a397a298382122abb30398700ccac8a4db3e675ece4eb720d737"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/fbaca293d6c859de1d455c046bcab4fd/pol_pl_Suszarka-do-wlosow-Dreame-Pilot-55915_6.webp",
+      "width": 800,
+      "bytes": 21600,
+      "sha256": "24b4e33a851cdd23c8b40a46c5d9bad2b45764bd7df2e04d1a2822ad5eb09ebc"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/d1ab307dd887135598ed31b858f41a19/pol_pl_Suszarka-do-wlosow-Dreame-Pilot-55915_7.webp",
+      "width": 800,
+      "bytes": 25824,
+      "sha256": "58b7889039b95d551f54806ce47d5cc94879e715cc381338dccc6f6141fc5a13"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/f374c00a8f8403032a59be2eb4b3b346/pol_pl_Suszarka-do-wlosow-Dreame-Pilot-55915_8.webp",
+      "width": 800,
+      "bytes": 17330,
+      "sha256": "7abc1f74c800ab85635a14c7850d8f8d77de05b469470bcd6e1aa492833f5e41"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/6e836723fdd8022ed13ea956d7033582/pol_pl_Suszarka-do-wlosow-Dreame-Pilot-55915_9.webp",
+      "width": 800,
+      "bytes": 22894,
+      "sha256": "0feffda721e0064cf0635724ea68374ca9e4de61b71427a38bd52166e1a09e4d"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/18549/24680/Suszarka%20do%20w%C5%82os%C3%B3w%20Dreame%20Pilot%20z%20kt%C3%B3rej%20korzysta%20dziewczyna%20z%20w%C5%82osami%20afro%2C%20siedz%C4%85ca%20na%20kanapie%20w%20salonie%2C%20w%20%C5%9Bwietle%20dnia%20codziennego.jpg",
+      "width": 1171,
+      "bytes": 91330,
+      "sha256": "c785d233d1043c12156d7d7b61bfff242b879954e6e880b93d17bf5971936f9e"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/18549/24680/Suszarka%20do%20w%C5%82os%C3%B3w%20Dreame%20Pilot%20z%20kt%C3%B3rej%20korzysta%20kobieta%20trzymaj%C4%85ca%20w%20r%C4%99ku%20telefon%20z%20aplikacj%C4%85%20z%20suszarki.jpg",
+      "width": 1171,
+      "bytes": 75994,
+      "sha256": "1be3a4616e04a59efcb2050f0fd625eb306026df10ce3b90aec4351f4b453f69"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/18549/24680/Suszarka%20do%20w%C5%82os%C3%B3w%20Dreame%20Pilot%20u%20kt%C3%B3rej%20wida%C4%87%20wn%C4%99trze%20dzia%C5%82aj%C4%85cego%20urz%C4%85dzenia.jpg",
+      "width": 1171,
+      "bytes": 38455,
+      "sha256": "5fee61ee8cc453255215dd1f3dcf411588de8a259cda0aed5933720be2973e24"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/18549/24680/Suszarka%20do%20w%C5%82os%C3%B3w%20Dreame%20Pilot%20z%20kt%C3%B3rej%20korzysta%20m%C4%99%C5%BCczyzna%20susz%C4%85c%20sobie%20w%C5%82osy%20w%20salonie.jpg",
+      "width": 1171,
+      "bytes": 52557,
+      "sha256": "4f991cba91a3ea3c799eacecdff8a591d21ee4d540bf7fda86e3dded9ac2d226"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/18549/24680/Suszarka%20do%20w%C5%82os%C3%B3w%20Dreame%20Pilot%20z%20kt%C3%B3rej%20korzysta%20dziewczyna%20siedz%C4%85ca%20na%20kanapie%2C%20wida%C4%87%20pod%C5%9Bwietlone%20powietrze%20wydobywaj%C4%85ce%20si%C4%99%20z%20suszarki.jpg",
+      "width": 1171,
+      "bytes": 62605,
+      "sha256": "3de69e6194d28336daa3a51a5522a1e87a5075c5c23c2812981edfd7885f776a"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 9
+}
