@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:37:08.039Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-57129-Air-Fryer-Dreame-Tasti-PT60-zielony.html",
+  "slug": "air-fryer-dreame-pt60-zielony",
+  "galleryOrder": [
+    "produkt-01.png",
+    "produkt-02.png",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "produkt-06.webp",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.png",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/d2bf2b1d0571941061de506e5b8d7d57/pol_pl_Air-Fryer-Dreame-Tasti-PT60-zielony-57129_10.png",
+      "width": 800,
+      "bytes": 553417,
+      "sha256": "71b903f886e0bc08a1d17204b474e3dca39b7b65ba19b46bef53b01b20615b19"
+    },
+    {
+      "file": "produkt-02.png",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/cac07f249e06ea2b03bce05f46369da7/pol_pl_Air-Fryer-Dreame-Tasti-PT60-zielony-57129_9.png",
+      "width": 800,
+      "bytes": 606771,
+      "sha256": "aa633dd81446276a1c47ca8b7e72934ed972d9037ed4d79448aeec180cb96c1b"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/ecb96b20739c296007554c6cc606e59f/pol_pl_Air-Fryer-Dreame-Tasti-PT60-zielony-57129_5.webp",
+      "width": 800,
+      "bytes": 40758,
+      "sha256": "b11ff72c64fcb70a962b76d1a41e22e0f1ff1a51fe410378149f9453d24da4a2"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/1be89d5ff8151c8329b33db7e5f1df4c/pol_pl_Air-Fryer-Dreame-Tasti-PT60-zielony-57129_6.webp",
+      "width": 800,
+      "bytes": 43432,
+      "sha256": "58b2964adf35f4695f9b862bf002fdc00a86aab4cd1667554f725fe9e9f13182"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/3b5a9387532b7dec98b110006398c6cb/pol_pl_Air-Fryer-Dreame-Tasti-PT60-zielony-57129_7.webp",
+      "width": 800,
+      "bytes": 65598,
+      "sha256": "312bd61eae7e8b2aeabb83d71891dfeaefac127d4129500c88579f7b3b37c720"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/695561ad8ea34b098c670e81329f3d48/pol_pl_Air-Fryer-Dreame-Tasti-PT60-zielony-57129_8.webp",
+      "width": 800,
+      "bytes": 33318,
+      "sha256": "b7f5f555ddd6999bc40fc27a64f8d0523cf6d76dbb0d6333e06540b01562d522"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 1,
+      "sourceUrl": "repo: odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
