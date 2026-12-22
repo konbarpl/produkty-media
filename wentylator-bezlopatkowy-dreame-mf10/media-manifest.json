@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T11:53:37.091Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-59801-Wentylator-bezlopatkowy-Dreame-MF10.html",
+  "slug": "wentylator-bezlopatkowy-dreame-mf10",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/113a1a4a421557f40d589adf95bdfe79/pol_pl_Wentylator-bezlopatkowy-Dreame-MF10-59801_9.webp",
+      "width": 800,
+      "bytes": 21180,
+      "sha256": "abaf8bc0455eba0b1cd94612eefda06a0faa503821d77ab4c6de65f5abff768d"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/e5c21599e985dff6bd0ee755b14c3dde/pol_pl_Wentylator-bezlopatkowy-Dreame-MF10-59801_8.webp",
+      "width": 800,
+      "bytes": 17788,
+      "sha256": "5fc4bc1ffae87f59c2ec3e5d5af92e7999cb47e1b89df2e5df6c12d02cf6ac93"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/542e82723c24ae9d9cb953c07cea6d61/pol_pl_Wentylator-bezlopatkowy-Dreame-MF10-59801_7.webp",
+      "width": 800,
+      "bytes": 22364,
+      "sha256": "f0ce6d2529decbe8ee32193a747f1605ef601160ff3e80bb77da1a9b968e3015"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/39089a1b2e5c0be2189407850980b411/pol_pl_Wentylator-bezlopatkowy-Dreame-MF10-59801_10.webp",
+      "width": 800,
+      "bytes": 11766,
+      "sha256": "06783f2374569544d14e90fb64e19f843828de580dcb3a964ab3016ab073976e"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/420aece5ded2cbc793d502f5127618e1/pol_pl_Wentylator-bezlopatkowy-Dreame-MF10-59801_6.webp",
+      "width": 800,
+      "bytes": 22208,
+      "sha256": "e9cf0968b4b2fb903c92b9d06ee50c6eb4d11ea6ca4433c0bb5889893f0eabd7"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/20795/27768/Dreame__banerr.jpg",
+      "width": 1171,
+      "bytes": 105575,
+      "sha256": "0985e0af6828cfc9d4f19d73ae21e0eab3feb55e8fb05bcb9c144b9090fa9f9c"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/20795/27768/Wentylator%20bez%C5%82opatkowy%20Dreame%20MF10%20ch%C5%82odz%C4%85cy%20ludzi%20w%20salonie%20w%20ciep%C5%82y%20dzie%C5%84.jpg",
+      "width": 1171,
+      "bytes": 231320,
+      "sha256": "56935ba381eab5b619c5d44095f1b2ae20889d8922c906542b3b1649713157ec"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/20795/27768/Wentylator%20bez%C5%82opatkowy%20Dreame%20MF10%20ch%C5%82odz%C4%85cy%20cz%C5%82owieka%20w%20salnie.jpg",
+      "width": 1171,
+      "bytes": 238498,
+      "sha256": "309b685b25c46b88f84511452d373175c46a4eb91173dca65569a3607ad91cc1"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/20795/27768/Wentylator%20bez%C5%82opatkowy%20Dreame%20MF10%20ustawiamny%20przez%20czlowieka.jpg",
+      "width": 1171,
+      "bytes": 227186,
+      "sha256": "07e5fb79f275233c9f6e6d28c867c07d4a9a48efe6fdc87e8d4d368fa346ef86"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/20795/27768/Wentylator%20bez%C5%82opatkowy%20Dreame%20MF10%20w%20pokoju%20z%20jesieni%C4%85%20za%20oknem.jpg",
+      "width": 1171,
+      "bytes": 101164,
+      "sha256": "9e117fff7bd64601a9b6676349b3426b9c0ae864f907405d708b0b6d5adf696b"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 4
+}
