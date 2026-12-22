@@ -8,6 +8,12 @@
     "produkt-02.jpg",
     "produkt-03.jpg",
     "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
     "logo-karcher.jpg"
   ],
   "files": [
@@ -52,9 +58,69 @@
       "opis": "odkurzanie okruchów z fotela auta ssawką do tapicerki (na sucho)"
     },
     {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812310/application/b9ccc4a6-1f50-4811-80ae-2040b535865b/d0.jpg",
+      "width": 1600,
+      "bytes": 261792,
+      "sha256": "16ead0f6bcd707795f28aca8858eb775e88e8ec2b6fa3422cf0c0cff4ac47f6f",
+      "opis": "zbliżenie: pranie jasnej kanapy dyszą piorącą do tapicerki, widać brudną wodę"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812310/application/333e68fe-0ddb-46f4-9848-e447e932e64e/d0.jpg",
+      "width": 1600,
+      "bytes": 447686,
+      "sha256": "12daf00efb5dc7afb9564c5761a96a715c96807bc49b0d2af5d7acaf14b30714",
+      "opis": "pranie szczeliny między siedziskiem a oparciem fotela auta, plan szeroki"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812310/application/b59c2dff-f907-49b6-b937-cbcffdee3b0e/d0.jpg",
+      "width": 1600,
+      "bytes": 514617,
+      "sha256": "b0d4bf2e71c8350a60e917879ecdb6ccda51659e0519eea0417788181569cad7",
+      "opis": "pranie szczeliny kanapy"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812310/application/9eb22ccb-d62d-4298-a6ec-1ba3d65ae959/d0.jpg",
+      "width": 1600,
+      "bytes": 429999,
+      "sha256": "a3981602a054b273f31fbffbbe26be307ffbd5020c184549121a0efdbea3c5cd",
+      "opis": "odkurzanie szczeliny fotela auta, zbliżenie"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812310/application/5a7b88f7-5cc0-420a-8006-8b67661c3ed3/d0.jpg",
+      "width": 1600,
+      "bytes": 360251,
+      "sha256": "df472908a6975dbd1a11afeb69f38b085708726f173926d10fde576b05a83a1c",
+      "opis": "odkurzanie szczeliny kanapy, zbliżenie"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812310/application/a5cf7a4e-3bbf-49e6-abb2-0a28e6af2df1/d0.jpg",
+      "width": 1600,
+      "bytes": 415762,
+      "sha256": "6e827bd29c341c086a0913ef9e048b267ec6cf31e6b46cf22955787f67c2a6e2",
+      "opis": "zbieranie okruchów z pufy"
+    },
+    {
       "file": "logo-karcher.jpg",
       "kind": "logo",
-      "order": 5,
+      "order": 11,
       "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
       "opis": "logo marki Kärcher",
       "width": 1200,
