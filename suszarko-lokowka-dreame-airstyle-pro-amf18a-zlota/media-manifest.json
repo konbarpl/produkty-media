@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:24:47.670Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-51100-Suszarka-lokowka-do-wlosow-Dreame-AirStyle-Pro.html",
+  "slug": "suszarko-lokowka-dreame-airstyle-pro-amf18a-zlota",
+  "galleryOrder": [
+    "produkt-05.webp",
+    "produkt-03.webp",
+    "produkt-01.webp",
+    "produkt-04.webp",
+    "produkt-10.webp",
+    "produkt-06.webp",
+    "produkt-02.webp",
+    "produkt-07.webp",
+    "produkt-08.webp",
+    "produkt-09.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/329071c5762c6180932abf5ae4b89a81/pol_pl_Suszarka-lokowka-do-wlosow-Dreame-AirStyle-Pro-51100_11.webp",
+      "width": 800,
+      "bytes": 25072,
+      "sha256": "58d5265c77948bceb1fce9fc8a3e2e354bffea01685068a02922d77e639a8e38"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/2faf243b81e918752fc21d6331371ed7/pol_pl_Suszarka-lokowka-do-wlosow-Dreame-AirStyle-Pro-51100_12.webp",
+      "width": 800,
+      "bytes": 22792,
+      "sha256": "e624122e489150c5457e0055925cc3a714e374661a936b5a615c699d1d7a8d4c"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/651b4153f04b632d72590d82d2b38c46/pol_pl_Suszarka-lokowka-do-wlosow-Dreame-AirStyle-Pro-51100_13.webp",
+      "width": 800,
+      "bytes": 21278,
+      "sha256": "5f35b807e747e8dc9719aae1b5382f8144af7a94deb00a25271c4e499c09a081"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/b6c8b062bb16baef0288ecd2b64e5d63/pol_pl_Suszarka-lokowka-do-wlosow-Dreame-AirStyle-Pro-51100_14.webp",
+      "width": 800,
+      "bytes": 29536,
+      "sha256": "669e2727a10acfe7eaeffd95bc61a5126e9369326cb597d16f94bceadbba48c7"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/ee0f54db6bb11a37b3cbe3a4d5c8a048/pol_pl_Suszarka-lokowka-do-wlosow-Dreame-AirStyle-Pro-51100_15.webp",
+      "width": 800,
+      "bytes": 48320,
+      "sha256": "9845f82168674c873c25ac5f3e2577bd1a337d28675d1b2eb6e02423ce2f85de"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/2136deac9701cd210e1e4836952fe96f/pol_pl_Suszarka-lokowka-do-wlosow-Dreame-AirStyle-Pro-51100_16.webp",
+      "width": 800,
+      "bytes": 30958,
+      "sha256": "ffccc11da2545f8c6888291bd4c1aee991dfae2dbda119683cc78ba4141eb777"
+    },
+    {
+      "file": "produkt-07.webp",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/dc1b42d2e4d5d8f1070062e0a3587954/pol_pl_Suszarka-lokowka-do-wlosow-Dreame-AirStyle-Pro-51100_17.webp",
+      "width": 800,
+      "bytes": 26298,
+      "sha256": "f375415ee17b8ec7838635405f99e1573bdb6e221df7f333621101193b194e0f"
+    },
+    {
+      "file": "produkt-08.webp",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/879e1b292f7f25313479d11f9e1da34b/pol_pl_Suszarka-lokowka-do-wlosow-Dreame-AirStyle-Pro-51100_18.webp",
+      "width": 800,
+      "bytes": 27276,
+      "sha256": "d3ac1598f35454cdc61efb9e468dda5b455f9b0b1510af06fb5991ba0a1bd550"
+    },
+    {
+      "file": "produkt-09.webp",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/9b27920b7b0bddc9e331b1de59dcc0ca/pol_pl_Suszarka-lokowka-do-wlosow-Dreame-AirStyle-Pro-51100_19.webp",
+      "width": 800,
+      "bytes": 26230,
+      "sha256": "2d436be18b5218f4cea44ce67e4ceeace5e9e6556164973af3addb3f3a35b9f6"
+    },
+    {
+      "file": "produkt-10.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/17235e9ce84a6a66705f046ed755b91a/pol_pl_Suszarka-lokowka-do-wlosow-Dreame-AirStyle-Pro-51100_20.webp",
+      "width": 800,
+      "bytes": 26082,
+      "sha256": "1b4d36b63206ac8262f1535389d332a13aee6b6b43adecde407ddd923b607e22"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://assets.innpro.pl/13317/16408/Suszarka%20do-w%C5%82osow-Dreame-Air-Style-Pro.jpg",
+      "width": 1171,
+      "bytes": 58154,
+      "sha256": "9775e22817d87060808ab82fd25f8dba823a572926ed81a8234dca02db12beed"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 12,
+      "sourceUrl": "https://assets.innpro.pl/13317/16408/okragla%20szczotka-nadaje-wlosom-objetosci.jpg",
+      "width": 1171,
+      "bytes": 46966,
+      "sha256": "6c44ddd7f62873b4ab6639b4a81ea950c3aa05d2e4bcf9cfb560ad7f17a65d08"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "order": 13,
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 18
+}
