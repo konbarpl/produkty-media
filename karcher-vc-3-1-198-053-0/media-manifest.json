@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:34:16.523Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/odkurzacze/vc-3-11980530.html",
+  "slug": "karcher-vc-3-1-198-053-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11980530/mainproduct/213421/d0.jpg",
+      "width": 1600,
+      "bytes": 250559,
+      "sha256": "ada597fdb8ead3de5f7e82c1e29402c8fb7ca747877ff82c68eec466cbcc37a6",
+      "opis": "packshot całego zestawu na białym tle",
+      "height": 1600
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11980530/application/213423/d0.jpg",
+      "width": 1600,
+      "bytes": 356798,
+      "sha256": "18d00f47842125144cb36afcc6f3385576ab103d5f974ea43a15228fe52f62cf",
+      "opis": "odkurzanie twardej podłogi w salonie",
+      "height": 1067
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/0e47a5f9-2721-4719-afab-3113944d1fe9.jpg",
+      "width": 2000,
+      "bytes": 107589,
+      "sha256": "18b61fa1e93d03643c512224a0b0e61ff58eb4b2267738f246903a4577da3c60",
+      "opis": "rozłożony moduł zbiornika i cyklonów",
+      "height": 2000
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/9754019_det_01502x502.jpg",
+      "width": 2000,
+      "bytes": 203165,
+      "sha256": "8f4440ed45d1e7b64a43ba0f32d62f795b8bc6e4bae203b889351f1a8a935d0c",
+      "opis": "filtr HEPA 13",
+      "height": 2000
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/VC_sofa_app_1502x502.jpg",
+      "width": 2000,
+      "bytes": 292025,
+      "sha256": "6258c3dc2d59d096c9a910d83bf9ee2b46f2074f031502545e472ee04300ffa7",
+      "opis": "miękka ssawka szczotkowa na kanapie",
+      "height": 2000
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11980530/application/67921/d0.jpg",
+      "width": 1600,
+      "bytes": 390996,
+      "sha256": "2991cf880e526fa242cd603e33e9fa5ba60de2e7ddeea009987c3439b46183c8",
+      "opis": "miękka ssawka szczotkowa na zasłonie",
+      "height": 2133
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/11980530/application/213426/d0.jpg",
+      "width": 1600,
+      "bytes": 1071317,
+      "sha256": "c59722308ff72923f2033ab12b764390f3e53d63158405674ed21d714c96a6fd",
+      "opis": "odkurzanie drewnianej podłogi w garderobie",
+      "height": 2405
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "opis": "logo marki Kärcher",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ],
+  "dropped": 0
+}
