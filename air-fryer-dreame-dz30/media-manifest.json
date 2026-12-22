@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:36:42.228Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-55953-Air-Fryer-Dreame-DZ30-czarny.html",
+  "slug": "air-fryer-dreame-dz30",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/7e6cdeab6bac09116cc958e4325e2320/pol_pl_Air-Fryer-Dreame-DZ30-czarny-55953_9.webp",
+      "width": 800,
+      "bytes": 40872,
+      "sha256": "89250056ceb3ded46d525bee36f80c83cbc5163f3d34bc1ef202180073601fca",
+      "desc": "packshot na białym tle, czarny, ustawienie 3/4 z lewej: oba kosze wsunięte, okienka, panel, jasne uchwyty (zdjęcie główne karty)",
+      "height": 800
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/feac0f315cc55b28714365d77450ab97/pol_pl_Air-Fryer-Dreame-DZ30-czarny-55953_6.webp",
+      "width": 800,
+      "bytes": 30364,
+      "sha256": "27b0a8bb5ffa1a09c1c4f9065b37caff82549083866ef3424cc9c14548250cac",
+      "desc": "packshot na wprost: czytelny panel (TEMP/°C, TIME, 8 programów, L/R, MENU, DUAL, SYNC, LIGHT), dwa kosze z okienkami",
+      "height": 800
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/242e1b0d17d2fcfb7e58a458521926eb/pol_pl_Air-Fryer-Dreame-DZ30-czarny-55953_7.webp",
+      "width": 800,
+      "bytes": 34756,
+      "sha256": "4b5aaa00632745459e6439eb2abf155328de843b7bffc6273bd487c1944c526c",
+      "desc": "packshot 3/4 z prawej, lekko od dołu: oba kosze wsunięte, nóżki",
+      "height": 800
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/245bd18c3a69b6efe3820a1a62f1b59b/pol_pl_Air-Fryer-Dreame-DZ30-czarny-55953_10.webp",
+      "width": 800,
+      "bytes": 43052,
+      "sha256": "c1c1a18393a17c90d2925b0631834c70ae7078093115019e74ee3b45477c45d6",
+      "desc": "packshot z góry na wprost: oba kosze wysunięte, w środku tace grillowe, pokrywa z logo DREAME",
+      "height": 800
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/8566fe61f06127e48a34583165b3580e/pol_pl_Air-Fryer-Dreame-DZ30-czarny-55953_8.webp",
+      "width": 800,
+      "bytes": 46338,
+      "sha256": "3ac6e2815bd14809d453497c02649edb03684a080267c9f013e97ad207273742",
+      "desc": "packshot z góry pod kątem: oba kosze wysunięte na różną głębokość, tace grillowe",
+      "height": 800
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "desc": "logo marki Dreame na płótnie 4:1"
+    }
+  ],
+  "dropped": 0
+}
