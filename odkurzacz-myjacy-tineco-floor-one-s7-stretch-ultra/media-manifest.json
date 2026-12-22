@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T07:10:32.093264+00:00",
+  "sourcePage": "https://store.tineco.com/products/tineco-floor-one-s7-stretch-ultra-cordless-wet-dry-vacuum-cleaner",
+  "slug": "odkurzacz-myjacy-tineco-floor-one-s7-stretch-ultra",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "logo-tineco-plotno.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-s7-stretch-ultra-cordless-wet-dry-vacuum-cleaner-7855415.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 84558,
+      "sha256": "80f58058d31febc85cde2ca51aa4f18c976c6ef3727722c237303789846698d3",
+      "note": "packshot na bialym tle; kadr (1120, 0, 2000, 2000) bez napisow EN"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-s7-stretch-ultra-cordless-wet-dry-vacuum-cleaner-859367.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 170962,
+      "sha256": "993a0c369cd3114625d9025504e56aa909561b04c9a3cd6daa89e2de6ec3e244",
+      "note": "packshot, zakres pochylenia"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://static-ussite.tineco.com/1.jpg_af49b586-2.jpg",
+      "width": 960,
+      "height": 545,
+      "bytes": 139987,
+      "sha256": "93d2fe6fd18599660e8a8ccbc2d6d12305d139e23bf29b71ea786a060459a2a4",
+      "note": "mycie podlogi w domu; kadr (960, 0, 1920, 545) bez napisow EN"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-s7-stretch-ultra-cordless-wet-dry-vacuum-cleaner-275535.jpg",
+      "width": 1400,
+      "height": 960,
+      "bytes": 420867,
+      "sha256": "f5b9021ccc858a6075a6dec9e51c8cbf8fa8d89a45755207d65542831d71a610",
+      "note": "zbieranie mokrych i suchych zabrudzen; kadr (600, 690, 2000, 1650) bez napisow EN"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://static-ussite.tineco.com/5.jpg_f3fa5032-6.jpg",
+      "width": 1150,
+      "height": 750,
+      "bytes": 196116,
+      "sha256": "6b1b7b8180b6ed145369953ca311648801a792b98852373c225087b33a3e12b9",
+      "note": "praca na plasko pod komoda; kadr (770, 0, 1920, 750) bez napisow EN"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-s7-stretch-ultra-cordless-wet-dry-vacuum-cleaner-295398.jpg",
+      "width": 1540,
+      "height": 1170,
+      "bytes": 361887,
+      "sha256": "08d00f10a7e1c9f90546825002d03655c43c2af549ece888fa685feb24c76afe",
+      "note": "czyszczenie przy listwie, wyswietlacz; kadr (0, 0, 1540, 1170) bez napisow EN"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-s7-stretch-ultra-cordless-wet-dry-vacuum-cleaner-8153712.jpg",
+      "width": 1590,
+      "height": 750,
+      "bytes": 261936,
+      "sha256": "248a4267d78f144a28f9ce3f7c4489b00b903143f2d6cc9cc46f7b77511a03a3",
+      "note": "szczotka DualBlock; kadr (410, 900, 2000, 1650) bez napisow EN"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-s7-stretch-ultra-cordless-wet-dry-vacuum-cleaner-524374.jpg",
+      "width": 1160,
+      "height": 1650,
+      "bytes": 194215,
+      "sha256": "2233477e60c658580fde4594506354783b954645ec1511acb99caeed633b6f72",
+      "note": "suszenie w stacji FlashDry; kadr (840, 0, 2000, 1650) bez napisow EN"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-s7-stretch-ultra-cordless-wet-dry-vacuum-cleaner-514353.jpg",
+      "width": 2000,
+      "height": 860,
+      "bytes": 232814,
+      "sha256": "4bc6b33b2395c6358abb6ca9c9ae0009ac6ecf812136d4c26bf7f05c2fa9c500",
+      "note": "czujnik iLoop, widok z gory; kadr (0, 0, 2000, 860) bez napisow EN"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-s7-stretch-ultra-cordless-wet-dry-vacuum-cleaner-164789.jpg",
+      "width": 2000,
+      "height": 1060,
+      "bytes": 403257,
+      "sha256": "9b5ac788726821ebba0770e27bb1132bae0365c3aa0a1229a9c51a75bf90f953",
+      "note": "praca w duzym domu; kadr (0, 0, 2000, 1060) bez napisow EN"
+    },
+    {
+      "file": "logo-tineco-plotno.png",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "repo produkty-media/odkurzacz-myjacy-tineco-floor-one-s9-artist-premium/logo-tineco-plotno.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 25663,
+      "sha256": "4f3131dbface27dd76d32c9e411db4bb53fe11a3898af48db0e2ad5f79503dc0",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "Zdjecia producenta (store.tineco.com, uk.tineco.com); kadry bez angielskich napisow. Media Expert i Euro nie maja karty tego modelu (22.12.2026)."
+}
