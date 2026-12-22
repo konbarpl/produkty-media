@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:37:03.275Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-55712-Air-Fryer-Dreame-AF30-biala.html",
+  "slug": "air-fryer-dreame-af30-bialy",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/8c87564a11d67cf949bb23302924e02b/pol_pl_Air-Fryer-Dreame-AF30-biala-55712_6.webp",
+      "width": 800,
+      "bytes": 24436,
+      "sha256": "9a48e4ce32ab0dbb836cad881fbf373b58da85173c7ec8035bf95db9892d9daf"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/df61d78915c09ce38575bbd5cd8948fd/pol_pl_Air-Fryer-Dreame-AF30-biala-55712_7.webp",
+      "width": 800,
+      "bytes": 27990,
+      "sha256": "9499c1ac0a005a411b6b3eb970fb24d29c45ebd3749416facfbebd0163925f00"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/01926ffad1f514a0961b8b700e9a5e9f/pol_pl_Air-Fryer-Dreame-AF30-biala-55712_9.webp",
+      "width": 800,
+      "bytes": 32060,
+      "sha256": "cbdc8ed50f9671a8199de722ac136945cad1d443b9938a16be243db5d863617f"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/1df6723cab4d4008164b18670aec5eaa/pol_pl_Air-Fryer-Dreame-AF30-biala-55712_10.webp",
+      "width": 800,
+      "bytes": 27684,
+      "sha256": "22bb6b653d542da09adc4ce17e2921f982867b2a05cdf03f00a5157861786948"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/48cba178b80b7612388b420ef7e80fab/pol_pl_Air-Fryer-Dreame-AF30-biala-55712_8.webp",
+      "width": 800,
+      "bytes": 19136,
+      "sha256": "3369d67ee92a73d38bb9375fc44e43539ed2d217db265d5f22ac222b2204d54d"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
