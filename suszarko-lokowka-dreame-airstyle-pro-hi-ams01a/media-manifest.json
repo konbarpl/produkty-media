@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:24:47.623Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-58890-Dreame-AirStyle-Pro-HI-rozowy.html",
+  "slug": "suszarko-lokowka-dreame-airstyle-pro-hi-ams01a",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-05.webp",
+    "produkt-04.webp",
+    "produkt-08.webp",
+    "produkt-07.webp",
+    "produkt-06.webp",
+    "produkt-09.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/7f8d922b1c4940bbf0465216cb40d285/pol_pl_Dreame-AirStyle-Pro-HI-rozowy-58890_1.webp",
+      "width": 800,
+      "bytes": 84938,
+      "sha256": "1f12d3ea20fd27e4e5b2eaac624ec1ef7e01bd83d41daa691fdad3c65853574e"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/855deb6ebd391c706d64575471e09c2f/pol_pl_Dreame-AirStyle-Pro-HI-rozowy-58890_2.webp",
+      "width": 800,
+      "bytes": 12774,
+      "sha256": "cc1f5c1d9104f07a1713ed0d7bc63e1181b1831a1fe69d7689babe4ef8bfccce"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/6f933e30abddfcbd3236754b8fada55b/pol_pl_Dreame-AirStyle-Pro-HI-rozowy-58890_3.webp",
+      "width": 800,
+      "bytes": 14138,
+      "sha256": "55b70a319e787d1266be9c9a608c56f41d6d2e80be76768ea1816b8345c63070"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/fe46d4e1c1af7ce2b6b03118bd3c5fb5/pol_pl_Dreame-AirStyle-Pro-HI-rozowy-58890_4.webp",
+      "width": 800,
+      "bytes": 17078,
+      "sha256": "b72fd3151f848e2c386b1e4b552907ac0a71ece192458437bd887dceb12a2d35"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/b9a8769da90170ddff7459b41c80860c/pol_pl_Dreame-AirStyle-Pro-HI-rozowy-58890_5.webp",
+      "width": 800,
+      "bytes": 26172,
+      "sha256": "a74c739a10ec47996815d05748e2a098858518456e43c583e5a4517cb7645b2d"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/670012ef5a284e5a7993aafe0f2192fb/pol_pl_Dreame-AirStyle-Pro-HI-rozowy-58890_6.webp",
+      "width": 800,
+      "bytes": 18164,
+      "sha256": "64d12d0593f74dfbc58dfda8eb77acd62060a6a25c6ee1008ca2a6578a3f9d2b"
+    },
+    {
+      "file": "produkt-07.webp",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/80a1199046cedd696c6d8a241dffda2f/pol_pl_Dreame-AirStyle-Pro-HI-rozowy-58890_7.webp",
+      "width": 800,
+      "bytes": 22816,
+      "sha256": "5efc97ed613c9e5cade877c22609a4482dbadd864d6d728807c1db478b4b1bd0"
+    },
+    {
+      "file": "produkt-08.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/65f5931463c902bd557a6f9c423cb1e6/pol_pl_Dreame-AirStyle-Pro-HI-rozowy-58890_8.webp",
+      "width": 800,
+      "bytes": 22880,
+      "sha256": "4e8bb1829f4271e25936f9e56a993e9c8aef6f5564fc510dab38b334358eeb09"
+    },
+    {
+      "file": "produkt-09.webp",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/3541bfbdbe0b50ca395d1ea02baeddf2/pol_pl_Dreame-AirStyle-Pro-HI-rozowy-58890_9.webp",
+      "width": 800,
+      "bytes": 79758,
+      "sha256": "1760d2303e016267ba0a870af0a48c07bb5e0a6d2a851cf9ccc74b2427dc282b"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://assets.innpro.pl/21798/28791/1%20-%20Kobieta%20i%20Dreame%20AirStyle%20Pro%20HI%20wraz%20z%20ko%C5%84c%C3%B3wkami.jpg",
+      "width": 1171,
+      "bytes": 62100,
+      "sha256": "5e9042d39eb9fb14a703cc9681095bce626d9c23cbb385ae5b374d35cbcd0b46"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://assets.innpro.pl/21798/28791/4%20-%20Podgl%C4%85d%20na%20funkcje%20w%20aplikacji%20mobilnej%20Dreame%20przez%20kobiet%C4%99%20siedz%C4%85c%C4%85%20na%20kanapie.jpg",
+      "width": 1171,
+      "bytes": 76980,
+      "sha256": "f04e1dc777a6671a428cd0b8d4c8451038773e79e33cc57f77e69171238ed77e"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 12,
+      "sourceUrl": "https://assets.innpro.pl/21798/28791/7%20-%20Dreame%20AirStyle%20Pro%20Hi%20z%20wymiennymi%20ko%C5%84c%C3%B3wkami%20na%20r%C3%B3%C5%BCowym%20brokatowym%20tle.jpg",
+      "width": 1171,
+      "bytes": 102360,
+      "sha256": "5345421f31487a1a48f7b595b70cbb7d07e8c9ae813214b7b6ef179827dbc521"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 13,
+      "sourceUrl": "https://assets.innpro.pl/21798/28791/8%20-%20Dwie%20kobiety%20stylizuj%C4%85%20w%C5%82osy%20Dreame%20AirStyle%20Pro%20HI.jpg",
+      "width": 1171,
+      "bytes": 75831,
+      "sha256": "43848f49ad8691f3a736866a084da0e47cd051fb77938ec36a417f93e2b2db8d"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "order": 14,
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 17
+}
