@@ -1,0 +1,255 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T07:08:15.443808+00:00",
+  "sourcePage": "https://pl.roborock.com/products/roborock-f25-gt-gen-2",
+  "variant": "F25 GT Gen 2 podstawowy (SKU RRPL-F25GTGen2-M1)",
+  "slug": "odkurzacz-myjacy-roborock-f25-gt-gen-2-podstawowy",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "produkt-13.jpg",
+    "produkt-14.jpg",
+    "produkt-15.jpg",
+    "produkt-16.jpg",
+    "produkt-17.jpg",
+    "produkt-18.jpg",
+    "produkt-19.jpg",
+    "produkt-20.jpg",
+    "produkt-21.jpg",
+    "logo-roborock-plotno.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/3-1.jpg",
+      "width": 1346,
+      "height": 1346,
+      "bytes": 79368,
+      "sha256": "8ed6c22b2cbbeb7757be4023b3a868a827b65bb8b43aa40a3eb814f6343e6bff",
+      "note": "grafika wariantu podstawowego; usuniety plyn i szczotka do konserwacji, kadr na odkurzacz"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "feature",
+      "order": 2,
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/3_750894ae-e8b2-4992-b31a-f58871710e3c.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 239823,
+      "sha256": "dc308f852adfa9f1d93b906366b90e5ffcdfd8fd6857e6004710f74952daea4f"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "feature",
+      "order": 3,
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/4_9dd094d6-a57d-4266-acf0-75ad3c9fed5a.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 323062,
+      "sha256": "56ca621c28b7ba63da652dacf1425a654274e9d755944277bc405e949af4aa17"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "feature",
+      "order": 4,
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/5_70b5a6be-f0dd-410c-942b-ef081b649469.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 207223,
+      "sha256": "4e11964340eea195890f7ed0ce188644d538b2c0558f748379db021776a6bf2d"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "feature",
+      "order": 5,
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/6_c3f38ec5-03ef-4e6d-ae46-541963371bde.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 194530,
+      "sha256": "6711c863a87c09d489203f3c57bbf28ecea8ac856a6dea07c96dc35afa0cb8cf"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "feature",
+      "order": 6,
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/7_bc5a596e-c3f6-487b-bc43-82f2e839e475.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 235361,
+      "sha256": "0564092290d505da3c50b9aab0fdca01f92e33890fa0dfd86ad1442603e506a2"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "feature",
+      "order": 7,
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/8_0205bc0c-9bf0-49ef-b53a-b133bbb4b45b.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 200376,
+      "sha256": "7be529cb4eb1384105ab0e767b3ccc07cd06068732130c4de428ac613bc1d6e5"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "feature",
+      "order": 8,
+      "sourceUrl": "https://cdn.shopify.com/s/files/1/0866/3783/8610/files/9_48191fbc-ca04-4c61-b465-728472d56f2c.jpg",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 342808,
+      "sha256": "9b443f49b0876eab036a553f1c9de17913521299f355a80db1de9abf05facc8c"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_1-PC.jpg",
+      "width": 1400,
+      "height": 690,
+      "bytes": 109846,
+      "sha256": "810680e473b273442bc35ff05e2a5e591ee62018b71e0958441d3edc58affeda"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "feature",
+      "order": 10,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_4-PC.jpg",
+      "width": 650,
+      "height": 580,
+      "bytes": 53505,
+      "sha256": "c58a7183a7cd811f0bf766bc24cb6082f14a8214de1cdcfe7fc1a271d295c70d"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "feature",
+      "order": 11,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_5-PC.jpg",
+      "width": 650,
+      "height": 580,
+      "bytes": 55902,
+      "sha256": "d66fcbc191e6b77341dde63447afad5c10983e57aee4168f0bfe65d91473c32f"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "feature",
+      "order": 12,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_6-PC.jpg",
+      "width": 1400,
+      "height": 690,
+      "bytes": 118915,
+      "sha256": "19072a55c76ef0814712e505a6f9de4978e237199156e2ee83454db9fe6bb78f"
+    },
+    {
+      "file": "produkt-13.jpg",
+      "kind": "feature",
+      "order": 13,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_7-PC.jpg",
+      "width": 1400,
+      "height": 690,
+      "bytes": 201816,
+      "sha256": "5f6f73818a7a2389d1688e437b247d70bbd66c30e21668fe0b42cbd0677ad354"
+    },
+    {
+      "file": "produkt-14.jpg",
+      "kind": "feature",
+      "order": 14,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_8-PC.jpg",
+      "width": 650,
+      "height": 580,
+      "bytes": 81706,
+      "sha256": "e76aa27c68dafe6d30dabf51aff5552db4d81549d5c523e677ef139111c09707"
+    },
+    {
+      "file": "produkt-15.jpg",
+      "kind": "feature",
+      "order": 15,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_9-PC.jpg",
+      "width": 650,
+      "height": 580,
+      "bytes": 78117,
+      "sha256": "4c92f8cdbd7d842a547bb08de14ca5e34e5281296a74b4b6627eae113e41d7d8"
+    },
+    {
+      "file": "produkt-16.jpg",
+      "kind": "feature",
+      "order": 16,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_10-PC.jpg",
+      "width": 650,
+      "height": 580,
+      "bytes": 74326,
+      "sha256": "b499df170bd2070d8ee155165d4d9b3a885d3ba594a27c0a6357cd4eabd9a688"
+    },
+    {
+      "file": "produkt-17.jpg",
+      "kind": "feature",
+      "order": 17,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_12-PC.jpg",
+      "width": 1400,
+      "height": 690,
+      "bytes": 117175,
+      "sha256": "28b2a28768aafc475fee708017e1be04310a5fc7fe83608529e8b8b8e5635d8a"
+    },
+    {
+      "file": "produkt-18.jpg",
+      "kind": "feature",
+      "order": 18,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_13-PC.jpg",
+      "width": 1400,
+      "height": 690,
+      "bytes": 102178,
+      "sha256": "424ecf7b06fe1067d48930605c7c96924b05354225ae489a72b9dda4e64aec50"
+    },
+    {
+      "file": "produkt-19.jpg",
+      "kind": "feature",
+      "order": 19,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_14-PC_7caa3ca6-3ece-455d-9355-6aa467878dab.jpg",
+      "width": 1400,
+      "height": 690,
+      "bytes": 92618,
+      "sha256": "771081d38889c171988403415c2fa1bb999d424b9a9d06c66b99dcbc90805c7b"
+    },
+    {
+      "file": "produkt-20.jpg",
+      "kind": "lifestyle",
+      "order": 20,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_15-PC.jpg",
+      "width": 1400,
+      "height": 690,
+      "bytes": 145293,
+      "sha256": "c4e534ff568cc7506d9561ebf7933d308f607e223e44d21619f129ea8978c027"
+    },
+    {
+      "file": "produkt-21.jpg",
+      "kind": "feature",
+      "order": 21,
+      "sourceUrl": "https://pl.roborock.com/cdn/shop/files/A_16-PC.jpg",
+      "width": 1400,
+      "height": 690,
+      "bytes": 134579,
+      "sha256": "53716c30ed33da7dc95aad52329c63d69a4a0a67c4e8e1b13faa547b4d54bef0"
+    },
+    {
+      "file": "logo-roborock-plotno.png",
+      "kind": "logo",
+      "order": 22,
+      "sourceUrl": "kopia z repo: roborock-f25-ultra/logo-roborock-plotno.png (G82)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 18986,
+      "sha256": "7949fb1b6c93523d52c15e4d11657f1965311828d8a2abbe90da1cc35ed3bdc0",
+      "inkRatio": 0.3
+    }
+  ]
+}
