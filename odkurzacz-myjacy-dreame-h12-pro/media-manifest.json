@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T07:08:44.747Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-29775-Bezprzewodowy-odkurzacz-pionowy-mopujacy-Dreame-H12-Pro.html",
+  "slug": "odkurzacz-myjacy-dreame-h12-pro",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/6abb662e7cb25720fc030d36ecdefa69/pol_pl_Bezprzewodowy-odkurzacz-pionowy-mopujacy-Dreame-H12-Pro-29775_1.jpg",
+      "width": 800,
+      "bytes": 47531,
+      "sha256": "a8fcc320eda2bed8ca19b806e9b07f614b758535d7987f1b75ece4a83ed9a262"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/e7ded8cd8649029b802b9a54c66fa0fe/pol_pl_Bezprzewodowy-odkurzacz-pionowy-mopujacy-Dreame-H12-Pro-29775_2.jpg",
+      "width": 800,
+      "bytes": 26053,
+      "sha256": "58ccea5aa72232d429aaf90b7efcd1803d954d18ade42589da78af13d777bac3"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/e914fa5b1cfa588e3c2d33997164f7a9/pol_pl_Bezprzewodowy-odkurzacz-pionowy-mopujacy-Dreame-H12-Pro-29775_3.jpg",
+      "width": 800,
+      "bytes": 41615,
+      "sha256": "b8d4fec9902351cd9462fdc772f7d988f4dd1566ace854ebe0923a111704ac02"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/d44c34edf37eea80c47ffae74cd74e48/pol_pl_Bezprzewodowy-odkurzacz-pionowy-mopujacy-Dreame-H12-Pro-29775_4.jpg",
+      "width": 800,
+      "bytes": 50306,
+      "sha256": "dd82445eb91262d9f353d15880bab4a5c6a4276dfdf831a1cf1999b9c0643876"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/4ec1d427582e1112466e73a6267893c9/pol_pl_Bezprzewodowy-odkurzacz-pionowy-mopujacy-Dreame-H12-Pro-29775_5.jpg",
+      "width": 800,
+      "bytes": 43743,
+      "sha256": "15bc52cc4179ebbf074f34ad4fe16dcb120ddc26c41f71bb9f9bb136ce9be046"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/998c7defd6d31bd6f013d8bde0f4e582/pol_pl_Bezprzewodowy-odkurzacz-pionowy-mopujacy-Dreame-H12-Pro-29775_6.jpg",
+      "width": 800,
+      "bytes": 50393,
+      "sha256": "85efee72b80cc32c24ba0bf1d00da25e98e74e410ffc6ea5e00c0f20fdfa7158"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/871e1543ff12a7fdfae03836d6991b64/pol_pl_Bezprzewodowy-odkurzacz-pionowy-mopujacy-Dreame-H12-Pro-29775_7.jpg",
+      "width": 800,
+      "bytes": 69591,
+      "sha256": "906d5e8c48322fd31a6a2178d36d53f8268ad3b41d9c2f2534c8781a70c7807a"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/702/739/Dreame-H12-Pro%20(4).jpg",
+      "width": 1200,
+      "bytes": 60110,
+      "sha256": "e885a6c3d63577e7d01a28976f13600a3e3cd7751c694cb9ab1646785e6e663e"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/702/739/Dreame-H12-Pro%20(3).jpg",
+      "width": 1200,
+      "bytes": 128676,
+      "sha256": "85fb396aa73fefb75ef160a7647e311fed3ef77a72e9139d0d56a814300007b5"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/702/739/Dreame-H12-Pro%20(1).jpg",
+      "width": 1200,
+      "bytes": 64090,
+      "sha256": "e2ed5e271722fa2f7f70384fd6f440bc57c8387c7180573ae672a2b6b382e75e"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/702/739/Dreame-H12-Pro%20(2).jpg",
+      "width": 1200,
+      "bytes": 55480,
+      "sha256": "b09502d1080fedf25523cfb9105de762a82dc504a90c9f241f7a56b023ab442b"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 12,
+      "sourceUrl": "kopia lokalna: produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 7,
+  "uwaga": "ETAP 1 (22.12.2026): 7 zdjec produktu z karty (data-img_high_res, harvest_from_list.mjs; harvest_images.js padl - brak przegladarki Playwright) + 4 z 11 plikow innpro z opisu karty (prog szerokosci >900 px; 7 plikow po 600 px pominietych). Logo na koncu."
+}
