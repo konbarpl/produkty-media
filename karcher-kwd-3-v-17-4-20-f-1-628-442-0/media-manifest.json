@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T13:30:00.000Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/odkurzacze-do-pracy-na-mokro-i-sucho/kwd-3-v-17-4-20-f-16284420.html",
+  "slug": "karcher-kwd-3-v-17-4-20-f-1-628-442-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16284420/mainproduct/191164/d0.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 219737,
+      "sha256": "e6ea90a984d1421537edbf40b766293e62520618d3fa943bcf2a019e862bccc4",
+      "opis": "packshot z zestawem na białym tle"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://erpixkarcher24.pl/8125/x.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 80563,
+      "sha256": "268d2524d8a5e83451440c2f65a90759a9493d55bf2b654bb6e0c428c8b42b5c",
+      "opis": "odkurzacz z rurą i ssawką podłogową, widok z boku"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://erpixkarcher24.pl/8123/x.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 70182,
+      "sha256": "a6e7d0bb90053206def50d23061c5e16118fc4c06e753a8aa4de4968b6b94122",
+      "opis": "odkurzacz z rurą i ssawką podłogową, widok z przodu"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16284420/application/193639/d0.jpg",
+      "width": 1600,
+      "height": 2399,
+      "bytes": 2516147,
+      "sha256": "f8c9627a3037d017df55f75464162c1d56f68eb97eb63c3eec046e31e33db393",
+      "opis": "odkurzanie liści na kamiennej ścieżce"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16284420/application/172042/d0.jpg",
+      "width": 1600,
+      "height": 2405,
+      "bytes": 933376,
+      "sha256": "9a8e4886c4a7945a4783cb5895f4ca1046e341e7390268004073c11c6d52910c",
+      "opis": "zbieranie wody z posadzki w garażu"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16284420/application/172046/d0.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 434862,
+      "sha256": "6b0b50caaa0de09f1217e56064b72f01402ddd3ebcf578b4b86824b7456c6e62",
+      "opis": "odkurzanie półki w piwnicy"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16284420/application/173720/d0.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 588901,
+      "sha256": "d240496d4ae2f8d9adf2e02e7ccf28a5ef90fab114edabe4b16f0867077e62c1",
+      "opis": "zbieranie rozsypanej ziemi ogrodowej"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16284420/application/172107/d0.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 735529,
+      "sha256": "6dc594ad032fcedc00a5b2fbfef56a591d3fbac7190d4302621e0caceec98a4c",
+      "opis": "odkurzanie przy drewnie na patio"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628440_det_11502x502.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 208798,
+      "sha256": "151e862a05c0e44146b049e71375525db49a94809e288720a510e62ea6ef1d1e",
+      "opis": "przechowywanie rur, węża, przewodu i ssawek"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628440_det_07502x502.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 226851,
+      "sha256": "650ca41f82bbbb74d640a92da640553ed75b859a239fcb177adcc493c7d2a005",
+      "opis": "wąż zawieszony na głowicy"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628440_det_06502x502.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 221352,
+      "sha256": "e85ff9847091aff74cf88b07f65586f88ebf1f943c9435d68d633e70d9a2f084",
+      "opis": "schowek na drobne przedmioty"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 12,
+      "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "opis": "logo marki Kärcher",
+      "inkRatio": 0.299
+    }
+  ]
+}
