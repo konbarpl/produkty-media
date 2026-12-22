@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T07:18:23.299714+00:00",
+  "sourcePage": "https://store.tineco.com/products/tineco-floor-one-i6-stretch-cordless-wet-dry-vacuum-cleaner",
+  "slug": "odkurzacz-myjacy-tineco-floor-one-i6-stretch",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "produkt-13.jpg",
+    "logo-tineco-plotno.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-i6-stretch-cordless-wet-dry-vacuum-cleaner-3128371.png",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 179541,
+      "sha256": "5ed43dd55184b7a3ad0dda57e219b7102cff3c450823a1bd76e70e0fe278f981",
+      "note": "packshot na bialym tle"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-i6-stretch-cordless-wet-dry-vacuum-cleaner-4879320.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 208503,
+      "sha256": "f9d4ada0735279c82d444f87c69b0dc7c9ffb08ee79133910c1f0825381b8ed2",
+      "note": "packshot z walkiem, plynem i narzedziem do czyszczenia"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-i6-stretch-cordless-wet-dry-vacuum-cleaner-8660337.jpg",
+      "width": 1430,
+      "height": 1650,
+      "bytes": 351560,
+      "sha256": "7580397b37486c06aa2989a36030fd8cf38a8651c59ea33d99a9016a9d01ecd3",
+      "note": "mycie rozlanego mleka w salonie, pies; kadr (570, 0, 2000, 1650) bez napisow EN"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-i6-stretch-cordless-wet-dry-vacuum-cleaner-9460361.jpg",
+      "width": 2000,
+      "height": 1575,
+      "bytes": 327431,
+      "sha256": "cbf31b1fbca99b670efe0dd974651aa8b52da88b61e0e4d3ba58335352028f52",
+      "note": "szczotka zbiera makaron i sos; kadr (0, 0, 2000, 1575) bez napisow EN"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-i6-stretch-cordless-wet-dry-vacuum-cleaner-9396225.jpg",
+      "width": 2000,
+      "height": 1650,
+      "bytes": 713136,
+      "sha256": "4da81f6043511a296a9f2cf601b6f00ff42326db3ae6d1da04a8b21e0fc7907d",
+      "note": "mokre i suche zabrudzenia na trzech podlogach; kadr (0, 0, 2000, 1650) bez napisow EN"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-i6-stretch-cordless-wet-dry-vacuum-cleaner-6019118.jpg",
+      "width": 2000,
+      "height": 650,
+      "bytes": 226868,
+      "sha256": "a7c77517cf9c42ed1850245672389ab9150df88c3ac866f11d25c147b65d62ad",
+      "note": "praca na plasko pod sofa; kadr (0, 1000, 2000, 1650) bez napisow EN"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-i6-stretch-cordless-wet-dry-vacuum-cleaner-8570446.jpg",
+      "width": 2000,
+      "height": 750,
+      "bytes": 220166,
+      "sha256": "56b2a6bd0652bf054f15b45cbb86e118e5c2ec6d13a9164b2767cb19be10f3ff",
+      "note": "szczotka z grzebieniem przeciw platanu wlosow; kadr (0, 620, 2000, 1370) bez napisow EN"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-i6-stretch-cordless-wet-dry-vacuum-cleaner-6962090.jpg",
+      "width": 1625,
+      "height": 570,
+      "bytes": 178739,
+      "sha256": "ae25c3129881bd0266536df5eec2f58c2b6035c3595e69c3abd750f65ade1019",
+      "note": "samoczyszczenie podgrzana woda w stacji; kadr (185, 320, 1810, 890) bez napisow EN"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-i6-stretch-cordless-wet-dry-vacuum-cleaner-6962090.jpg",
+      "width": 1625,
+      "height": 570,
+      "bytes": 139943,
+      "sha256": "722dbeaf8dd9658a48369979189895b1ba9e256328ac6a50c96758b3fb5c8a8b",
+      "note": "suszenie goracym powietrzem w stacji; kadr (185, 1150, 1810, 1720) bez napisow EN"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-i6-stretch-cordless-wet-dry-vacuum-cleaner-9179390.jpg",
+      "width": 2000,
+      "height": 1560,
+      "bytes": 343486,
+      "sha256": "e1f1c8666c2a7d340e192bc2dff58895eee5d79abfeab88646fbca90a454109d",
+      "note": "praca w duzym salonie z kuchnia; kadr (0, 0, 2000, 1560) bez napisow EN"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://static-ussite.tineco.com/6.jpg_cbc44d9c-3.jpg",
+      "width": 1550,
+      "height": 750,
+      "bytes": 195085,
+      "sha256": "b217d879e7a0da480a92d8ced0da9f3330b029822a0ca5502f2a946fbbd976df",
+      "note": "czyszczenie przy szafkach kuchennych; kadr (0, 0, 1550, 750) bez napisow EN"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "lifestyle",
+      "order": 12,
+      "sourceUrl": "https://static-ussite.tineco.com/9-2.jpg_f0bfbb66-0.jpg",
+      "width": 935,
+      "height": 560,
+      "bytes": 91938,
+      "sha256": "83931b4e287519690d0c824039c2542b4abefa2c3a98574331ac71c3a9e7d8c5",
+      "note": "glowica skretna 45 stopni pod krzeslem; kadr (890, 95, 1825, 655) bez napisow EN"
+    },
+    {
+      "file": "produkt-13.jpg",
+      "kind": "lifestyle",
+      "order": 13,
+      "sourceUrl": "https://static-ussite.tineco.com/9-3.jpg_9d41c4a9-6.jpg",
+      "width": 935,
+      "height": 560,
+      "bytes": 81708,
+      "sha256": "28d8442aa1e5a325c5762fd90ee91f0215fb4ff70444017797e3f3a28240bdba",
+      "note": "przenoszenie po schodach; kadr (890, 95, 1825, 655) bez napisow EN"
+    },
+    {
+      "file": "logo-tineco-plotno.png",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "repo produkty-media/odkurzacz-myjacy-tineco-floor-one-s9-artist-premium/logo-tineco-plotno.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 25663,
+      "sha256": "4f3131dbface27dd76d32c9e411db4bb53fe11a3898af48db0e2ad5f79503dc0",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "Zdjecia producenta (store.tineco.com, uk.tineco.com); kadry bez angielskich napisow."
+}
