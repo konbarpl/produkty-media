@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:30:14.010Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-61334-Suszarka-do-wlosow-MOVA-Aero-C-rozowa.html",
+  "slug": "suszarka-do-wlosow-mova-aero-c-rozowa",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "opis-06.jpg",
+    "opis-07.jpg",
+    "logo-mova-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/3a9d5d0b2ccfd72b124c425f105fd52f/pol_pl_Suszarka-do-wlosow-MOVA-Aero-C-rozowa-61334_1.jpg",
+      "width": 800,
+      "bytes": 52450,
+      "sha256": "8cc675d261245deefa380b75efb777ba9be63abe0c874a3c27dd5eb216e4af32"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/3611c9162c27ad1c24dc8ac5161e1287/pol_pl_Suszarka-do-wlosow-MOVA-Aero-C-rozowa-61334_2.jpg",
+      "width": 800,
+      "bytes": 46154,
+      "sha256": "1f4fc69db96be49e62e8cb3f5ab44b050cbf399d5b48dc52821fab05e0c1d89f"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/e5a3afc72aede5fba071a45a6b282e4a/pol_pl_Suszarka-do-wlosow-MOVA-Aero-C-rozowa-61334_3.jpg",
+      "width": 800,
+      "bytes": 47900,
+      "sha256": "ce616af0307892146430ae95fe93345c850f5118f4c3ab670cbb8707060f7b6d"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/d0767505968c6152799d0c801b74994c/pol_pl_Suszarka-do-wlosow-MOVA-Aero-C-rozowa-61334_4.jpg",
+      "width": 800,
+      "bytes": 49387,
+      "sha256": "31de7a1479c1b8947b722d5e05bf887fdf4a31c64591fabc2c52d495f265134f"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/615177626c40edfc21b8c481500a6444/pol_pl_Suszarka-do-wlosow-MOVA-Aero-C-rozowa-61334_5.jpg",
+      "width": 800,
+      "bytes": 50127,
+      "sha256": "ddccee2f398c2092ccee26f338b6392b5ccb6f0f3766c78e67f5abcfc16a508a"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/b29536b4e043f9df65f0551624e0633e/pol_pl_Suszarka-do-wlosow-MOVA-Aero-C-rozowa-61334_6.jpg",
+      "width": 800,
+      "bytes": 44422,
+      "sha256": "093cc532ffbaec226dd4e290e83d4af2cc3b1235bc2cbfc83264b41ca3218824"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/21843/28835/5.jpg",
+      "width": 1000,
+      "bytes": 53357,
+      "sha256": "7def3f753df21d053fba963bf256503a3a6dba0896be9702cafd397296722811"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/21843/28835/6.jpg",
+      "width": 1000,
+      "bytes": 65582,
+      "sha256": "d391583ab42c742ac6b2c19847761d351f92ea052a6bc6594cfc4e50166e882b"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/21843/28835/1.jpg",
+      "width": 1000,
+      "bytes": 52412,
+      "sha256": "08e108d463f1bcc432972b90d095bb225e2f1bdeda128a4ff999859699dae565"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/21843/28835/3.jpg",
+      "width": 1000,
+      "bytes": 46922,
+      "sha256": "4c83f3302e1734c25a9a139ac8e8a0c5d074fb920284e41247de1b196a073d4c"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/21843/28835/2.jpg",
+      "width": 1000,
+      "bytes": 28499,
+      "sha256": "92aa2201f7ba6aedf1a9b0f2fc6763452c9a8bb2b3001a25c429e3a6b7311198"
+    },
+    {
+      "file": "opis-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://assets.innpro.pl/21843/28835/7.jpg",
+      "width": 1000,
+      "bytes": 19240,
+      "sha256": "62e2dfd83ac14a906de91a69c5a8eca7200954ddde30a19a72463847962d12d3"
+    },
+    {
+      "file": "opis-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://assets.innpro.pl/21843/28835/8.jpg",
+      "width": 1000,
+      "bytes": 31168,
+      "sha256": "37b175af261fa7540caab9f0a013080ea88828a452900ef3216e978d12a392ab"
+    },
+    {
+      "file": "logo-mova-plotno.jpg",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "kopia z produkty-media/mova-s20-pro/logo-mova-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15207,
+      "sha256": "55e4c069eaad2971d22992f6299328e9db00c71e7c6649f826fa3d8bf71cda86",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
