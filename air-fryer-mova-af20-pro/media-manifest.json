@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:35:44.091Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-54617-Frytkownica-beztluszczowa-MOVA-AF20-Pro-4l-2-5l.html",
+  "slug": "air-fryer-mova-af20-pro",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "opis-06.jpg",
+    "opis-07.jpg",
+    "logo-mova-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/926cc6cc491f6cebbb694fcb6fb8cea1/pol_pl_Frytkownica-beztluszczowa-MOVA-AF20-Pro-4l-2-5l-54617_5.webp",
+      "width": 800,
+      "bytes": 18816,
+      "sha256": "942e8dcf1eeadc7c6ac9af45161eebf947f89c98adb5dd8fcd029d381b168908",
+      "height": 800,
+      "desc": "packshot na bialym tle, front: czarny korpus, zlote logo MOVA, przezroczysta szklana misa z kratka w srodku, uchwyty po bokach"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/6648dc777fd929a9aa4f190d4d41b86e/pol_pl_Frytkownica-beztluszczowa-MOVA-AF20-Pro-4l-2-5l-54617_6.webp",
+      "width": 800,
+      "bytes": 27524,
+      "sha256": "69d82ff17c082cfe874bc9c8cb6c8a895b44287767a3b6982608c6f775fdc2fc",
+      "height": 800,
+      "desc": "packshot 3/4: czarny korpus, zlota listwa, szklana misa, widoczna falowana kratka i boczny uchwyt"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/dc70a695ea6cc378438a72573da2974c/pol_pl_Frytkownica-beztluszczowa-MOVA-AF20-Pro-4l-2-5l-54617_8.webp",
+      "width": 800,
+      "bytes": 19346,
+      "sha256": "f67d75f00b6e03e3766f994131699f2e6f545b493f079fc58006a976f94a020e",
+      "height": 800,
+      "desc": "packshot z boku: uchwyt jednostki gornej i uchwyt/podstawa misy"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/c510b85cf3c0219956bfada2e5730179/pol_pl_Frytkownica-beztluszczowa-MOVA-AF20-Pro-4l-2-5l-54617_7.webp",
+      "width": 800,
+      "bytes": 22032,
+      "sha256": "bf50d7d75383c6e1710ba9158430891cdc070c7d3c61beadf61b5b254c68f314",
+      "height": 800,
+      "desc": "packshot z tylu: kratka wentylacyjna, wyjscie przewodu, szklana misa"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/17977/23854/10.jpg",
+      "width": 1000,
+      "bytes": 49878,
+      "sha256": "e617a9af82b28d9a197ac3c7adfd9e428b01b350c9ea6d629e16e75fbd5dc50f",
+      "height": 637,
+      "desc": "frytkownica z jedzeniem na blacie kuchennym, obok druga szklana misa z potrawa i szklanka napoju"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/17977/23854/3.jpg",
+      "width": 1000,
+      "bytes": 59061,
+      "sha256": "b9b4db2f9fa090231d30228e1021e27c5e67e64360344d0c3ee37dfbcd3be8bb",
+      "height": 637,
+      "desc": "dlonie na gornej jednostce frytkownicy stojacej na blacie, w misie grillowane jedzenie i warzywa"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/17977/23854/7.jpg",
+      "width": 1000,
+      "bytes": 92491,
+      "sha256": "1bba9a10cd280e96d18db639a5ded3a059cc26bc16555806a1fabc1feb261428",
+      "height": 637,
+      "desc": "dwie szklane misy z rybami i warzywami, dlon posypuje potrawe przyprawa"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/17977/23854/6.jpg",
+      "width": 1000,
+      "bytes": 71733,
+      "sha256": "c0f31c43e5756648b5c4c99acfd8aad4b9cb2fe4aff8c97458882f71eee99ed8",
+      "height": 637,
+      "desc": "szklana misa z dwoma kawalkami ryby i cytryna trzymana za uchwyty"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/17977/23854/8.jpg",
+      "width": 1000,
+      "bytes": 85274,
+      "sha256": "d8fa9157abd4bd44fabc21b18a2952a201f93249819fccbd29969a473c53ad5a",
+      "height": 637,
+      "desc": "frytkownica widziana z gory, wokol talerze z jedzeniem"
+    },
+    {
+      "file": "opis-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://assets.innpro.pl/17977/23854/2.jpg",
+      "width": 1000,
+      "bytes": 49771,
+      "sha256": "6e617a97f2763fe026ec5243bacc2afd053438bf600c6028b889b159011e5faa",
+      "height": 637,
+      "desc": "wizualizacja na czarnym tle: grzalka i obieg goracego powietrza wokol kurczaka na kratce"
+    },
+    {
+      "file": "opis-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://assets.innpro.pl/17977/23854/5.jpg",
+      "width": 1000,
+      "bytes": 61791,
+      "sha256": "48cd8d6832d8dd18b4969d36070135541e8c5f241bf36e5584041111cee09ca7",
+      "height": 637,
+      "desc": "osoba z kubkiem oparta o blat, obok frytkownica z jedzeniem w misie"
+    },
+    {
+      "file": "logo-mova-plotno.jpg",
+      "kind": "logo",
+      "order": 12,
+      "sourceUrl": "claude/erli-research/_tmp/g143-etap1-2026-12-22/logo-mova-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 16071,
+      "sha256": "4ce2f131e758abe9424a6b09e04e8cbb2c1361224d6945b12fbee1523c58b7b5",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
