@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:01:16.011Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-66289-Termowentylator-Dreame-W20.html",
+  "slug": "termowentylator-dreame-w20",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-04.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/59ea910fea887f2df2de352880694dee/pol_pl_Termowentylator-Dreame-W20-66289_1.webp",
+      "width": 800,
+      "bytes": 46522,
+      "sha256": "d4ddc3329fba0fca52da541ed478de98efa044ce592ca157a2dae7be1bf12ffc"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/af62c36bc6c22a13f1673eb662e66ba6/pol_pl_Termowentylator-Dreame-W20-66289_2.webp",
+      "width": 800,
+      "bytes": 44702,
+      "sha256": "f28056acae3ad79cc64e51991fc249ca90c74d1ec35b7dc93a5b1ab9c8d2dffa"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/43d95bbb236d6af69cf5ae0c7e14ce8c/pol_pl_Termowentylator-Dreame-W20-66289_4.webp",
+      "width": 800,
+      "bytes": 121384,
+      "sha256": "bfa6f51722a1525e2c38c36dea10dc9be96bb7b29646e75c0127216bed586020"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/25192/33306/baner_dreame-3255ca13-9cf4-47bd-81b0-4c6143ee69da.jpg",
+      "width": 1171,
+      "bytes": 65658,
+      "sha256": "7407681601929df6b9c51bc4ae71bf8398e5c3641ed168ffbd7880e8e790f014"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/25192/33306/kobieta-na-fotelu-czyta-ksiazke-a-obok-stoi-grzejnik-dreame-w20-20eb55ba-05ca-4c4f-aa92-5a9d6c5050ff.jpg",
+      "width": 1171,
+      "bytes": 80265,
+      "sha256": "231242b699eab3f91f2e271525853db04ff90d89fb13869b8f168296e488f0be"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://assets.innpro.pl/25192/33306/grzejnik-dreame-w20-nawilza-powietrze-a-obok-w-fotelu-siedzi-kobieta-04ccf9de-cb68-414e-87a2-04280caaf86c.jpg",
+      "width": 1171,
+      "bytes": 93778,
+      "sha256": "671ceeb5ed9f3a2cbd15385e4699fa5398bf252e46436dc15fd85f13e4cb619b"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://assets.innpro.pl/25192/33306/kobieta-siedzi-na-fotelu-i-oglada-efekt-plomieni-z-grzejnika-dreame-w20-68305dd2-38b4-457a-b8ab-14a0400644a7.jpg",
+      "width": 1171,
+      "bytes": 69632,
+      "sha256": "a93ddb7c1ec7ced0cb0f18dfd4f18c0549a4d24e40df725c51229e00f225b045"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3,
+      "order": 8
+    }
+  ],
+  "dropped": 6
+}
