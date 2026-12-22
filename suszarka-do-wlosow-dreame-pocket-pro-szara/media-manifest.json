@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:32:41.088Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-54610-Suszarka-do-wlosow-Dreame-Pocket-Pro-szara.html",
+  "slug": "suszarka-do-wlosow-dreame-pocket-pro-szara",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "produkt-06.webp",
+    "produkt-07.webp",
+    "produkt-08.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/f26d4e03ccc0bd051b8f0592f51defdc/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-szara-54610_6.webp",
+      "width": 800,
+      "bytes": 15660,
+      "sha256": "a41cd3dceba160be9daa61b5f90bb7dfe3de573dc07d2aadf81de8e8ef24e6a3"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/a9962eb57524c66e52e9689fe2faa8cd/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-szara-54610_9.webp",
+      "width": 800,
+      "bytes": 12476,
+      "sha256": "0267197baee85bd4e33d21572b38fe6a9d6938648aeade2334b53e474d1cf588"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/9954ec26a56ee8152c62f65c44aa89c6/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-szara-54610_8.webp",
+      "width": 800,
+      "bytes": 5930,
+      "sha256": "5fdb02778d2cde29e64366d3e2fc76be2f91029956917293010e9b405bd45fd2"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/e9b9e0b7abaca9a078f6d6a71983c6d2/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-szara-54610_10.webp",
+      "width": 800,
+      "bytes": 13820,
+      "sha256": "0063e88f86f69dee1fb9b3f082341933465792b1ec8ca8a3c5c5bd93e80ac351"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/a511035528de0b4c2af349e79e860a1a/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-szara-54610_7.webp",
+      "width": 800,
+      "bytes": 9024,
+      "sha256": "a209f3fa131bc35e2b0bea3a8f305ea3a9d8e30457b42dc6879b3638fcfc847e"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/81dfa34a1c01421a834f6f7dbd645f6b/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-szara-54610_16.webp",
+      "width": 800,
+      "bytes": 49018,
+      "sha256": "d50d38c40ccf255ca8427bf7e940f5b8933edde93b73d6a7061cc20a0d54e3a9"
+    },
+    {
+      "file": "produkt-07.webp",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/134c4a109b54076f220df5098f90f238/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-szara-54610_13.webp",
+      "width": 800,
+      "bytes": 14858,
+      "sha256": "50c755d620c9e032af069784ba82daf896ab4734a44fd3090c7e4cd8329f27e8"
+    },
+    {
+      "file": "produkt-08.webp",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/42b6499eb129a67cb93d8184cddcdcaa/pol_pl_Suszarka-do-wlosow-Dreame-Pocket-Pro-szara-54610_17.webp",
+      "width": 800,
+      "bytes": 41880,
+      "sha256": "662cc9c1b2b4fcc1af8266f3d45961b29611e4031465595e77f067bfd68f5a66"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/17948/23977/Dwie%20kobiety%20przed%20lustrem%20z%20Suszarkami%20do%20w%C5%82os%C3%B3w%20Dreame%20Pocket%20Pro%20(szara).jpg",
+      "width": 1171,
+      "bytes": 84945,
+      "sha256": "46af61538c80aef00b5653a2f96e247bff35fedb6d1d8d7286360617f5a8ba67"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/17948/23977/Kobieta%20na%20fotelu%20suszy%20w%C5%82osy%20Suszark%C4%85%20do%20w%C5%82os%C3%B3w%20Dreame%20Pocket%20Pro%20(szara).jpg",
+      "width": 1171,
+      "bytes": 77405,
+      "sha256": "93170fef1a657054af2eb9d9800c285eb6af1fa9222c61653e74b3cb8fd28947"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/17948/23977/Kobieta%20przed%20lustrem%20kr%C4%99ci%20w%C5%82osy%20nak%C5%82adk%C4%85%20do%20Suszarki%20do%20w%C5%82os%C3%B3w%20Dreame%20Pocket%20Pro%20(szara).jpg",
+      "width": 1171,
+      "bytes": 71065,
+      "sha256": "281596ce35258da5dae654f8af13646967649c169a655f7d9d91974ac2a1ec08"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/17948/23977/Kobieta%20z%20psem%20suszy%20w%C5%82osy%20Suszark%C4%85%20do%20w%C5%82os%C3%B3w%20Dreame%20Pocket%20Pro%20(szara)%20siedz%C4%85c%20na%20pod%C5%82odze.jpg",
+      "width": 1171,
+      "bytes": 72055,
+      "sha256": "7dbeb5001c04151f2b696f334cf50d36ffe7853eb48dcfa54ed49730bf4f6fef"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/17948/23977/Kobieta%20suszy%20w%C5%82osy%20Suszark%C4%85%20do%20w%C5%82os%C3%B3w%20Dreame%20Pocket%20Pro%20(szara).jpg",
+      "width": 1171,
+      "bytes": 81897,
+      "sha256": "892c34ec7b9be68533d429f6a10f6995e588418cf01f1c9e64e9612cd36bec7b"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
