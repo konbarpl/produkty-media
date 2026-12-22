@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:32:57.933Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-54607-Suszarka-do-wlosow-Dreame-Gusto-zlota.html",
+  "slug": "suszarka-do-wlosow-dreame-gusto-zlota",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/82b9d8512b6f3ffde074219c6a644c66/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-zlota-54607_9.webp",
+      "width": 800,
+      "bytes": 74402,
+      "sha256": "0440032a319de6911083ac8969c66a4e13b4f521eb725b17b7dc20ac598bd78f"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/0043a98b38bf306e2465be3a2759d14d/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-zlota-54607_7.webp",
+      "width": 800,
+      "bytes": 24990,
+      "sha256": "477fc581a787d8dad1f1ac9ff9ab38946ea506991a27c280c7935433b05d1437"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/b5c8df37788e07a3af56cc701517161f/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-zlota-54607_6.webp",
+      "width": 800,
+      "bytes": 26134,
+      "sha256": "defab45d9d74dd3f1b84fba19e715a7febee7677806c1f2db3e44843bf7a925d"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/f7cc429da33e8466ded5a72bed07ff5f/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-zlota-54607_5.webp",
+      "width": 800,
+      "bytes": 23544,
+      "sha256": "fa57faef3dd8439297f82512451748f9c6972abf5badbfe219acf97913465989"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/c8cfdc10148951afaefcf41d6b39ce2e/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-zlota-54607_8.webp",
+      "width": 800,
+      "bytes": 20410,
+      "sha256": "7245a63a73f4d4a34ffb658b888ed9fb4d63f90999f639a90916ed59d7f98072"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 6,
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
