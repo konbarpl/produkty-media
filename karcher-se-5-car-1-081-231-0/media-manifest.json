@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:43:53.074Z",
+  "sourcePage": "https://www.karcher.com/pl/discontinued_products/se-5-car-10812310.html",
+  "slug": "karcher-se-5-car-1-081-231-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812310/mainproduct/663bc6c7-9ba8-4de1-8a1c-1a1a453ef021/d0.jpg",
+      "width": 1600,
+      "bytes": 268391,
+      "sha256": "f7f978cc9ee89b8979ccfd20a06fb0320a47ff85c391c533fa4521a5ee392a78",
+      "opis": "packshot: urządzenie i cały zestaw na białym tle"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812310/application/29f3363f-5136-44a3-bed5-2ddca0a2ca72/d0.jpg",
+      "width": 1600,
+      "bytes": 384087,
+      "sha256": "fca83584d882eca579e5d4cd164dd987881c0349851861804312922fc86cb19c",
+      "opis": "pranie przedniego fotela auta dyszą do tapicerki"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812310/application/e0f053d1-7839-47d9-98da-b3ffe831e17d/d0.jpg",
+      "width": 1600,
+      "bytes": 433618,
+      "sha256": "8a08e17efc6ebf9c2a1c2ad9689aa93936738ba633aa27b4e92f0c2196171e48",
+      "opis": "pranie fotelika dziecięcego dyszą do tapicerki"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/10812310/application/81b261e0-b479-4238-a1d3-cc49c5b28471/d0.jpg",
+      "width": 1600,
+      "bytes": 439348,
+      "sha256": "a5b133bdeec1fbc33b4bfdfe415e99fca9d9923d987dd3b9b23efd2076a2822f",
+      "opis": "odkurzanie okruchów z fotela auta ssawką do tapicerki (na sucho)"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 5,
+      "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "opis": "logo marki Kärcher",
+      "width": 1200,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "height": 300,
+      "inkRatio": 0.299
+    }
+  ],
+  "dropped": 0
+}
