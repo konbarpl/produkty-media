@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:24:47.467Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-54052-Suszarka-do-wlosow-Dreame-Dazzle-zlota.html",
+  "slug": "suszarko-lokowka-dreame-dazzle-azd20a",
+  "galleryOrder": [
+    "produkt-03.webp",
+    "produkt-06.webp",
+    "produkt-05.webp",
+    "produkt-07.webp",
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-04.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/08a2d28ec9d00c25910595cde2202303/pol_pl_Suszarka-do-wlosow-Dreame-Dazzle-zlota-54052_8.webp",
+      "width": 800,
+      "bytes": 12748,
+      "sha256": "da86d585c0f88a6fe667d1499730c73cc1a0dac3e4727fa6c4e9d232e487ac4f"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/a21aa7ba64ea3d49a5f536f9bb4a3176/pol_pl_Suszarka-do-wlosow-Dreame-Dazzle-zlota-54052_9.webp",
+      "width": 800,
+      "bytes": 12750,
+      "sha256": "f257b508ad3dc125a37fa27f579c7240407724c8f30fa52e5f7eddec198cfe67"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/ee45262e0c750a7b843c9ac965ad6188/pol_pl_Suszarka-do-wlosow-Dreame-Dazzle-zlota-54052_10.webp",
+      "width": 800,
+      "bytes": 18334,
+      "sha256": "7b23817b24fb6da44d9c38c833f95cb08b26381d219e1b45250634fbbd325180"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/0d10412c3a391c67541185ffceab94c6/pol_pl_Suszarka-do-wlosow-Dreame-Dazzle-zlota-54052_11.webp",
+      "width": 800,
+      "bytes": 11378,
+      "sha256": "b44cba09aafce5ff949bbdeec9db370695a39233ebea41e0e07bb7d65134ff8e"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/6991f78c85ce4b33b641e50e32a49664/pol_pl_Suszarka-do-wlosow-Dreame-Dazzle-zlota-54052_12.webp",
+      "width": 800,
+      "bytes": 31422,
+      "sha256": "0c289057c699fd893f77aeb76e8f92f872ff133d929c08776a50f8713ddcfbdd"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/d95aaa39efc8f707bc4e951ae8f16bd5/pol_pl_Suszarka-do-wlosow-Dreame-Dazzle-zlota-54052_13.webp",
+      "width": 800,
+      "bytes": 10628,
+      "sha256": "9039561c5ed49906814739dfcd95dcce4bbee2c67357b0188ad27edff4b7a93f"
+    },
+    {
+      "file": "produkt-07.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/e10d330bef0d81935b06e55bd8742a61/pol_pl_Suszarka-do-wlosow-Dreame-Dazzle-zlota-54052_14.webp",
+      "width": 800,
+      "bytes": 19282,
+      "sha256": "f97eac361532a1777ab4ac25901f86c33aa9fe4eb70552d7d56d14982f82a684"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://assets.innpro.pl/17756/23573/Kobieta suszy włosy Suszarka do włosów Dreame Dazzle (złota) na fotelu w pokoju.jpg",
+      "width": 1171,
+      "bytes": 74809,
+      "sha256": "eb78d0c0e12b5a5c8d7e38d01f3b2ab24da7d84ddfed88c8ba476261a6734670"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://assets.innpro.pl/17756/23573/Silnik Suszarki do włosów Dreame Dazzle (złota).jpg",
+      "width": 1171,
+      "bytes": 28413,
+      "sha256": "5fca4e59c3fe090ec6d436d07ecd87735c447383750c82b87231422f5d770e25"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://assets.innpro.pl/17756/23573/Kobieta nawija włosy na nasadkę do loków Suszarki do włosów Dreame Dazzle (złota).jpg",
+      "width": 1171,
+      "bytes": 54864,
+      "sha256": "dd0b9280ca003d4db66b5a8f7b374176239aae8ef5342fab60fa89bb46bfd75d"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://assets.innpro.pl/17756/23573/Kobieta przed toaletką kręci włosy Suszarką do włosów Dreame Dazzle (złota) z nasadką do loków.jpg",
+      "width": 1171,
+      "bytes": 55614,
+      "sha256": "3ee4121081fda2ec37d5b50dbd376fb0f77afb56928e916a52cb0cd4e19c8b5b"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 12,
+      "sourceUrl": "https://assets.innpro.pl/17756/23573/Kobieta układa grzywkę Suszarką do włosów Dreame Dazzle (złota) z nasadką z owalną szczotką.jpg",
+      "width": 1171,
+      "bytes": 52327,
+      "sha256": "bb07d8e5eab437bf4c19685f249627407b5999e80cdca1546c7290d8463b0130"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "order": 13,
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 14
+}
