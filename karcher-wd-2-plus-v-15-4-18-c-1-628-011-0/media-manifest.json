@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T13:30:00.000Z",
+  "sourcePage": "https://s1.kaercher-media.com/documents/datasheets/machines/pl_PL/1.628-011.0_PI_pl_PL.pdf",
+  "slug": "karcher-wd-2-plus-v-15-4-18-c-1-628-011-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16280110/mainproduct/176077/d0.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 245610,
+      "sha256": "aec675c8d741c613539a0282598e3bf4d6d0a8376472c483e8b825d5e1d9f541",
+      "opis": "packshot z kompletem zestawu na białym tle"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://erpixkarcher24.pl/9489/x.jpg",
+      "width": 1600,
+      "height": 1073,
+      "bytes": 236071,
+      "sha256": "c3499aa41838946ae78717f781e8b90bc75e853a9a6dc61d227d350dcd7c1ce5",
+      "opis": "odkurzanie dywanu w salonie, widoczny odkurzacz"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://erpixkarcher24.pl/9488/x.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 128448,
+      "sha256": "a85dbdca2156b1da7c73c2c69d351f53c0641cf9e04b6280c9016b29fb119795",
+      "opis": "zbieranie wody z posadzki w garażu"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://erpixkarcher24.pl/9485/x.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 134938,
+      "sha256": "fac79fb9acb2037a5d145c0365650813a1cb9c498636a46b81dce868b12714ef",
+      "opis": "ssawka podłogowa na betonie"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://erpixkarcher24.pl/9484/x.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 203256,
+      "sha256": "2d05f5d53a3e1cfc0d80f6be881a480bb6f01e7d174fdecb44c2e4d069c0c4f3",
+      "opis": "odkurzanie fotela w samochodzie"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628001_det_01502x502.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 192757,
+      "sha256": "9b7c4cff44031a9a7b0824eec1402018fe59ed423d9bd3d5225bc13d1ee61d8a",
+      "opis": "filtr kartridżowy pod głowicą"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://erpixkarcher24.pl/9486/x.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 51705,
+      "sha256": "3b33edf47e5c73e20e8f72e2d49b2f677fa674dd7850b291ef7fd377c390cd46",
+      "opis": "podłączanie węża do gniazda wydmuchu"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/WD_3_Battery_blowerfunction_app_4_CI15502x502_1.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 562075,
+      "sha256": "9f479867e88956ac4ec0c59952afd5f6237d97ad156c8e1f918399b9e91d5dea",
+      "opis": "zdmuchiwanie liści ze żwiru"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628000_det_02502x502.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 298630,
+      "sha256": "e8e728920431690fc136ab2e1114956d08fcb80dfd12587cbc17ce513f0147e1",
+      "opis": "przechowywanie rur, węża, przewodu i ssawek"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "opis": "logo marki Kärcher",
+      "inkRatio": 0.299
+    }
+  ]
+}
