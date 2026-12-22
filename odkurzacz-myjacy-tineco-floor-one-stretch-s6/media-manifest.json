@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T07:19:42.345466+00:00",
+  "sourcePage": "https://store.tineco.com/products/tineco-floor-one-stretch-s6-wet-dry-vacuum-cleaner",
+  "slug": "odkurzacz-myjacy-tineco-floor-one-stretch-s6",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "logo-tineco-plotno.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-stretch-s6-wet-dry-vacuum-cleaner-9919037.png",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 144064,
+      "sha256": "221a1db9927dc31c913c87d413a1e938f0294ce6874d145104aba44fa9af1ed4",
+      "note": "packshot na bialym tle"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-stretch-s6-wet-dry-vacuum-cleaner-929016.jpg",
+      "width": 940,
+      "height": 1920,
+      "bytes": 62843,
+      "sha256": "7a0757845a5cbd66d43b866441a47b77277bcab7e437e7cd4c7d731c3d79ed77",
+      "note": "widok z przodu; kadr (1060, 40, 2000, 1960) bez napisow EN"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-stretch-s6-wet-dry-vacuum-cleaner-403544.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 603065,
+      "sha256": "67874c8616d4e7c4dd128e85aa7783887ae74c7b96c240bf9992d7be0d826c94",
+      "note": "mycie podlogi w salonie"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://static-ussite.tineco.com/1.jpg_b02b7347-5.jpg",
+      "width": 950,
+      "height": 750,
+      "bytes": 149895,
+      "sha256": "9eec5d9288acca9e196717a4a160991230f917777db9ba350fafac73f47ccaf8",
+      "note": "praca na plasko pod komoda; kadr (970, 0, 1920, 750) bez napisow EN"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://static-ussite.tineco.com/2.jpg_17f8ce5f-f.jpg",
+      "width": 1920,
+      "height": 750,
+      "bytes": 528186,
+      "sha256": "bd90fbfee9ca8d2c95928b69281e18f77db6c0c044cffda920f13b82e75e415d",
+      "note": "wysokosc 13 cm pod sofa"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "lifestyle",
+      "order": 6,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-stretch-s6-wet-dry-vacuum-cleaner-518329.jpg",
+      "width": 2000,
+      "height": 1700,
+      "bytes": 391644,
+      "sha256": "1aeee115bc56f83045502a107aa83eeba10e772239fe875f7b2dc4322dffd469",
+      "note": "trzykomorowy zbiornik na brudna wode; kadr (0, 0, 2000, 1700) bez napisow EN"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "lifestyle",
+      "order": 7,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-stretch-s6-wet-dry-vacuum-cleaner-861272.jpg",
+      "width": 2000,
+      "height": 1700,
+      "bytes": 557239,
+      "sha256": "245c8da320a649f80f5e2c1a3062899ea6341745a6a6ee97635df3800878aaed",
+      "note": "czyszczenie w narozniku przy listwach; kadr (0, 0, 2000, 1700) bez napisow EN"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "lifestyle",
+      "order": 8,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-stretch-s6-wet-dry-vacuum-cleaner-250940.jpg",
+      "width": 2000,
+      "height": 880,
+      "bytes": 503654,
+      "sha256": "4de490616a2e805002f69114c9b0e7059839097ec494399753da2400ff8c62ff",
+      "note": "czujnik zabrudzenia iLoop, widok z gory; kadr (0, 60, 2000, 940) bez napisow EN"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "lifestyle",
+      "order": 9,
+      "sourceUrl": "https://static-ussite.tineco.com/5.jpg_b29a0e49-4.jpg",
+      "width": 900,
+      "height": 750,
+      "bytes": 112119,
+      "sha256": "a6cb72439e6975498ad6949fe8780205bd7b2dd403fba63fdaa09d3250da9df8",
+      "note": "suszenie walka w stacji; kadr (0, 0, 900, 750) bez napisow EN"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "lifestyle",
+      "order": 10,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-stretch-s6-wet-dry-vacuum-cleaner-738242.jpg",
+      "width": 2000,
+      "height": 1650,
+      "bytes": 524019,
+      "sha256": "022520e774f14413bcfd6d8c7e418315c0a408121f686412395a1c0a81c1ab79",
+      "note": "sprzatanie duzego pomieszczenia; kadr (0, 0, 2000, 1650) bez napisow EN"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "lifestyle",
+      "order": 11,
+      "sourceUrl": "https://store.tineco.com/cdn/shop/files/tineco-floor-one-stretch-s6-wet-dry-vacuum-cleaner-688415.jpg",
+      "width": 2000,
+      "height": 1700,
+      "bytes": 395126,
+      "sha256": "0e4828bfcda3967e029988ad44ab826738cf5b3df0c75669556786c48583b89e",
+      "note": "aplikacja w telefonie; kadr (0, 0, 2000, 1700) bez napisow EN"
+    },
+    {
+      "file": "logo-tineco-plotno.png",
+      "kind": "logo",
+      "order": 12,
+      "sourceUrl": "repo produkty-media/odkurzacz-myjacy-tineco-floor-one-s9-artist-premium/logo-tineco-plotno.png",
+      "width": 1200,
+      "height": 300,
+      "bytes": 25663,
+      "sha256": "4f3131dbface27dd76d32c9e411db4bb53fe11a3898af48db0e2ad5f79503dc0",
+      "inkRatio": 0.3
+    }
+  ],
+  "note": "Zdjecia producenta (store.tineco.com, uk.tineco.com); kadry bez angielskich napisow."
+}
