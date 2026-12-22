@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T14:30:00.000Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/odkurzacze-do-pracy-na-mokro-i-sucho/wd-3-p-v-19-4-20-16281760.html",
+  "slug": "karcher-wd-3-p-v-19-4-20-1-628-176-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281760/mainproduct/191025/d0.jpg",
+      "opis": "packshot całego zestawu na białym tle",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 259564,
+      "sha256": "aaf9cf427e6c64fa16bd3c03a3cd20eec7e69674656a93bc460ee6d359cabd6e"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://erpixkarcher24.pl/7444/wd-3-p-v-19420-odkurzacz-uniwersalny-karcher-1628-1760.jpg",
+      "opis": "odkurzacz z gniazdem na głowicy, z wężem, rurami i ssawką podłogową, widok z boku",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 82193,
+      "sha256": "b86929fd112868266fbdb15847c9c205b23f8024061686f0ef124ae641716cae"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628170_det_05502x502.jpg",
+      "opis": "podłączanie wtyczki elektronarzędzia do gniazda odkurzacza",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 361766,
+      "sha256": "c24326892b3019e203c3ec17bc2f9612a0f4e894bde18d812115cc7a3f12be75"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281760/application/172739/d0.jpg",
+      "opis": "szlifowanie drewna z odkurzaczem podłączonym do szlifierki",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 592114,
+      "sha256": "b8ccfb39f8f512a42dadfd7f4d8c42d698c4ece8031ed2f3281bdc0e40b7fac3"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628170_det_02502x502.jpg",
+      "opis": "zdjęta głowica z filtrem kartridżowym nad zbiornikiem",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 186129,
+      "sha256": "39487c152c2041120e784cea9b116acbbcdc93f2876840f5951918ac6902db25"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628170_det_01502x502.jpg",
+      "opis": "akcesoria, wąż i przewód schowane na urządzeniu, widok z tyłu",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 236139,
+      "sha256": "374eacbd1943cb92f53e14d9cfa327bc074bc005eb45a9c733a7d053b9362b9a"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628170_det_08502x502.jpg",
+      "opis": "wąż ssący owinięty wokół głowicy, widok z góry",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 271894,
+      "sha256": "7313d0431674a571dddf1e1d7eee3d8d5c3f462ec5e66eff2b9e49df1ba9e7c7"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://erpixkarcher24.pl/7443/wd-3-p-v-19420-odkurzacz-uniwersalny-karcher-1628-1760.jpg",
+      "opis": "odkurzacz z gniazdem na głowicy, widok z przodu",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 73824,
+      "sha256": "691a390780b5a228a8dd92574a6a23b98d8b67014ba7bc51355b43613cdde129"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281760/application/172133/d0.jpg",
+      "opis": "odkurzanie wiórów z podłogi warsztatu",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 568728,
+      "sha256": "0c80eef44a6727b03f66013c01a0f19a430d06c826cc23153ecf6e85e2c0bf03"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281760/application/172063/d0.jpg",
+      "opis": "odkurzanie wnętrza samochodu ssawką szczelinową",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 441080,
+      "sha256": "a1af01a885940a5fd71ddb448490c1c46996bc2ac3c51cb6d60fa62e9b45fc10"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281760/application/172097/d0.jpg",
+      "opis": "zbieranie wody z podłogi w pralni",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 385856,
+      "sha256": "4ad49c0bb874fad9c35e02ab68e0a9eed54198ad31e7fbf483655c68067ff95c"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281760/application/172110/d0.jpg",
+      "opis": "odkurzanie szczelin między płytami tarasu",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 689238,
+      "sha256": "8d73dccb9ba75fe20587725a17d25160bb7d7c341c79961e37f5a7fcee7f6d7a"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "opis": "logo marki Kärcher",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ]
+}
