@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T13:07:40.887Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-57131-Air-Fryer-Dreame-Tasti-PT60-czarny.html",
+  "slug": "air-fryer-dreame-pt60-czarny",
+  "galleryOrder": [
+    "produkt-01.png",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.png",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/fef601aa7595c000fcc4c990d88a2d5e/pol_pl_Air-Fryer-Dreame-Tasti-PT60-czarny-57131_1_13.png",
+      "width": 800,
+      "bytes": 561412,
+      "sha256": "26c97bb64954476929013486d84a7293c4797b1efdf28101f23dba2dc5409ce6"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/1015e20d09507a76ef4ae7a18915f7e5/pol_pl_Air-Fryer-Dreame-Tasti-PT60-czarny-57131_5.webp",
+      "width": 800,
+      "bytes": 54728,
+      "sha256": "94e4603998b68e50baccaeeb68184be8cbfbca1e219cfb1b7347f33781604b4f"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/5998b92a72b28fbeb042d24228515982/pol_pl_Air-Fryer-Dreame-Tasti-PT60-czarny-57131_7.webp",
+      "width": 800,
+      "bytes": 70922,
+      "sha256": "7914e0e3fe898858961cc2576903a04550dda96ffa266883821f3993933a89a0"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/6955c09a5fdf1ba20ddf751d64e0814d/pol_pl_Air-Fryer-Dreame-Tasti-PT60-czarny-57131_8.webp",
+      "width": 800,
+      "bytes": 59414,
+      "sha256": "9d62f04095bd194c333e63604c9da4e71216413ee3feecb8e9c7a045c10e9845"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/695561ad8ea34b098c670e81329f3d48/pol_pl_Air-Fryer-Dreame-Tasti-PT60-czarny-57131_6.webp",
+      "width": 800,
+      "bytes": 33318,
+      "sha256": "b7f5f555ddd6999bc40fc27a64f8d0523cf6d76dbb0d6333e06540b01562d522"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 1,
+      "sourceUrl": "repo: odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
