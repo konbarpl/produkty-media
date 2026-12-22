@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:24:47.788Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-42902-Suszarka-lokowka-Dreame-AirStyle.html",
+  "slug": "suszarko-lokowka-dreame-airstyle-amf17a",
+  "galleryOrder": [
+    "produkt-08.webp",
+    "produkt-12.webp",
+    "produkt-13.webp",
+    "produkt-05.webp",
+    "produkt-01.webp",
+    "produkt-03.webp",
+    "produkt-15.webp",
+    "produkt-02.webp",
+    "produkt-04.webp",
+    "produkt-10.webp",
+    "produkt-14.webp",
+    "produkt-07.webp",
+    "produkt-16.webp",
+    "produkt-11.webp",
+    "produkt-09.webp",
+    "produkt-06.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/408a425acb0b195778784664e2fa2b9c/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_16.webp",
+      "width": 800,
+      "bytes": 17328,
+      "sha256": "e1ec916a8864bc6ec8339f15a599457fed39081b1a5bc065132f13d58c3cb073"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/e08a368b8ae49a09e50e7e87ae7da839/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_18.webp",
+      "width": 800,
+      "bytes": 14402,
+      "sha256": "c9736271ec353cc2e0b267dc69024a778bc20a8fc53d1f48069e382ebfe5987b"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/cfca503be9273a732fc90c5638f2598e/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_19.webp",
+      "width": 800,
+      "bytes": 21570,
+      "sha256": "b0b5e861cf19a3d3f7c1cb6a1c539c7da0afe8f313b86e59d5acdfcf3595790e"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/dd34d6561b4b37f9e8a910191ce33d7f/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_20.webp",
+      "width": 800,
+      "bytes": 14740,
+      "sha256": "12b0120d5f11e213f2c6da0459b11b49012f92d6df97dbdd230f95fbf31e6557"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/4ad2f344a70611fe39fa5c034b1bb832/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_21.webp",
+      "width": 800,
+      "bytes": 14986,
+      "sha256": "505485064b5ec0151fc08b1e946621103f0dced30d4235244f5237438d3ec2ba"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 16,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/7ef429da1e43b51b54116ad08baa904d/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_22.webp",
+      "width": 800,
+      "bytes": 63340,
+      "sha256": "38c4686710a0916d75b0105d2538caf52300cb4078b3bd4b6b9d072be1b49aef"
+    },
+    {
+      "file": "produkt-07.webp",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/fdd30a233093cbf53c362ab309a1cf38/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_23.webp",
+      "width": 800,
+      "bytes": 17554,
+      "sha256": "ddf7b6d86648252399ea055dd8f7f6f11d7e5eacd6e07b53d54df474b17a8537"
+    },
+    {
+      "file": "produkt-08.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/1ad82523592e179532642d8ed2397234/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_24.webp",
+      "width": 800,
+      "bytes": 35740,
+      "sha256": "cc7695bb12bf860344ecbe74fa79d97b834c12c343888cf221ec1e856bbf4264"
+    },
+    {
+      "file": "produkt-09.webp",
+      "kind": "product",
+      "order": 15,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/f013da5e7a45038c01180cc098e74658/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_25.webp",
+      "width": 800,
+      "bytes": 36390,
+      "sha256": "6e7d3eb86baa3e0bafd19ce5008bff7a1019cb9c9b709a9c7f22ffd0a47f2e7b"
+    },
+    {
+      "file": "produkt-10.webp",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/be80a2aaff54908e26a5957955742266/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_26.webp",
+      "width": 800,
+      "bytes": 16420,
+      "sha256": "e98116434f530fb86c9be9a1ec0341682f04be6b16e7e0fe13846965c5a3cf2a"
+    },
+    {
+      "file": "produkt-11.webp",
+      "kind": "product",
+      "order": 14,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/ecb34606975bcef278c8451652a6cd6a/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_27.webp",
+      "width": 800,
+      "bytes": 28178,
+      "sha256": "bfadfd871cba533f3ab174ee50fc07504426b4131e845417a13ec3ad460e8176"
+    },
+    {
+      "file": "produkt-12.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/c7da7470d1c20c52b8758e762551e4fa/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_28.webp",
+      "width": 800,
+      "bytes": 34560,
+      "sha256": "b9ac6365c300467bc64b84b5e1b2107de9226fc3b87294e41d895d62dbd1a1ff"
+    },
+    {
+      "file": "produkt-13.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/fe7961865255d23c1913df7469f02b3d/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_29.webp",
+      "width": 800,
+      "bytes": 14702,
+      "sha256": "7f2460483af945bc5a7f54ef20ecc058594ae472b4de4cfe80a4e96026d222f8"
+    },
+    {
+      "file": "produkt-14.webp",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/21fc0e6f83da3fe0287a056e0905642d/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_30.webp",
+      "width": 800,
+      "bytes": 14684,
+      "sha256": "2e48dca4916542afe834a2461baf81d1060af1f5baea3ba4f334d80d52da170d"
+    },
+    {
+      "file": "produkt-15.webp",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/9ed8cc17b7d700184e8554a51df01216/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_31.webp",
+      "width": 800,
+      "bytes": 23210,
+      "sha256": "e0f821e5c347e98f84152ab1826751e3fcc1178c2f2b05af7489bd0a8201687a"
+    },
+    {
+      "file": "produkt-16.webp",
+      "kind": "product",
+      "order": 13,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/c90e6d9d03f0bec02fd70f8730dc397f/pol_pl_Suszarka-lokowka-Dreame-AirStyle-42902_32.webp",
+      "width": 800,
+      "bytes": 13558,
+      "sha256": "8b3ddc4fbe17c34e1d28f1c44ef004cdce2a699368144990e4fcca93f326ae25"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 17,
+      "sourceUrl": "https://assets.innpro.pl/5864/16891/Dreame-Air-Styler.jpg",
+      "width": 1171,
+      "bytes": 59473,
+      "sha256": "a16752511bec92784424d61f83dcf81d5bd3d116ce8c89930068ac25ae0c6221"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 18,
+      "sourceUrl": "https://assets.innpro.pl/5864/16891/Dreame-Air-Styler-perfekcyjne-stylizowanie.jpg",
+      "width": 1171,
+      "bytes": 37594,
+      "sha256": "1e840bf1a25b9a49bf210695d87fb7d86e22baba9fad2664e60dab510b8113a9"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "order": 19,
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 15
+}
