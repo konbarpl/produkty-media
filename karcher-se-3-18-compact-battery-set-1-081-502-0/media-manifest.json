@@ -1,0 +1,143 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-22T12:42:19.133Z",
+ "sourcePage": "https://www.karcher.com/at/de/home-und-garden/produkte/se-3-18-compact-battery-set-25-p10815020",
+ "slug": "karcher-se-3-18-compact-battery-set-1-081-502-0",
+ "galleryOrder": [
+  "produkt-01.jpg",
+  "produkt-02.jpg",
+  "produkt-03.jpg",
+  "produkt-04.jpg",
+  "produkt-05.jpg",
+  "produkt-06.jpg",
+  "produkt-07.jpg",
+  "produkt-08.jpg",
+  "produkt-09.jpg",
+  "produkt-10.jpg",
+  "produkt-11.jpg",
+  "logo-karcher.jpg"
+ ],
+ "files": [
+  {
+   "file": "produkt-01.jpg",
+   "kind": "product",
+   "order": 1,
+   "sourceUrl": "https://s1.kaercher-media.com/mam/10815020/mainproduct/082d62c5-9a80-4208-ba4d-e17d31362320/d0.jpg",
+   "width": 1600,
+   "bytes": 380930,
+   "sha256": "3db6c1811e2b909378f0cb2b7349b45d59d9896b44c455926dec500f34d2c0f1",
+   "opis": "packshot: urządzenie, dysza szczelinowa, akumulator i ładowarka na białym tle"
+  },
+  {
+   "file": "produkt-02.jpg",
+   "kind": "product",
+   "order": 2,
+   "sourceUrl": "https://s1.kaercher-media.com/mam/10815020/product/202066/d0.jpg",
+   "width": 1600,
+   "bytes": 377428,
+   "sha256": "a94123df48d476db5c395a4337d86b0cb0f84120d5c7da69835e963c801ac0a5",
+   "opis": "urządzenie z drugiej strony z dyszą do tapicerki, białe tło"
+  },
+  {
+   "file": "produkt-03.jpg",
+   "kind": "product",
+   "order": 3,
+   "sourceUrl": "https://s1.kaercher-media.com/mam/10815020/application/200236/d0.jpg",
+   "width": 1600,
+   "bytes": 534357,
+   "sha256": "2293599e9ad47554fa813b15e798aebd6ce7ad3aac65c42b46440a0b67e69ed1",
+   "opis": "pranie fotela w samochodzie, plan szeroki"
+  },
+  {
+   "file": "produkt-04.jpg",
+   "kind": "product",
+   "order": 4,
+   "sourceUrl": "https://s1.kaercher-media.com/mam/10815020/application/200251/d0.jpg",
+   "width": 1600,
+   "bytes": 1056209,
+   "sha256": "761b4a1689453dfd3c8eec1e869580af94372a5fa888bae224bf618f1191dc70",
+   "opis": "pranie dywanika i podłogi w samochodzie"
+  },
+  {
+   "file": "produkt-05.jpg",
+   "kind": "product",
+   "order": 5,
+   "sourceUrl": "https://s1.kaercher-media.com/mam/10815020/application/200248/d0.jpg",
+   "width": 1600,
+   "bytes": 989551,
+   "sha256": "1342f95eecf3f8250dc17f67836c48e1c2f70de8ba0ed556789afac59d8b3f9e",
+   "opis": "czyszczenie fotelika w samochodzie"
+  },
+  {
+   "file": "produkt-06.jpg",
+   "kind": "product",
+   "order": 6,
+   "sourceUrl": "https://s1.kaercher-media.com/images/pim/SE_3_18_garden_chair_app_02_CI20502x502.jpg",
+   "width": 2000,
+   "bytes": 390533,
+   "sha256": "15dd6ec79dad1f077997ec3a4118be5adb5cdaa080ff62e65cf093fe4fef1cb7",
+   "opis": "dysza do tapicerki w trakcie natrysku, zbliżenie"
+  },
+  {
+   "file": "produkt-07.jpg",
+   "kind": "product",
+   "order": 7,
+   "sourceUrl": "https://s1.kaercher-media.com/mam/10815020/detail/202063/d0.jpg",
+   "width": 1600,
+   "bytes": 391163,
+   "sha256": "4df633cb4e3ec16880184a923ec57e9dee06b59fd075452f36f2a9ddb478339c",
+   "opis": "wyjmowane zbiorniki na urządzeniu, zbliżenie"
+  },
+  {
+   "file": "produkt-08.jpg",
+   "kind": "product",
+   "order": 8,
+   "sourceUrl": "https://s1.kaercher-media.com/mam/10815020/detail/201719/d0.jpg",
+   "width": 1600,
+   "bytes": 416646,
+   "sha256": "6c4755797124062a93803bb05ceca818db9ba13ca91ed1678b92c128ca46f233",
+   "opis": "funkcja czyszczenia systemu: wąż włożony do urządzenia"
+  },
+  {
+   "file": "produkt-09.jpg",
+   "kind": "product",
+   "order": 9,
+   "sourceUrl": "https://s1.kaercher-media.com/mam/10815020/product/202071/d0.jpg",
+   "width": 1600,
+   "bytes": 228549,
+   "sha256": "dd670d07ddac267e2a7b877493fa2a3f84f49e354564ad28ea716447633c43bc",
+   "opis": "zbiornik z instrukcją czyszczenia systemu, białe tło"
+  },
+  {
+   "file": "produkt-10.jpg",
+   "kind": "product",
+   "order": 10,
+   "sourceUrl": "https://s1.kaercher-media.com/mam/10815020/application/200232/d0.jpg",
+   "width": 1600,
+   "bytes": 539017,
+   "sha256": "7047b42684ae37457ddc7d83f8f4f8dcc64d3605365a5352c4f5ebdecf2d7507",
+   "opis": "pranie dywanu w domu"
+  },
+  {
+   "file": "produkt-11.jpg",
+   "kind": "product",
+   "order": 11,
+   "sourceUrl": "https://s1.kaercher-media.com/mam/10815020/application/200249/d0.jpg",
+   "width": 1600,
+   "bytes": 1128802,
+   "sha256": "a866d00639896906a5b1ebf67264be8f294ff172809fb41b01a516df89609cc1",
+   "opis": "czyszczenie poduszek leżaka w ogrodzie"
+  },
+  {
+   "file": "logo-karcher.jpg",
+   "kind": "logo",
+   "order": 12,
+   "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+   "opis": "logo marki Kärcher",
+   "width": 1200,
+   "bytes": 15957,
+   "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327"
+  }
+ ],
+ "dropped": 0
+}
