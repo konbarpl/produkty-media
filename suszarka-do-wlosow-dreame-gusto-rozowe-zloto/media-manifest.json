@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:32:56.573Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-54606-Suszarka-do-wlosow-Dreame-Gusto-rozowe-zloto.html",
+  "slug": "suszarka-do-wlosow-dreame-gusto-rozowe-zloto",
+  "galleryOrder": [
+    "produkt-01.png",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "produkt-06.webp",
+    "produkt-07.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.png",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/c825f417a38b019e4c7155e82147cb7d/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-rozowe-zloto-54606_1_13.png",
+      "width": 800,
+      "bytes": 344058,
+      "sha256": "cdcde960e11c6220b88452f073690e4a67cda2387cf4276fc7f9f219ec096638"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/15959cd366e502e29b518722ad2c1ea2/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-rozowe-zloto-54606_1.webp",
+      "width": 800,
+      "bytes": 17572,
+      "sha256": "50e28d1cc60d8c320b7b86c4581f852dbe77ade5fbd7f1f45d85bcec3a8e8445"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/86d6d60afe00fd0fbaba7fc6c2283c74/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-rozowe-zloto-54606_5.webp",
+      "width": 800,
+      "bytes": 17118,
+      "sha256": "256ad8acb5be2bd1f0cf4a4ac193719d7c3adae1b5ce918e77e2f5547ed183c8"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/25164a51938062e6fb6bdd43b5eda4eb/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-rozowe-zloto-54606_2.webp",
+      "width": 800,
+      "bytes": 17022,
+      "sha256": "d96ddcf304761f72b51625b60480028f6ae140cbeb7f0ec729f4ab8dd7049568"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/8862ba09a1d5525ee10efebaa6c15ddc/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-rozowe-zloto-54606_3.webp",
+      "width": 800,
+      "bytes": 16174,
+      "sha256": "6f8e72423baaed68941f2839d6d432e9cabf1cdb075c2c1839c9b4f3552c484f"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/113972d035a5a4fac8b6a2b3b3338099/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-rozowe-zloto-54606_4.webp",
+      "width": 800,
+      "bytes": 11424,
+      "sha256": "09f82515a821cda9c586ab0a7befc1afb9cc0733d1c51a81e12be3b643d77bec"
+    },
+    {
+      "file": "produkt-07.webp",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/f983d1eb9029babfce70784e6398c054/pol_pl_Suszarka-do-wlosow-Dreame-Gusto-rozowe-zloto-54606_6.webp",
+      "width": 800,
+      "bytes": 16550,
+      "sha256": "aed8ba9b07b1a2ea8903ee21f5b3afa865bf145d23f7ef0534a72aaaf4f13998"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/18336/24413/Kobieta siedzi na sofie i trzyma w ręku suszarkę do włosów Dreame Gusto, kierując ją na włosy..jpg",
+      "width": 1171,
+      "bytes": 76307,
+      "sha256": "ef5465897e543d561b515010440e47e8ea1bf87744c6ed733306350a7f28ae06"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/18336/24413/Kobieta suszy i stylizuje włosy szczotką i suszarką Dreame Gusto..jpg",
+      "width": 1171,
+      "bytes": 50919,
+      "sha256": "4e4d1f3825f57abe157362d9ed01f5e6ba5e76c39fd5ce01d845c28c079b8b3a"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/18336/24413/Kobieta z kręconymi włosami trzyma przy szyi suszarkę Dreame Gusto z dyfuzorem..jpg",
+      "width": 1171,
+      "bytes": 77836,
+      "sha256": "36f6b61a6efcea5ae87d40ad2b78153cfd2540200b01882b4ab344455837851d"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/18336/24413/Kobieta prostuje włosy suszarką Dreame Gusto z zamontowaną wąską końcówką..jpg",
+      "width": 1171,
+      "bytes": 65054,
+      "sha256": "e23549b33c292f613bd43e77040dc3f3f50d1fe05856aca1b617d06242394fde"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/18336/24413/Kobieta stylizuje włosy suszarką Dreame Gusto, trzymając urządzenie przy głowie w sypialni..jpg",
+      "width": 1171,
+      "bytes": 46266,
+      "sha256": "1a48f75067200b0705e6c7bdcedea8278386df3de5e92365cb353a24f177ebee"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
