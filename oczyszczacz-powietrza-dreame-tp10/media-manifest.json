@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T11:53:31.075Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-65495-Oczyszczacz-powietrza-Dreame-TP10.html",
+  "slug": "oczyszczacz-powietrza-dreame-tp10",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "produkt-06.webp",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "opis-04.jpg",
+    "opis-05.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/7b3b40d61f78d7c815a5ffdbb68b9838/pol_pl_Oczyszczacz-powietrza-Dreame-TP10-65495_1.webp",
+      "width": 800,
+      "bytes": 41008,
+      "sha256": "a7634db35aab57de9bbce29ff4c5d041369fb5e6f4d11e6b71e24783f408293b"
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/3be852ce878dddc42ac6a2eed58710e0/pol_pl_Oczyszczacz-powietrza-Dreame-TP10-65495_2.webp",
+      "width": 800,
+      "bytes": 52960,
+      "sha256": "f81400b803cecb5c247c1f2941f1de528af349dd9cb42f8fe8dfae2e562df027"
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/5c1e8dfe3d1b3cb624781fe7ee077aef/pol_pl_Oczyszczacz-powietrza-Dreame-TP10-65495_3.webp",
+      "width": 800,
+      "bytes": 41306,
+      "sha256": "54736d8b1ef38068b655cd53ce3ac8badf2bcd7ffb647adb73e8f69523958ebe"
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/606090709f7f17ebd6b0d7d85fbc7a60/pol_pl_Oczyszczacz-powietrza-Dreame-TP10-65495_4.webp",
+      "width": 800,
+      "bytes": 39046,
+      "sha256": "8f37fa2894befe514d6073fcc66c4c36dea57ec841b59fc5aaec32257b6ec0c1"
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/6369beaaa4615343df311c9d4ca5aa51/pol_pl_Oczyszczacz-powietrza-Dreame-TP10-65495_5.webp",
+      "width": 800,
+      "bytes": 41326,
+      "sha256": "a50464b4af31325b02c4cca2843a40025ed97f32825d63e3dc1f4e878d8ef8fe"
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/6d526dd8f98522a507a28c1dba06c917/pol_pl_Oczyszczacz-powietrza-Dreame-TP10-65495_6.webp",
+      "width": 800,
+      "bytes": 50694,
+      "sha256": "416afa3eb38bf2aa75c813565f3680c60e330e108bd9cc8b207b9601029d02d7"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/24768/33134/1-kobieta-z-corka-siedza-na-kanapie-przed-nimi-stoi-oczyszczacz-powietrza-dreame-tp10-61b5da6f-2dfc-4ab9-9b70-5b3771e981ba.jpg",
+      "width": 1171,
+      "bytes": 90318,
+      "sha256": "8a509e9cf0b05a149a152f9d4fb542266249fd186f1afa1cf63367b2f58a48a8"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/24768/33134/3-potrojny-system-filtracji-w-oczyszczaczu-dreame-tp10-928b8477-544e-4a73-a1a9-549e33c4695c.jpg",
+      "width": 1171,
+      "bytes": 32446,
+      "sha256": "764285ac780ec34a966e99a9767bcd42b6c3bb36b39870f339e26196abafc8a3"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/24768/33134/5-matka-z-corka-spia-w-lozku-obok-stoi-dreame-tp10-oczyszczacz-powietrza-a93aab11-e0d2-40e5-9ee8-62db811a4122.jpg",
+      "width": 1171,
+      "bytes": 76945,
+      "sha256": "3e64a6fe4c13bd2623aa9e5ed6a4d3d6cfcfe1295843941dba244c64ac1024f1"
+    },
+    {
+      "file": "opis-04.jpg",
+      "kind": "lifestyle",
+      "order": 4,
+      "sourceUrl": "https://assets.innpro.pl/24768/33134/8-kobieta-korzysta-z-laptopa-przy-biurku-obok-niej-stoi-oczyszczacz-powietrza-dreame-tp10-4a42684d-a7c8-4ab4-adde-5c406b3d4cc4.jpg",
+      "width": 1171,
+      "bytes": 79658,
+      "sha256": "2c717832ce46df856fed35accd04d0af52f7d3e64d4477627cd70c85ded26087"
+    },
+    {
+      "file": "opis-05.jpg",
+      "kind": "lifestyle",
+      "order": 5,
+      "sourceUrl": "https://assets.innpro.pl/24768/33134/0-baner-dreame-tp10-285fd7a9-4d5b-49b6-bd44-b991d75c55ef.jpg",
+      "width": 1171,
+      "bytes": 40450,
+      "sha256": "5111051ee26d9403aeb89a547244f1ebf0f935696f9c07585a114ef826874750"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 12,
+      "sourceUrl": "dropshipping/produkty listy/produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg (kopia)",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 6,
+  "uwaga": "ETAP 1 (G142, 22.12.2026): 6 zdjec produktu (data-img_high_res) + 5 zdjec opisu o szerokosci 1171 px z karty sklep.dreame-polska.pl (harvest_from_list.mjs; harvest_images.js padl - brak wersji Chromium Playwright). 6 wezszych zdjec opisu (554 px) pominiete: ponizej progu 900 px (gotchas) i 600 px (wiedza); kopie w claude/erli-research/_tmp/oczyszczacz-powietrza-dreame-tp10/male/. Logo na koncu."
+}
