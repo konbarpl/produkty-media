@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T13:01:14.000Z",
+  "sourcePage": "https://www.karcher.com/pl/home-garden/odkurzacze-do-pracy-na-mokro-i-sucho/wd-4-s-v-20-5-22-16282600.html",
+  "slug": "karcher-wd-4-s-v-20-5-22-1-628-260-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "produkt-13.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16282600/mainproduct/220971/d0.jpg",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 265325,
+      "sha256": "2d864f20045910f98efca4ebeded682b5a200f1b4412afe27f09303201b9608d",
+      "opis": "packshot całego zestawu na białym tle"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://erpixkarcher24.pl/7381/wd-4-s-v-20522-odkurzacz-uniwersalny-kaercher-1628-2600.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 86907,
+      "sha256": "2604df1b469c49643bf99573f2bd7e60ad336a67fc15eaad7a8d85aa1669e05e",
+      "opis": "odkurzacz z podłączonym wężem, zbiornik ze stali nierdzewnej"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16282600/application/172041/d0.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 364208,
+      "sha256": "8e43181a48ebe9a516accc6ea76905ff8e998ee90e675849c9da2f4820484a11",
+      "opis": "zbieranie wody z podłogi garażu przy samochodzie"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16282600/application/172039/d0.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 390293,
+      "sha256": "3e72387b8651da89086ab792bd6aa36c974b259ade84cf7e61864f7a75aaf5b8",
+      "opis": "odkurzanie trocin i okruchów z betonowej podłogi"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/2e6bfce4-b414-4c40-919d-299257604092.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 268896,
+      "sha256": "e41b9846a41daa200ae44481e8426d6e90ff02810513bdf6d46403cdd2983d85",
+      "opis": "wyjmowanie kasety z płaskim filtrem falistym"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://erpixkarcher24.pl/7380/wd-4-s-v-20522-odkurzacz-uniwersalny-kaercher-1628-2600.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 74957,
+      "sha256": "f21da007b2c09d18acb53356d19d9e4d91cb4b094c91d71eaad8793e72e1c356",
+      "opis": "otwieranie kasety filtra z tyłu głowicy"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://erpixkarcher24.pl/7384/wd-4-s-v-20522-odkurzacz-uniwersalny-kaercher-1628-2600.jpg",
+      "width": 1418,
+      "height": 1200,
+      "bytes": 121447,
+      "sha256": "4004768ea77fac6b51ab87ee75b2a3e43bb08988c668dc8d1cd1b73f5cc5c75a",
+      "opis": "wąż podłączany do przyłącza wydmuchu na głowicy"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://erpixkarcher24.pl/7385/wd-4-s-v-20522-odkurzacz-uniwersalny-kaercher-1628-2600.jpg",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 57178,
+      "sha256": "2d7acbf8f4a32e6b837415795a6806fc9304e0d97b9cd78083b5483a44fcb502",
+      "opis": "głowica zdjęta ze stalowego zbiornika, w środku worek fizelinowy"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16282600/application/172071/d0.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 440646,
+      "sha256": "ee2f5c26acd5c8e35be350ba194b7dd22ee7ccb3d18ddf7541faf5292c26993d",
+      "opis": "odkurzanie bagażnika samochodu"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/48dc260e-d8e5-49e4-8e58-7f31ade6ff25.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 320068,
+      "sha256": "c92f0177c05f78c814210ad7cf197b5ce64bbef60857cfa4013f208f806e9f6d",
+      "opis": "wąż ssący zwinięty na głowicy, widok z góry"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/9b28e6c1-8d8a-4de5-bfa4-54b95f15987f.jpg",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 275541,
+      "sha256": "7592afe563a93f2bf3cc9d73f533abd8d24f2d77ba3b8219bd17b95a21f80806",
+      "opis": "rury, ssawka i kabel schowane z tyłu urządzenia"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16282600/application/172109/d0.jpg",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 716015,
+      "sha256": "afd707bc129d3fec623573b8d76e03b2ed1220b218309d935483549de0f39409",
+      "opis": "wybieranie liści z odpływu liniowego"
+    },
+    {
+      "file": "produkt-13.jpg",
+      "kind": "product",
+      "order": 13,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16282600/application/173066/d0.jpg",
+      "width": 1600,
+      "height": 1000,
+      "bytes": 668498,
+      "sha256": "73728856191b340f297d9cfb7f24bdc8224878c0b18cbc7f2d205a64a15af1f0",
+      "opis": "odkurzanie drewnianego tarasu"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 14,
+      "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "opis": "logo marki Kärcher",
+      "inkRatio": 0.299
+    }
+  ]
+}
