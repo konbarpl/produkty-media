@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:32:45.713Z",
+  "sourcePage": "https://sklep.dreame-polska.pl/product-pol-55666-Suszarka-do-wlosow-Dreame-Mini-rozowa.html",
+  "slug": "suszarka-do-wlosow-dreame-mini-rozowa",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "opis-01.jpg",
+    "opis-02.jpg",
+    "opis-03.jpg",
+    "logo-dreame-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/478bbf67022f3a7cc2c078502f6f358e/pol_pl_Suszarka-do-wlosow-Dreame-Mini-rozowa-55666_1.jpg",
+      "width": 800,
+      "bytes": 47103,
+      "sha256": "e2516327c94ba1c2f8a26d68d0ad7d7b9cbb86d8f5038ec07f33ee7bdaab1749"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/c7d4ff504fb64c0c462d1ab90aa969c5/pol_pl_Suszarka-do-wlosow-Dreame-Mini-rozowa-55666_3.jpg",
+      "width": 800,
+      "bytes": 46722,
+      "sha256": "2859d3c1af0dda6b9f3d1c1579dee955bbe840804abe2b9272113fa00d779660"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/5f8f0e01125ed999ac4fac011c8278fa/pol_pl_Suszarka-do-wlosow-Dreame-Mini-rozowa-55666_2.jpg",
+      "width": 800,
+      "bytes": 47911,
+      "sha256": "02c97c2ed6e4590422a767e54c6c21606f0b63267a692ab7e01f029d43bbb939"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/0286ef32256672cc1c18b23860850ad0/pol_pl_Suszarka-do-wlosow-Dreame-Mini-rozowa-55666_4.jpg",
+      "width": 800,
+      "bytes": 40104,
+      "sha256": "0dbd9566addcf263a248d10a5519518185ab4c2510229cc92905acb9c9a77224"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://sklep.dreame-polska.pl/hpeciai/cbc48dfdf40251875b93f7b2069fa70c/pol_pl_Suszarka-do-wlosow-Dreame-Mini-rozowa-55666_5.jpg",
+      "width": 800,
+      "bytes": 47976,
+      "sha256": "7fe217a0b9a2d3bd3e5618a272c482bb652f13b5b1d1db8a37dda272b7573a53"
+    },
+    {
+      "file": "opis-01.jpg",
+      "kind": "lifestyle",
+      "order": 1,
+      "sourceUrl": "https://assets.innpro.pl/17437/24461/Cztery%20r%C3%B3%C5%BCowe%20Suszarki%20do%20w%C5%82os%C3%B3w%20Dreame%20Mini.jpg",
+      "width": 1171,
+      "bytes": 29497,
+      "sha256": "54cd8917cae20d8900062f87bc6889dfa4dbf51c51d018d100c8cf476dfc7301"
+    },
+    {
+      "file": "opis-02.jpg",
+      "kind": "lifestyle",
+      "order": 2,
+      "sourceUrl": "https://assets.innpro.pl/17437/24461/Dziewczynka%20suszy%20w%C5%82osy%20Suszark%C4%85%20do%20w%C5%82os%C3%B3w%20Dreame%20Mini%20R%C3%B3%C5%BCow%C4%85.jpg",
+      "width": 1171,
+      "bytes": 71471,
+      "sha256": "16df69368134b8edeafbcb28db0ba888778d9e245998116674b115ca1adaaad0"
+    },
+    {
+      "file": "opis-03.jpg",
+      "kind": "lifestyle",
+      "order": 3,
+      "sourceUrl": "https://assets.innpro.pl/17437/23099/Por%C3%B3wnanie%20w%C5%82os%C3%B3w%20kobiety%20przed%20i%20po%20wysuszeniu%20Suszark%C4%85%20do%20w%C5%82os%C3%B3w%20Dreame%20Mini.jpg",
+      "width": 1171,
+      "bytes": 40050,
+      "sha256": "5aac910766be464e9957b57078c4acded3a6330a19c8a628871fd8ad460d8c84"
+    },
+    {
+      "file": "logo-dreame-plotno.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "kopia z produkty-media/odkurzacz-myjacy-dreame-t16-pro-steam/logo-dreame-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 13078,
+      "sha256": "8eec6b8c4f4b3e5d5ca588afb5a9d67e6487b7f8c0cc35d641e0b6ad4d80cf08",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
