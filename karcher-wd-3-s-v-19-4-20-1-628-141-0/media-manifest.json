@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T14:30:00.000Z",
+  "sourcePage": "https://www.karcher.com/pl/discontinued_products/wd-3-s-v-19-4-20-16281410.html",
+  "slug": "karcher-wd-3-s-v-19-4-20-1-628-141-0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "produkt-12.jpg",
+    "logo-karcher.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281410/mainproduct/176087/d0.jpg",
+      "opis": "packshot całego zestawu na białym tle",
+      "width": 1600,
+      "height": 1600,
+      "bytes": 239293,
+      "sha256": "7b8b017c0304be1c71ebbe5eb3cbf1b11e5221849856994874546327ac122800"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://erpixkarcher24.pl/7372/wd-3-s-v-19-4-20-odkurzacz-uniwersalny-karcher-1628-1410.jpg",
+      "opis": "odkurzacz ze stalowym zbiornikiem z przodu, z wężem, rurami i ssawką podłogową",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 75383,
+      "sha256": "9f88d9251a015a636d75f9ad2cb473946e12e719a0b38cf97fed0bfe83045fc1"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628138_det_02502x502.jpg",
+      "opis": "zdjęta głowica z filtrem kartridżowym nad stalowym zbiornikiem",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 179729,
+      "sha256": "e3dbd8971dbbce589697f8a53100139c910c28b6c7ffd6bde981094cd23446b3"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://erpixkarcher24.pl/7373/wd-3-s-v-19-4-20-odkurzacz-uniwersalny-karcher-1628-1410.jpg",
+      "opis": "fizelinowy worek filtracyjny w stalowym zbiorniku",
+      "width": 1200,
+      "height": 1200,
+      "bytes": 87910,
+      "sha256": "96f2bb324ce208bf4b5a6a1793d37ff05c5d6e854686cdd3ecf043d76e0dade3"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628135_det_01502x502.jpg",
+      "opis": "akcesoria, wąż i przewód schowane na urządzeniu, widok z tyłu",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 247528,
+      "sha256": "0db9dab8d6a0a59cb9d0c8b4cd56369d756e5345be50b9c783c1f1e8927ece4a"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628104_det_11502x502.jpg",
+      "opis": "wąż ssący owinięty wokół głowicy, widok z góry",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 287327,
+      "sha256": "e1fbc354141368742dcd528eaead9b19ce854e273530a323485934c37a9bccf4"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://s1.kaercher-media.com/images/pim/1628104_det_09502x502.jpg",
+      "opis": "schowek na śruby i narzędzia na głowicy",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 298281,
+      "sha256": "23066e73d4943378675b190aa05f03f727f5a0a2befa13c38baa0be048cb7c23"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281410/application/172042/d0.jpg",
+      "opis": "zbieranie wody z podłogi garażu przy samochodzie",
+      "width": 1600,
+      "height": 2405,
+      "bytes": 933376,
+      "sha256": "9a8e4886c4a7945a4783cb5895f4ca1046e341e7390268004073c11c6d52910c"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281410/application/172046/d0.jpg",
+      "opis": "odkurzanie półki w garażu ssawką szczelinową",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 434862,
+      "sha256": "6b0b50caaa0de09f1217e56064b72f01402ddd3ebcf578b4b86824b7456c6e62"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281410/application/172107/d0.jpg",
+      "opis": "odkurzanie tarasu przy drewnie opałowym",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 735529,
+      "sha256": "6dc594ad032fcedc00a5b2fbfef56a591d3fbac7190d4302621e0caceec98a4c"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281410/application/173720/d0.jpg",
+      "opis": "zbieranie rozsypanej ziemi po przesadzaniu kwiatów",
+      "width": 1600,
+      "height": 1065,
+      "bytes": 588901,
+      "sha256": "d240496d4ae2f8d9adf2e02e7ccf28a5ef90fab114edabe4b16f0867077e62c1"
+    },
+    {
+      "file": "produkt-12.jpg",
+      "kind": "product",
+      "order": 12,
+      "sourceUrl": "https://s1.kaercher-media.com/mam/16281410/application/193639/d0.jpg",
+      "opis": "odkurzanie kamiennej ścieżki w ogrodzie",
+      "width": 1600,
+      "height": 2399,
+      "bytes": 2516147,
+      "sha256": "f8c9627a3037d017df55f75464162c1d56f68eb97eb63c3eec046e31e33db393"
+    },
+    {
+      "file": "logo-karcher.jpg",
+      "kind": "logo",
+      "order": 13,
+      "sourceUrl": "produkty-media/karcher-ad-2-1-629-711-0/logo-karcher.jpg",
+      "opis": "logo marki Kärcher",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15957,
+      "sha256": "4dc9394a5063e3fe417cd8870318771ee32e24bfd01601be8df40c5fd46c8327",
+      "inkRatio": 0.299
+    }
+  ]
+}
