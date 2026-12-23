@@ -4,6 +4,7 @@
   "sourcePage": "https://sklep.dreame-polska.pl/product-pol-55915-Suszarka-do-wlosow-Dreame-Pilot.html",
   "slug": "suszarka-do-wlosow-dreame-pilot",
   "galleryOrder": [
+    "miniatura-konrad-1.jpg",
     "produkt-01.webp",
     "produkt-02.webp",
     "produkt-03.webp",
@@ -17,6 +18,15 @@
     "logo-dreame-plotno.jpg"
   ],
   "files": [
+    {
+      "file": "miniatura-konrad-1.jpg",
+      "kind": "product",
+      "order": 0,
+      "sourceUrl": "zdjęcie Konrada z czatu 23.12.2026",
+      "width": 790,
+      "bytes": 91168,
+      "sha256": "aed8df67ba6006203da619b13c8587f9be48679efd4396a6b7c07c981ebc2667"
+    },
     {
       "file": "produkt-01.webp",
       "kind": "product",
