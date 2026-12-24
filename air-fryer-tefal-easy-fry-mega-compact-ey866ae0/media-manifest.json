@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:47:31.243429+00:00",
+  "sourcePage": "https://www.amazon.pl/dp/B0H4TY3XTC",
+  "slug": "air-fryer-tefal-easy-fry-mega-compact-ey866ae0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "karta amazon.pl B0H4TY3XTC, plik 16232e3b.avif",
+      "desc": "packshot na białym tle, na wprost: beżowa obudowa, panel z 8 ikonami i trybem Manual, srebrny uchwyt; angielska plakietka „Easy Cleaning Genius System”",
+      "width": 679,
+      "height": 634,
+      "bytes": 107449,
+      "sha256": "c23dd927bcd4b27cc32b1a36aac964dc7779a7ee638f598bf752ccb28cd4b4f3"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey866_ef_mega_compact_free_edito_1_.jpg",
+      "desc": "cztery ujęcia kosza z góry: kurczak 2 kg, frytki 1,2 kg, pizza 24 cm, 9 babeczek (plik producenta z serii EY866, nie widać obudowy)",
+      "width": 1575,
+      "height": 1181,
+      "bytes": 188168,
+      "sha256": "2c91018f941f80f09b4b0e30acdd328f9988a620adb31fcb7a51b5f5100cf57c"
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 3,
+      "sourceUrl": "logo/logo-tefal-plotno-v2.png",
+      "desc": "logo marki na płótnie 4:1",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ],
+  "dropped": 0
+}
