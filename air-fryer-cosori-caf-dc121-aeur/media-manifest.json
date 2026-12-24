@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:46:18.294Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-kuchni/frytownice/air-fryer-frytkownica-beztluszczowa-cosori-caf-dc121-aeur-10-8l-7-programow-wstepnych",
+  "slug": "air-fryer-cosori-caf-dc121-aeur",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "logo-cosori-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://cosoripolska.pl/533-thickbox_default/cosori-turbo-tower-air-fryer-108-litrow.jpg",
+      "width": 1422,
+      "bytes": 132821,
+      "sha256": "ef6e05ab0dafe87c2d4be4a4904818569ad56f5cbb64ccad603b66d20f05e675",
+      "height": 1422,
+      "desc": "packshot na wprost, białe tło: czarna obudowa, czarne uchwyty, dwa kosze jeden nad drugim"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://cosoripolska.pl/536-thickbox_default/cosori-turbo-tower-air-fryer-108-litrow.jpg",
+      "width": 1422,
+      "bytes": 165309,
+      "sha256": "96c97f0db1335c6afe1aac92197f6833c4e2df29ce9505745d3bf340bee36240",
+      "height": 1422,
+      "desc": "packshot 3/4 z lewej, kosze wsunięte"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://cosoripolska.pl/534-thickbox_default/cosori-turbo-tower-air-fryer-108-litrow.jpg",
+      "width": 1422,
+      "bytes": 259939,
+      "sha256": "626068c231ae751f0b44a844e6edeb78a97330e88d99438eeb745a1878fe3aec",
+      "height": 1422,
+      "desc": "oba kosze wysunięte: ziemniaki w górnym, szparagi w dolnym, obok ruszt z łososiem"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://cosoripolska.pl/535-thickbox_default/cosori-turbo-tower-air-fryer-108-litrow.jpg",
+      "width": 1422,
+      "bytes": 109335,
+      "sha256": "d07c17269e39857ea80679abe72cc1e3352af48b2a6d8d86b595aaa5e21ef175",
+      "height": 1422,
+      "desc": "zbliżenie panelu: strefy 1 i 2, MATCH, SYNC, TEMP, TIME; AIR FRY, ROAST, BAKE, GRILL, REHEAT, DRY, PROOF"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://cosoripolska.pl/546-thickbox_default/cosori-turbo-tower-air-fryer-108-litrow.jpg",
+      "width": 1422,
+      "bytes": 72293,
+      "sha256": "c150c06b37fd269e1d9a2e4e4df2d0dfa0967efe329e66fb230d974e5fcf27ec",
+      "height": 1422,
+      "desc": "widok z góry: oba kosze wysunięte, w środku talerze Crisper"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://cosoripolska.pl/538-thickbox_default/cosori-turbo-tower-air-fryer-108-litrow.jpg",
+      "width": 1422,
+      "bytes": 132007,
+      "sha256": "b2fdc3993c3a622e798a535778891cf006f039220cd18068cbdd75a5a331f7c1",
+      "height": 1422,
+      "desc": "dwa kosze z talerzami Crisper widziane z góry"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://cosoripolska.pl/543-thickbox_default/cosori-turbo-tower-air-fryer-108-litrow.jpg",
+      "width": 1422,
+      "bytes": 126586,
+      "sha256": "57338aaf03edc666578ae5603fec3e5a13aa3981906b76eecebbbf45717810f1",
+      "height": 1422,
+      "desc": "sam kosz (głębszy) pod kątem"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://cosoripolska.pl/542-thickbox_default/cosori-turbo-tower-air-fryer-108-litrow.jpg",
+      "width": 1422,
+      "bytes": 118447,
+      "sha256": "df674804319e68676d529f7b2928b75923bedbe96ae0e5ccf8f917f34dfa1b3c",
+      "height": 1422,
+      "desc": "sam kosz (płytszy) pod kątem"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://cosoripolska.pl/541-thickbox_default/cosori-turbo-tower-air-fryer-108-litrow.jpg",
+      "width": 1422,
+      "bytes": 162832,
+      "sha256": "2fa67bdb3c65cb311e81d121a4a027253c564fdaf27d3b7ba8438ff5ba72ff9b",
+      "height": 1422,
+      "desc": "talerz Crisper pod kątem"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://cosoripolska.pl/539-thickbox_default/cosori-turbo-tower-air-fryer-108-litrow.jpg",
+      "width": 1422,
+      "bytes": 111029,
+      "sha256": "b9c65748546c97ced54c5bff68f55399b3232e96c521fe06baea7db6601eb120",
+      "height": 1422,
+      "desc": "dół obudowy, nóżki"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 11,
+      "sourceUrl": "claude/erli-research/_tmp/g150-frytkownice-2026-12-24/logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "desc": "logo marki Cosori na płótnie 4:1",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
