@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:45:29.627Z",
+  "sourcePage": "https://cosoripolska.pl/",
+  "slug": "air-fryer-cosori-iconic-dual-caf-se901s-ceu",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-cosori-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://cosoripolska.pl/611-thickbox_default/cosori-iconic-dual-smart-air-fryer-86-litra.jpg",
+      "width": 1422,
+      "bytes": 162834,
+      "sha256": "8983b7bb70639fc439799d020f16993f325e5bf60d7aff8293171a7a39ac5a23"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://cosoripolska.pl/613-thickbox_default/cosori-iconic-dual-smart-air-fryer-86-litra.jpg",
+      "width": 1422,
+      "bytes": 138343,
+      "sha256": "4ce79924733a6b73b613c0aef09c3e86ac052b999a726455a039caf3cecef466"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://cosoripolska.pl/615-thickbox_default/cosori-iconic-dual-smart-air-fryer-86-litra.jpg",
+      "width": 1422,
+      "bytes": 163055,
+      "sha256": "ad8d28acce8325f046e43fbba0afeb011c0b7d86f90e10db9bfb49d708d6f2d3"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://cosoripolska.pl/614-thickbox_default/cosori-iconic-dual-smart-air-fryer-86-litra.jpg",
+      "width": 1422,
+      "bytes": 175113,
+      "sha256": "8fd79504acb1ba37393401924e47967fc13613883b71a321ff6d68e9cd7c0db1"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://cosoripolska.pl/618-thickbox_default/cosori-iconic-dual-smart-air-fryer-86-litra.jpg",
+      "width": 1422,
+      "bytes": 191070,
+      "sha256": "3f2846350e83de0e89a2eec481e46de933286ae9f87e6e44e3eab387118a0475"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://cosoripolska.pl/617-thickbox_default/cosori-iconic-dual-smart-air-fryer-86-litra.jpg",
+      "width": 1422,
+      "bytes": 152660,
+      "sha256": "86946957651b98911fe8caaa683366edd883d9b93810cd23d4fc2d384e8eb439"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://cosoripolska.pl/616-thickbox_default/cosori-iconic-dual-smart-air-fryer-86-litra.jpg",
+      "width": 1422,
+      "bytes": 64154,
+      "sha256": "afcc9cb5877411a52b1fba07dce0556ce3ccc23390d2d1b99212e45d67d5f5d8"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://cosoripolska.pl/619-thickbox_default/cosori-iconic-dual-smart-air-fryer-86-litra.jpg",
+      "width": 1422,
+      "bytes": 163387,
+      "sha256": "2c0d8d1c6ff15e57ab119a85a3088d48ad2270a296db306a8cbd20e07b045c92"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://cosoripolska.pl/612-thickbox_default/cosori-iconic-dual-smart-air-fryer-86-litra.jpg",
+      "width": 1422,
+      "bytes": 157636,
+      "sha256": "68f148ae02e89543926d670f4837cc0238434e5451785671f03e7909e37c2ddb"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "G150 logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
