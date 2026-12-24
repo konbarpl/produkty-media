@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:45:32.333Z",
+  "sourcePage": "https://cosoripolska.pl/",
+  "slug": "air-fryer-cosori-caf-dc602-keur",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "logo-cosori-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://cosoripolska.pl/656-thickbox_default/frytkownica-beztluszczowa-cosori-turboblaze-chef-edition.jpg",
+      "width": 1422,
+      "bytes": 168804,
+      "sha256": "82d1593402ab921c7a089601cd2bc08cc6e59b71cd6a90d3ccbd20b08760927b"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://cosoripolska.pl/654-thickbox_default/frytkownica-beztluszczowa-cosori-turboblaze-chef-edition.jpg",
+      "width": 1422,
+      "bytes": 124279,
+      "sha256": "d1221fb22389e93b7bff548bf3e35e9dfaa50ef2344c3573ea89a40fb51328db"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://cosoripolska.pl/653-thickbox_default/frytkownica-beztluszczowa-cosori-turboblaze-chef-edition.jpg",
+      "width": 1422,
+      "bytes": 146534,
+      "sha256": "12985c7018358e068ea0e3d99c974dd8613e450716a6b75192a21aa5b9e41d01"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://cosoripolska.pl/652-thickbox_default/frytkownica-beztluszczowa-cosori-turboblaze-chef-edition.jpg",
+      "width": 1422,
+      "bytes": 127735,
+      "sha256": "0d16da983fb08e717cd0e5c2781fa127c15e1e6ae3c8faffb4d816f96a435650"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://cosoripolska.pl/655-thickbox_default/frytkownica-beztluszczowa-cosori-turboblaze-chef-edition.jpg",
+      "width": 1422,
+      "bytes": 114164,
+      "sha256": "f36afce25267cdf6416bc0bede514985eb44fcf2a72c12a00f723a6893ecfc05"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 1,
+      "sourceUrl": "lokalnie: claude/erli-research/_tmp/g150-frytkownice-2026-12-24/logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
