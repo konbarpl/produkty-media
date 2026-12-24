@@ -6,14 +6,15 @@
   "dropped": 0,
   "files": [
     {
-      "file": "produkt-01.jpg",
+      "file": "produkt-01-czysty.jpg",
       "kind": "product",
       "order": 1,
-      "sourceUrl": "https://cosori.de/cdn/shop/files/cosori-2-kammern-85-liter-heissluftfritteuse-gold-838581.jpg",
-      "width": 2048,
-      "height": 2048,
-      "bytes": 147508,
-      "sha256": "504e3239ead6b5892788418661b8b85ae303b659f2618de187a57cd5584b25a3"
+      "sourceUrl": "https://www.smarthomeassistent.de/heissluftfritteusen/cosori-dual-basket-85-l-caf-r904/",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 211206,
+      "sha256": "ce71b66fa642a819a0fdf03c6ee06b8f1e9ae5ff53b060aadb86e44f40546acf",
+      "note": "plik źródłowy sha-1.webp, kadr do białego kwadratu bez skalowania"
     },
     {
       "file": "produkt-02.jpg",
@@ -50,7 +51,7 @@
     }
   ],
   "galleryOrder": [
-    "produkt-01.jpg",
+    "produkt-01-czysty.jpg",
     "produkt-02.jpg",
     "produkt-03.jpg",
     "logo-cosori-plotno.jpg"
