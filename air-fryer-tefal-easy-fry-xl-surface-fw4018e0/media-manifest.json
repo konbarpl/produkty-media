@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:47:25.145Z",
+  "sourcePage": "https://www.tefal.pl/ (producent/tefal_fw4018.html)",
+  "slug": "air-fryer-tefal-easy-fry-xl-surface-fw4018e0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_fw4018_easy-fry-xl_surface_h2.jpg",
+      "width": 1200,
+      "bytes": 60460,
+      "sha256": "0aa96ae31a30a4d1455b9d177f00a90937d817fdc69fa28765c78ce18d80a89a",
+      "desc": "packshot na białym tle, na wprost: czarna obudowa, okienko, cyfrowy panel na górze, szeroki uchwyt",
+      "height": 1200
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-nl_h1_fw4018.jpg",
+      "width": 1200,
+      "bytes": 60084,
+      "sha256": "4651a38bda52760fd281b48eb7023792ee5e01501412151f312439c805a44a96",
+      "desc": "packshot na białym tle, ustawienie 3/4 z góry: panel dotykowy, okienko, w środku pizza",
+      "height": 1200
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_fw4018_easy-fry-xl_surface_vision-window.jpg",
+      "width": 1200,
+      "bytes": 104899,
+      "sha256": "f43efed4c5694eda8450c1fcc3f617a685b2ad3e9f1182de3f3a0bede4dd9cd6",
+      "desc": "kuchnia: frytkownica na blacie na wprost, przez okienko widać pizzę",
+      "height": 1200
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_fw4018_easy-fry-xl_surface_multifunctional.jpg",
+      "width": 1200,
+      "bytes": 196234,
+      "sha256": "174058ff06a9879fac6a2703cc592960de7c51c5d7cc88e3a451460d6a7a5be7",
+      "desc": "kuchnia: wysunięty kosz z kurczakiem, obok pizza, ciastka, sałatka i chipsy",
+      "height": 1200
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_fw4018_easy-fry-pizza-oven_compact.jpg",
+      "width": 1200,
+      "bytes": 108707,
+      "sha256": "e4aa5ef344a35f4c5f1d151f597667964d8bd8d80d96f4171eaf9045f1a27bc1",
+      "desc": "kuchnia: frytkownica na blacie, widać małą wysokość, bez napisów",
+      "height": 1200
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-wip_do_not_use_tfl_fw4018g0_fw4018e0_1510002680_1510002679_pwc4_pl.jpg",
+      "width": 1200,
+      "bytes": 189162,
+      "sha256": "feeb2ac84e5ac3f5cde30cb1a34b973e34b6b2a63bbeaf50fbd6e1b60a35d53b",
+      "desc": "grafika po polsku „Technologia Extra-Crisp z podwójną grzałką”: grzałka u góry i na dole, frytki",
+      "height": 1200
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-wip_do_not_use_tfl_fw4018g0_fw4018e0_1510002680_1510002679_pwc1_pl.jpg",
+      "width": 1200,
+      "bytes": 245495,
+      "sha256": "23fb174ce8bf8b951440135ef2a616f2b62f059a72361a7faff919238318d564",
+      "desc": "grafika po polsku, cztery kosze z góry: pizza 27 cm, 1 kg frytek, 30 skrzydełek z kurczaka, 11 ciastek",
+      "height": 1200
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "logo/logo-tefal-plotno-v2.png",
+      "desc": "logo marki na płótnie 4:1",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ],
+  "dropped": 0
+}
