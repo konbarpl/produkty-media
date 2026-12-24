@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:45:33.909Z",
+  "sourcePage": "https://cosoripolska.pl/",
+  "slug": "air-fryer-cosori-caf-dc861-ceur",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-cosori-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://cosoripolska.pl/510-thickbox_default/cosori-turbo-tower-compact-86-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 135204,
+      "sha256": "0b22c4442c6c791bf862000565139b31f503a22aeca7ded555a480137ac8dceb"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://cosoripolska.pl/511-thickbox_default/cosori-turbo-tower-compact-86-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 120271,
+      "sha256": "08d5368a9abebf9175f05e1b8090f2e9d6d4f86077796f524928d1bf32a651a6"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://cosoripolska.pl/515-thickbox_default/cosori-turbo-tower-compact-86-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 145805,
+      "sha256": "90e19e76c89ff151de30af4d02b7d64c4aa48b0a5cc3575d58f678f6569d8d68"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://cosoripolska.pl/514-thickbox_default/cosori-turbo-tower-compact-86-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 102581,
+      "sha256": "754d24f04f0acb9464a53ba427b2c0d6fed6d07f618ad25f89b1fe1af941515c"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://cosoripolska.pl/516-thickbox_default/cosori-turbo-tower-compact-86-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 172180,
+      "sha256": "1b8004700bdcb69dcb4fce0b3f664763325ee7b5139e8bc2d70cd1f1e2b09557"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://cosoripolska.pl/517-thickbox_default/cosori-turbo-tower-compact-86-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 132241,
+      "sha256": "760e81277a72e09160c6b53091ac84eec7f0e35c21ff9fa76744b9438a793056"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://cosoripolska.pl/518-thickbox_default/cosori-turbo-tower-compact-86-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 137209,
+      "sha256": "e8dd3aee5770c75f814549f7be3f15f27b552f3f443510bf9ceb482c1e34eb0b"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 1,
+      "sourceUrl": "lokalnie: claude/erli-research/_tmp/g150-frytkownice-2026-12-24/logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
