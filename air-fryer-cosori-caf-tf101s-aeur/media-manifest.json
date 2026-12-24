@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:46:25.018Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-kuchni/frytownice/air-fryer-cosori-caf-tf101s-aeur-dual-blaze-twinfry-ceramic",
+  "slug": "air-fryer-cosori-caf-tf101s-aeur",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-cosori-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://cosoripolska.pl/280-thickbox_default/cosori-dual-blaze-twinfry-air-fryer-10-litrow.jpg",
+      "width": 1422,
+      "bytes": 122379,
+      "sha256": "5d0e485588c3edb31e23685c75fe5ed379a3cedf787b8a54a4784c6d43d3439c",
+      "height": 1422,
+      "desc": "packshot na wprost, białe tło: czarna obudowa, różowozłoty uchwyt, obok szczypce"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://cosoripolska.pl/281-thickbox_default/cosori-dual-blaze-twinfry-air-fryer-10-litrow.jpg",
+      "width": 1422,
+      "bytes": 183577,
+      "sha256": "a1f68d8712a3c50421257681b388cb181122d230a700fc903a1f85e97abbc20b",
+      "height": 1422,
+      "desc": "wysunięty kosz bez przegrody: cały kurczak z ziemniakami"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://cosoripolska.pl/282-thickbox_default/cosori-dual-blaze-twinfry-air-fryer-10-litrow.jpg",
+      "width": 1422,
+      "bytes": 202960,
+      "sha256": "562e62522d599da41d76a61f42fdd477616f4bd42797873be6fb16fa04f87db5",
+      "height": 1422,
+      "desc": "wysunięty kosz z przegrodą: kurczak po lewej, warzywa po prawej"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://cosoripolska.pl/283-thickbox_default/cosori-dual-blaze-twinfry-air-fryer-10-litrow.jpg",
+      "width": 1422,
+      "bytes": 151092,
+      "sha256": "761d7646c80d5514ed9a06f3b51148041da40e8bddc3ffa4343044f81cd445a4",
+      "height": 1422,
+      "desc": "rozłożone elementy: kosz, dwa talerze Crisper, przegroda, wnętrze obudowy"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://cosoripolska.pl/284-thickbox_default/cosori-dual-blaze-twinfry-air-fryer-10-litrow.jpg",
+      "width": 1422,
+      "bytes": 143763,
+      "sha256": "7b687cdb59be719a37caea8cbe43f935858c4e389d9805fa6940241f385fce05",
+      "height": 1422,
+      "desc": "zbliżenie panelu: SYNC, MATCH, ZONE 1, GRANDZONE, ZONE 2; AIR FRY, ROAST, BAKE, GRILL, REHEAT, DRY"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://cosoripolska.pl/285-thickbox_default/cosori-dual-blaze-twinfry-air-fryer-10-litrow.jpg",
+      "width": 1422,
+      "bytes": 272018,
+      "sha256": "f3eb573f8f7b7f1034d6234bf3760be6489db44da7a73ec5fa3ed602abcb87ac",
+      "height": 1422,
+      "desc": "zbliżenie kosza, talerzy Crisper i przegrody"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://cosoripolska.pl/286-thickbox_default/cosori-dual-blaze-twinfry-air-fryer-10-litrow.jpg",
+      "width": 1422,
+      "bytes": 315584,
+      "sha256": "8c11b06cb4aa8b456f1c8e0c83a559fe20ae3ea605875635803bbc1eb49c3d75",
+      "height": 1422,
+      "desc": "kosz i talerze w zmywarce"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://cosoripolska.pl/287-thickbox_default/cosori-dual-blaze-twinfry-air-fryer-10-litrow.jpg",
+      "width": 1422,
+      "bytes": 175524,
+      "sha256": "db5a354d25616c397c59a955756c70bce8454b8a4f69351a737d7247b21e8860",
+      "height": 1422,
+      "desc": "ręka przy podstawie urządzenia, zbliżenie uchwytu"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "claude/erli-research/_tmp/g150-frytkownice-2026-12-24/logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "desc": "logo marki Cosori na płótnie 4:1",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
