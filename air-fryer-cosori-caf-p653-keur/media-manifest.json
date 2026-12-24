@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:45:36.518Z",
+  "sourcePage": "https://www.elkjop.no/",
+  "slug": "air-fryer-cosori-caf-p653-keur",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "logo-cosori-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://next-media.elkjop.com/image/dv_web_D1800010021735994/698409/cosori-premium-ii-plus-airfryer-caf-p653-keur-svart.jpg?w=1200&q=90",
+      "width": 1200,
+      "bytes": 178165,
+      "sha256": "3bfe1ef152b47196a6127a28a425ae3bc5b516139eb15598860a0b2ed98dc725"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://next-media.elkjop.com/image/dv_web_D1800010021736299/698409/cosori-premium-ii-plus-airfryer-caf-p653-keur-svart.jpg?w=1200&q=90",
+      "width": 1123,
+      "bytes": 96497,
+      "sha256": "c2937f63ec97a8ce30eed0990bb7242b56c1ee4ed424f54f964c6d9da0c6f84e"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 1,
+      "sourceUrl": "lokalnie: claude/erli-research/_tmp/g150-frytkownice-2026-12-24/logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
