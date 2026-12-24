@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:45:30.495041+00:00",
+  "sourcePage": "https://cosori.de/",
+  "slug": "air-fryer-cosori-caf-r903-aeu",
+  "dropped": 0,
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://cosori.de/cdn/shop/files/cosori-2-kammern-85-liter-heissluftfritteuse-gold-838581.jpg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 147508,
+      "sha256": "504e3239ead6b5892788418661b8b85ae303b659f2618de187a57cd5584b25a3"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://cosori.de/cdn/shop/files/cosori-2-kammern-85-liter-heissluftfritteuse-gold-402193.jpg",
+      "width": 835,
+      "height": 1200,
+      "bytes": 193366,
+      "sha256": "f1e7e6fc2e413018b7e1c14497a2d45ddb48a2cfd4ef79a70a9e14fe283772dd",
+      "note": "kadr 665,300,1500,1500 bez niemieckiego napisu"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://cosori.de/cdn/shop/files/cosori-2-kammern-85-liter-heissluftfritteuse-gold-984557.jpg",
+      "width": 1170,
+      "height": 1170,
+      "bytes": 353719,
+      "sha256": "d562db5af4bf6783fbd6200fdc0f23a4b4d0938ef13387cc5024858c058438a2",
+      "note": "kadr 330,330,1500,1500 bez niemieckiego napisu"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 4,
+      "sourceUrl": "G150 logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "inkRatio": 0.3
+    }
+  ],
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "logo-cosori-plotno.jpg"
+  ]
+}
