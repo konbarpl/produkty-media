@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:47:30.537Z",
+  "sourcePage": "https://www.bosch-home.pl/ (producent/bosch.html)",
+  "slug": "air-fryer-bosch-serie-4-mafd490b0",
+  "galleryOrder": [
+    "produkt-01.webp",
+    "produkt-02.webp",
+    "produkt-03.webp",
+    "produkt-04.webp",
+    "produkt-05.webp",
+    "produkt-06.webp",
+    "produkt-07.webp",
+    "produkt-08.webp",
+    "produkt-09.webp",
+    "logo-bosch-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.webp",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/28026827_MAFD490B0_STP_def.webp",
+      "width": 1600,
+      "bytes": 50924,
+      "sha256": "fe9cb57a06a931048e41427e9c3210bbe2937594d9ec5eeaed283722097915ce",
+      "desc": "packshot na białym tle, lekko 3/4: czarna obudowa, panel dotykowy z dwoma wyświetlaczami, szeroki uchwyt kosza",
+      "height": 1294
+    },
+    {
+      "file": "produkt-02.webp",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/28681113_BSH-EN_BO_FP_U20_MAFD490B0_B7_B1_General_Sec_Img-11_plain_3200x1800px_def.webp",
+      "width": 1600,
+      "bytes": 148010,
+      "sha256": "df6350b351ad2b9b5d1ae56fa0fef881eb9be729622afe7d347dc76ff0ef6224",
+      "desc": "kuchnia: dłoń wyjmuje przegrodę Flex Divider z wysuniętego kosza, bez napisów",
+      "height": 900
+    },
+    {
+      "file": "produkt-03.webp",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/28680917_BSH-EN_BO_FP_U20_MAFD490B0_B7_B1_General_Sec_Img-02_plain_3200x1800px_def.webp",
+      "width": 1600,
+      "bytes": 147934,
+      "sha256": "5d51e808ff13daafefcbdde58e7ce53660acfb006bf94bedbb4015a3debfead0",
+      "desc": "kuchnia: dziecko i dorosły wysuwają kosz podzielony na dwie strefy z różnymi daniami",
+      "height": 900
+    },
+    {
+      "file": "produkt-04.webp",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://media3.bsh-group.com/Images/1200x/29140429_BSH-PL_BO_FP_U20_MAFD490B0_General_Sec_Img-03_2000x2000px.webp",
+      "width": 1200,
+      "bytes": 137732,
+      "sha256": "18efdb7fbbaf498e1478536c2b07629e7384d022a950bfbe0c0e57c17a838e45",
+      "desc": "grafika po polsku: 2 x 5,0 l (SYNC, warzywa i kurczak) albo 1 x 10 l (MATCH, frytki); mały dopisek producenta „AI-assisted”",
+      "height": 1200
+    },
+    {
+      "file": "produkt-05.webp",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/28681102_BSH-EN_BO_FP_U20_MAFD490B0_B7_B1_General_Sec_Img-05_plain_3200x1800px_def.webp",
+      "width": 1600,
+      "bytes": 271230,
+      "sha256": "1316a88801385e196f7a34d5338987513765ed7ac9bb1b25d679e21dbfc7ac08",
+      "desc": "widok z góry: frytkownica i kilkanaście półmisków z daniami, bez napisów",
+      "height": 900
+    },
+    {
+      "file": "produkt-06.webp",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/28681107_BSH-EN_BO_FP_U20_MAFD490B0_B7_B1_General_Sec_Img-07_plain_3200x1800px_def.webp",
+      "width": 1600,
+      "bytes": 163132,
+      "sha256": "b3d0f2502ed977a1307e5955fffef8353d00d779e4f81759e80e8792f981f3fb",
+      "desc": "kuchnia: wyjmowanie pieczonego kurczaka z kosza na półmisek, bez napisów",
+      "height": 900
+    },
+    {
+      "file": "produkt-07.webp",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://media3.bsh-group.com/Images/1200x/29141302_BSH-PL_BO_FP_U20_MAFD490B0_General_Sec_Img-08_2000x2000px.webp",
+      "width": 1200,
+      "bytes": 224842,
+      "sha256": "929b5eba2ab321038b397b427f5d8fcd000022372e0a25915bf4b026cee1b2e9",
+      "desc": "grafika po polsku: 6 programów do potraw i MyFry, sześć zdjęć dań z ikonami; mały dopisek producenta „AI-assisted”",
+      "height": 1200
+    },
+    {
+      "file": "produkt-08.webp",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://media3.bsh-group.com/Images/1200x/29141292_BSH-PL_BO_FP_U20_MAFD490B0_General_Sec_Img-04_2000x2000px.webp",
+      "width": 1200,
+      "bytes": 131604,
+      "sha256": "e0369df8611349821774f22459137339c6fac7063bddad354a4a7f14668d0ad7",
+      "desc": "grafika po polsku: kosz i ruszty w zmywarce, „Można myć w zmywarce”",
+      "height": 1200
+    },
+    {
+      "file": "produkt-09.webp",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://media3.bsh-group.com/Product_Shots/1600x/28680915_BSH-EN_BO_FP_U20_MAFD490B0_B7_B1_General_Sec_Img-01_plain_3200x1800px_def.webp",
+      "width": 1600,
+      "bytes": 73210,
+      "sha256": "891d8e47bc814a0c0557e0e726a5852e190b561757ed15555ae7eaaa877c628d",
+      "desc": "kuchnia: frytkownica na blacie z wymiarami 51,3 x 34,6 x 27,5 cm",
+      "height": 900
+    },
+    {
+      "file": "logo-bosch-plotno.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "logo/logo-bosch-plotno.jpg",
+      "desc": "logo marki na płótnie 4:1",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17583,
+      "sha256": "5af452c25761b62df8d12f3ac402beee89b18646201fec7b5ad89f755063aa5f",
+      "inkRatio": 0.301
+    }
+  ],
+  "dropped": 0
+}
