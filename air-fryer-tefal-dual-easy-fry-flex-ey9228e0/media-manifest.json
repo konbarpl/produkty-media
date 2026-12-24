@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:47:27.416Z",
+  "sourcePage": "https://www.tefal.pl/ (producent/tefal_ey9228e0.html)",
+  "slug": "air-fryer-tefal-dual-easy-fry-flex-ey9228e0",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-tefal-plotno-v2.png"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9228_dual_easy_flex_black_h2bis_1.jpg",
+      "width": 1200,
+      "bytes": 80363,
+      "sha256": "cde81c3cf8d833e1afd8cb30adb00206031341ca89c5a863a92b3157d4866790",
+      "desc": "packshot na białym tle, na wprost: panel z dwiema strefami, okienko w szufladzie, szeroki srebrny uchwyt",
+      "height": 1200
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9228_dual_easy_flex_black_copy_1.jpg",
+      "width": 1200,
+      "bytes": 68464,
+      "sha256": "d24310b8a9e5b9cac330b981ccf26b06e2c8f72d38098b59a60166bc7142c46f",
+      "desc": "packshot na białym tle 3/4: wysunięta szuflada podzielona na dwie strefy, w środku kurczak i warzywa",
+      "height": 1200
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9228_dual_easy_fry_flex_black_witb_1.jpg",
+      "width": 1200,
+      "bytes": 61770,
+      "sha256": "e35329ad9fcc2d6207cb332437eb5137564f69b9cdf0c34c558d1f461efb1645",
+      "desc": "packshot na białym tle: szuflada, wyjęty separator FlexCook i dwa ruszty pokazane osobno",
+      "height": 1200
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9228_dual_easy_fry_flex_maximum_convenience_1__1.jpg",
+      "width": 1200,
+      "bytes": 151774,
+      "sha256": "fb0e681eb60ef8d959ed66a3d23c8dbb9f3141f505e44ad7350b0ceb2958844e",
+      "desc": "kuchnia: dłoń wkłada separator FlexCook do szuflady, bez napisów",
+      "height": 1200
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9228_dual_easy_fry_flex_pwc_dual_1.jpg",
+      "width": 1200,
+      "bytes": 283812,
+      "sha256": "54202169bef43b951538cb2363720ec1c11915e13285f4ff52385b77145ad430",
+      "desc": "grafika po polsku „Przyrządź 2 różne potrawy jednocześnie”: łosoś 160° 10 min i warzywa 200° 20 min w dwóch strefach",
+      "height": 1200
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9228_dual_easy_fry_flex_pwc_giantzone_1.jpg",
+      "width": 1200,
+      "bytes": 271184,
+      "sha256": "0cc1e0797bcbdda76bb941bcc52c37512e0b1d76c65f2f52c80894549d7c239b",
+      "desc": "grafika po polsku GiantZone: 8 osób, 9 l, cały kurczak w szufladzie, obok pizza i lasagne",
+      "height": 1200
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9228_dual_easy_fry_flex_pwc_versatile_1.jpg",
+      "width": 1200,
+      "bytes": 210143,
+      "sha256": "fc1bd04bd733e725847a90e43c50f8892c4455dce220d0466a991f9a49c39ab6",
+      "desc": "grafika po polsku „7 trybów”: ikony potraw i tryb Manual, przód urządzenia z panelem",
+      "height": 1200
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://www.tefal.pl/media/catalog/product/l/a/large-tfl_ey9228_dual_easy_fry_flex_pwc_video_hu_1.jpg",
+      "width": 1200,
+      "bytes": 67741,
+      "sha256": "a54d1f257e0a2b509704542b817cdbdcd639543b371430c8570693f1c83ec6ab",
+      "desc": "packshot z wymiarami: szerokość 47,4 cm, głębokość 36,4 cm, wysokość 30,7 cm",
+      "height": 1200
+    },
+    {
+      "file": "logo-tefal-plotno-v2.png",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "logo/logo-tefal-plotno-v2.png",
+      "desc": "logo marki na płótnie 4:1",
+      "width": 1200,
+      "height": 300,
+      "bytes": 7014,
+      "sha256": "758cc6c2671d0668c21c274a479296b23c98ebf249bc7c4da43fbe5dbfc7fd66",
+      "inkRatio": 0.297
+    }
+  ],
+  "dropped": 0
+}
