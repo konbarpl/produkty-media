@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:45:35.337Z",
+  "sourcePage": "https://cosoripolska.pl/",
+  "slug": "air-fryer-cosori-caf-tf801-ceur",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-cosori-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://cosoripolska.pl/583-thickbox_default/cosori-dual-blaze-twinfry-compact-air-fryer-86l.jpg",
+      "width": 1422,
+      "bytes": 93015,
+      "sha256": "dc00007e01cb151ff45f03536f90ff55ecdc79e1d35ff4aa32bc35c446208e49"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://cosoripolska.pl/584-thickbox_default/cosori-dual-blaze-twinfry-compact-air-fryer-86l.jpg",
+      "width": 1422,
+      "bytes": 102896,
+      "sha256": "533a5f5ebfd81678b001a94d748a482d294f3e0dc2953ef01c40996953d53fc7"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://cosoripolska.pl/586-thickbox_default/cosori-dual-blaze-twinfry-compact-air-fryer-86l.jpg",
+      "width": 1422,
+      "bytes": 130265,
+      "sha256": "43d5b284771886483b74b19a87529ee89995c0fe13ab9b3b2c444527871b8393"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://cosoripolska.pl/585-thickbox_default/cosori-dual-blaze-twinfry-compact-air-fryer-86l.jpg",
+      "width": 1422,
+      "bytes": 124902,
+      "sha256": "dbc47bac5fdba3233e8f27315c3f3256d40fabeb5bbccce3fe1109e413ed325a"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://cosoripolska.pl/587-thickbox_default/cosori-dual-blaze-twinfry-compact-air-fryer-86l.jpg",
+      "width": 1422,
+      "bytes": 87990,
+      "sha256": "dbd2dcab5dd20a4a3ca9ae963f593e05a0ba0d50e844b0b79493bdff4ad189d7"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://cosoripolska.pl/589-thickbox_default/cosori-dual-blaze-twinfry-compact-air-fryer-86l.jpg",
+      "width": 1422,
+      "bytes": 151170,
+      "sha256": "2513d215a46f2b7e6d55940cef402ab600f5cdce2f64d173456682cf8af30e83"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://cosoripolska.pl/588-thickbox_default/cosori-dual-blaze-twinfry-compact-air-fryer-86l.jpg",
+      "width": 1422,
+      "bytes": 181794,
+      "sha256": "0f95ebdcd7155d62fb205a3704cc169628ebdc67321162cdfa818a534ba93ec6"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 1,
+      "sourceUrl": "lokalnie: claude/erli-research/_tmp/g150-frytkownice-2026-12-24/logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "height": 300,
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
