@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:45:27.718Z",
+  "sourcePage": "https://cosoripolska.pl/",
+  "slug": "air-fryer-cosori-iconic-single-caf-se601s-ceu",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "logo-cosori-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://cosoripolska.pl/482-thickbox_default/cosori-iconic-single-smart-62-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 153601,
+      "sha256": "e1d7f52b1c41fb7f59d91a3a0bc026b1bdc886530b8317f30a1204287171a4a1"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://cosoripolska.pl/483-thickbox_default/cosori-iconic-single-smart-62-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 163280,
+      "sha256": "c4ecc638cc6c877c71a9bc9c9eae648b181ebdc731820cbf2819390270af940d"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://cosoripolska.pl/485-thickbox_default/cosori-iconic-single-smart-62-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 129697,
+      "sha256": "aa3025970e734a5cb6c2f07e3c4394f4164d44b9238a2798dd4a3367e465f9d1"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://cosoripolska.pl/488-thickbox_default/cosori-iconic-single-smart-62-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 149550,
+      "sha256": "a3223c88e91e279e9ca24b33ccbd73616a6815276034ba1c7d515a47e251b0e0"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://cosoripolska.pl/486-thickbox_default/cosori-iconic-single-smart-62-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 164294,
+      "sha256": "aa31b53d5e5429e96f6246754499b4958115a40a60078fed5bd223ee1a84faf4"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://cosoripolska.pl/487-thickbox_default/cosori-iconic-single-smart-62-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 89922,
+      "sha256": "ec9f89f3ae083e4be5e9c64959beb15e85cef84430ecf5598bc70c6c941893e1"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://cosoripolska.pl/491-thickbox_default/cosori-iconic-single-smart-62-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 147742,
+      "sha256": "a192808ddb1810f264e01af868b5dceedead72c71ec8459c1cb9f010ddfa44da"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://cosoripolska.pl/484-thickbox_default/cosori-iconic-single-smart-62-litre-hot-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 162806,
+      "sha256": "ab95550ed36ed86835a20cc34018bfd0c5591de80974a5cb90899a3e5138d71a"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 9,
+      "sourceUrl": "G150 logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
