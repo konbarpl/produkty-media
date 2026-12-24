@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:45:30.272Z",
+  "sourcePage": "https://assets.mmsrg.com/",
+  "slug": "air-fryer-cosori-caf-r904-wde",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "logo-cosori-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_184949896?x=1200&y=1200&format=jpg&quality=90&sp=yes&strip=yes&trim=yes&ex=1200&ey=1200&align=center",
+      "width": 1200,
+      "bytes": 103502,
+      "sha256": "a8aea5f5d998717ef227028b901aac7f8e8bcd6e5d44ee9abe546acac4e38111"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 2,
+      "sourceUrl": "G150 logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
