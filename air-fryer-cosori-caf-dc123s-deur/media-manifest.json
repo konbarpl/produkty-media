@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:46:20.826Z",
+  "sourcePage": "https://www.mediaexpert.pl/agd-male/do-kuchni/frytownice/air-fryer-frytkownica-beztluszczowa-cosori-turbo-tower-pro-smart-caf-dc123s-deur-wifi",
+  "slug": "air-fryer-cosori-caf-dc123s-deur",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "produkt-10.jpg",
+    "produkt-11.jpg",
+    "logo-cosori-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://cosoripolska.pl/415-thickbox_default/cosori-turbo-tower-pro-smart-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 162287,
+      "sha256": "ebd61648a28ece87abf77fe2c57989d06469767daa31d0bd29b7fe992cb251b3",
+      "height": 1422,
+      "desc": "packshot na wprost, białe tło: czarna obudowa, złote uchwyty i obwódki"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://cosoripolska.pl/413-thickbox_default/cosori-turbo-tower-pro-smart-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 172356,
+      "sha256": "7849d380c85b1a4e90acee5a9e8708258e7885e6d772aa5a70534b8175a09f76",
+      "height": 1422,
+      "desc": "packshot 3/4 z lewej, kosze wsunięte"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://cosoripolska.pl/412-thickbox_default/cosori-turbo-tower-pro-smart-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 267050,
+      "sha256": "d288e5d15fd62568f82451c9827f9f9a33f270db5d09de02dbecccda56ecf9cc",
+      "height": 1422,
+      "desc": "oba kosze wysunięte: ziemniaki w górnym, szparagi w dolnym, obok ruszt z łososiem"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://cosoripolska.pl/411-thickbox_default/cosori-turbo-tower-pro-smart-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 182972,
+      "sha256": "88368c1bf1c73b34b11e449c660faf92b4e5d1633a5f5021a0494719f4d9968d",
+      "height": 1422,
+      "desc": "packshot na wprost z telefonem i aplikacją"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://cosoripolska.pl/414-thickbox_default/cosori-turbo-tower-pro-smart-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 249234,
+      "sha256": "0dea8f88df695a397f865da26dc1372e0f6437877b8cf8766ce9fcb66a71986d",
+      "height": 1422,
+      "desc": "rozłożone elementy: kosze, talerze Crisper, ruszt, wnętrze obudowy"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://cosoripolska.pl/416-thickbox_default/cosori-turbo-tower-pro-smart-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 171082,
+      "sha256": "9ad237ad4fdadb63afb75d08430d95981e44851a234909fef85c89894c118231",
+      "height": 1422,
+      "desc": "widok z góry: kosze wysunięte, w dolnym ruszt"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://cosoripolska.pl/418-thickbox_default/cosori-turbo-tower-pro-smart-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 117197,
+      "sha256": "955328de288998fe5800686c2d6ed39d146e8ddf3f216f2393fae71b750b4d97",
+      "height": 1422,
+      "desc": "zbliżenie panelu: strefy 1 i 2, MATCH, SYNC, TEMP, TIME, ikona WiFi; AIR FRY, ROAST, BAKE, GRILL, REHEAT, DRY, PROOF"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "https://cosoripolska.pl/421-thickbox_default/cosori-turbo-tower-pro-smart-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 175534,
+      "sha256": "971ce1f76817382ed75b2909b4ae6121af29efa65b805d810efdfb20275a732b",
+      "height": 1422,
+      "desc": "dwa kosze z talerzami Crisper widziane z góry"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "https://cosoripolska.pl/422-thickbox_default/cosori-turbo-tower-pro-smart-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 90768,
+      "sha256": "ca9406d087f490100b2b26334cd1013d4eb403269dc98f5fa1a4c0caf57e3bb9",
+      "height": 1422,
+      "desc": "sam kosz pod kątem"
+    },
+    {
+      "file": "produkt-10.jpg",
+      "kind": "product",
+      "order": 10,
+      "sourceUrl": "https://cosoripolska.pl/420-thickbox_default/cosori-turbo-tower-pro-smart-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 110815,
+      "sha256": "b7b6ce6e43a8a3dc1fbc993eb1b8f5014a9bfec25ed0e1e023b3bffd934c4d81",
+      "height": 1422,
+      "desc": "ręka chwyta podstawę urządzenia"
+    },
+    {
+      "file": "produkt-11.jpg",
+      "kind": "product",
+      "order": 11,
+      "sourceUrl": "https://cosoripolska.pl/423-thickbox_default/cosori-turbo-tower-pro-smart-air-fryer.jpg",
+      "width": 1422,
+      "bytes": 157444,
+      "sha256": "d2bc474d6b795f3942b0ee98cd7ddda3325d355668ae6fb3efbca7f94c7b0164",
+      "height": 1422,
+      "desc": "urządzenie obok kartonu, krótki przewodnik i instrukcja (karton po angielsku)"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 12,
+      "sourceUrl": "claude/erli-research/_tmp/g150-frytkownice-2026-12-24/logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "desc": "logo marki Cosori na płótnie 4:1",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
