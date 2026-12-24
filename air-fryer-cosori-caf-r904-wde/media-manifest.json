@@ -4,24 +4,16 @@
   "sourcePage": "https://assets.mmsrg.com/",
   "slug": "air-fryer-cosori-caf-r904-wde",
   "galleryOrder": [
-    "produkt-01.jpg",
     "produkt-02.jpg",
+    "produkt-02-panel.jpg",
+    "produkt-02-kosze.jpg",
     "logo-cosori-plotno.jpg"
   ],
   "files": [
     {
-      "file": "produkt-01.jpg",
-      "kind": "product",
-      "order": 1,
-      "sourceUrl": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_184949896?x=1200&y=1200&format=jpg&quality=90&sp=yes&strip=yes&trim=yes&ex=1200&ey=1200&align=center",
-      "width": 1200,
-      "bytes": 103502,
-      "sha256": "a8aea5f5d998717ef227028b901aac7f8e8bcd6e5d44ee9abe546acac4e38111"
-    },
-    {
       "file": "produkt-02.jpg",
       "kind": "product",
-      "order": 2,
+      "order": 1,
       "sourceUrl": "https://www.smarthomeassistent.de/heissluftfritteusen/cosori-dual-basket-85-l-caf-r904/",
       "width": 1400,
       "height": 1400,
@@ -30,9 +22,31 @@
       "note": "plik źródłowy sha.webp, kadr do białego kwadratu bez skalowania"
     },
     {
+      "file": "produkt-02-panel.jpg",
+      "kind": "product",
+      "sourceUrl": "https://www.smarthomeassistent.de/heissluftfritteusen/cosori-dual-basket-85-l-caf-r904/",
+      "width": 900,
+      "height": 600,
+      "bytes": 69238,
+      "sha256": "ae9884533eccc434efd282fc321ddf6b931d6b7336eee474fe92017d28fa5e0a",
+      "note": "kadr 452,-70,1352,530 z sha.webp, skala 1:1, brakujące tło białe",
+      "order": 2
+    },
+    {
+      "file": "produkt-02-kosze.jpg",
+      "kind": "product",
+      "sourceUrl": "https://www.smarthomeassistent.de/heissluftfritteusen/cosori-dual-basket-85-l-caf-r904/",
+      "width": 1400,
+      "height": 611,
+      "bytes": 137977,
+      "sha256": "3ff24a3ac22e99601258dd4975abdebc7fa7c59b16658cb7e028d2685f03ea31",
+      "note": "kadr 200,489,1600,1100 z sha.webp, skala 1:1, brakujące tło białe",
+      "order": 3
+    },
+    {
       "file": "logo-cosori-plotno.jpg",
       "kind": "logo",
-      "order": 3,
+      "order": 4,
       "sourceUrl": "G150 logo/logo-cosori-plotno.jpg",
       "width": 1200,
       "height": 300,
