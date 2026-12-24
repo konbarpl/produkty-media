@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:46:23.115Z",
+  "sourcePage": "https://www.amazon.pl/dp/B0DPQ55RVS",
+  "slug": "air-fryer-cosori-caf-dc113s-ade",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "logo-cosori-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://cosori.de/cdn/shop/files/1_2e6b0efd-243a-466b-baba-c61749963fe7.png",
+      "width": 1278,
+      "bytes": 82401,
+      "sha256": "57ff7c84591145b027769078cd413197249ad1bc7148522ea2718f281d199b1f",
+      "height": 1278,
+      "desc": "packshot na wprost, białe tło: ciemna obudowa, srebrne uchwyty i obwódki, włączony wyświetlacz"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://cosori.de/cdn/shop/files/2_09089200-974b-409b-9c2d-4fba1e5317e7.png",
+      "width": 1278,
+      "bytes": 139028,
+      "sha256": "a0c82a8257b9502b684aecc4acbed59795f1c0ec68afaf0ca6150fdad8a4166a",
+      "height": 1278,
+      "desc": "na blacie, kosze wsunięte, obok babeczki na ruszcie, fasolka i zapiekanka"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "https://cosori.de/cdn/shop/files/3_4ada9929-1afb-4020-86d1-910de2ef74e2.png",
+      "width": 1278,
+      "bytes": 137189,
+      "sha256": "9889d55776f36e1ad64b4940ad207bb01d817a6168ebc74cb48c6865893d6b24",
+      "height": 1278,
+      "desc": "dwie ręce wysuwają oba kosze, w dolnym ruszt"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "https://cosori.de/cdn/shop/files/4_8ddd5bc1-46aa-488a-9a47-64069727c980.png",
+      "width": 852,
+      "bytes": 114717,
+      "sha256": "5a17a4932da4a27a5fa3abe296c4bc14b5b75c11de74ea10acc39a9a94f70611",
+      "height": 852,
+      "desc": "dziecko przy wysuniętym dolnym koszu z babeczkami"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "https://cosori.de/cdn/shop/files/5_145ddea1-cded-411c-bcdf-760d01e73bd7.png",
+      "width": 852,
+      "bytes": 91407,
+      "sha256": "3c4657ca7d44ac6cfe1200ec439b81b98fc138e30d521d4845a5a8366ac02549",
+      "height": 852,
+      "desc": "telefon z aplikacją w dłoniach, za nim urządzenie"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "https://cosori.de/cdn/shop/files/6_2f0ee793-337d-437f-9928-f609834fb2b1.png",
+      "width": 852,
+      "bytes": 80558,
+      "sha256": "23e923b72ea14fcec8718da527b8a112f963a987b40d1c4db5879a40b75fc707",
+      "height": 852,
+      "desc": "mężczyzna wysuwa dolny kosz"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "https://cosori.de/cdn/shop/files/7_b38ec034-3574-440e-8b43-e612f8768562.png",
+      "width": 852,
+      "bytes": 107932,
+      "sha256": "c98c9bdcf1972e3f213cc3a5a622a211213e0249aaaf943ed58e28e8c6009f62",
+      "height": 852,
+      "desc": "rodzina w kuchni, urządzenie w tle na blacie"
+    },
+    {
+      "file": "logo-cosori-plotno.jpg",
+      "kind": "logo",
+      "order": 8,
+      "sourceUrl": "claude/erli-research/_tmp/g150-frytkownice-2026-12-24/logo/logo-cosori-plotno.jpg",
+      "width": 1200,
+      "height": 300,
+      "bytes": 15594,
+      "sha256": "d741c8d1878c60a6abaca5202c85a105f68edb99cea7efa5d939c47a667641f6",
+      "desc": "logo marki Cosori na płótnie 4:1",
+      "inkRatio": 0.3
+    }
+  ],
+  "dropped": 0
+}
