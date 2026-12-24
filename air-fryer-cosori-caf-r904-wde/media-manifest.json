@@ -5,6 +5,7 @@
   "slug": "air-fryer-cosori-caf-r904-wde",
   "galleryOrder": [
     "produkt-01.jpg",
+    "produkt-02.jpg",
     "logo-cosori-plotno.jpg"
   ],
   "files": [
@@ -18,9 +19,20 @@
       "sha256": "a8aea5f5d998717ef227028b901aac7f8e8bcd6e5d44ee9abe546acac4e38111"
     },
     {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "https://www.smarthomeassistent.de/heissluftfritteusen/cosori-dual-basket-85-l-caf-r904/",
+      "width": 1400,
+      "height": 1400,
+      "bytes": 238160,
+      "sha256": "fca5cebd9aff0851d6ee8dfe495221072bcd24caf111f079becb485c5e517899",
+      "note": "plik źródłowy sha.webp, kadr do białego kwadratu bez skalowania"
+    },
+    {
       "file": "logo-cosori-plotno.jpg",
       "kind": "logo",
-      "order": 2,
+      "order": 3,
       "sourceUrl": "G150 logo/logo-cosori-plotno.jpg",
       "width": 1200,
       "height": 300,
