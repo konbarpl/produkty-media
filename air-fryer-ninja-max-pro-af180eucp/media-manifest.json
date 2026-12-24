@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T21:47:30.810822+00:00",
+  "sourcePage": "https://www.amazon.pl/dp/B0CZXXVKS7",
+  "slug": "air-fryer-ninja-max-pro-af180eucp",
+  "galleryOrder": [
+    "produkt-01.jpg",
+    "produkt-02.jpg",
+    "produkt-03.jpg",
+    "produkt-04.jpg",
+    "produkt-05.jpg",
+    "produkt-06.jpg",
+    "produkt-07.jpg",
+    "produkt-08.jpg",
+    "produkt-09.jpg",
+    "logo-ninja-plotno.jpg"
+  ],
+  "files": [
+    {
+      "file": "produkt-01.jpg",
+      "kind": "product",
+      "order": 1,
+      "sourceUrl": "https://assets.sharkninja.com/image/upload/f_jpg,q_90/SharkNinja-EU/AF180UKCP_01.jpg",
+      "desc": "packshot na białym tle, na wprost: czarna obudowa, miedziany uchwyt i ramka panelu (plik producenta AF180UKCP: ta sama wersja miedziano-czarna z rynku UK)",
+      "width": 2070,
+      "height": 2070,
+      "bytes": 305661,
+      "sha256": "e10d6bbd01d64ee151de7ab7c2ff9a8d3307bd2ee58ddac611ee41a18e064995"
+    },
+    {
+      "file": "produkt-02.jpg",
+      "kind": "product",
+      "order": 2,
+      "sourceUrl": "karta amazon.pl B0CZXXVKS7, plik 228c4708.avif",
+      "desc": "packshot na białym tle: frytkownica miedziano-czarna i szczypce silikonowe z zestawu",
+      "width": 616,
+      "height": 679,
+      "bytes": 62980,
+      "sha256": "f9951b97ede487563ebfd2c413f8c44419bdf7f1e6894714b6468b8659051d7d"
+    },
+    {
+      "file": "produkt-03.jpg",
+      "kind": "product",
+      "order": 3,
+      "sourceUrl": "karta amazon.pl B0CZXXVKS7, plik 4e2e2dd1.avif, przycięty do części bez napisów",
+      "desc": "kuchnia z góry: mężczyzna przy frytkownicy z wysuniętym koszem z panierowanymi porcjami, miedziany uchwyt",
+      "width": 664,
+      "height": 600,
+      "bytes": 142320,
+      "sha256": "056310c5b4d87aead2ad48168b231107a7f37cdb549373847a58dac074cda7b5"
+    },
+    {
+      "file": "produkt-04.jpg",
+      "kind": "product",
+      "order": 4,
+      "sourceUrl": "karta amazon.pl B0CZXXVKS7, plik f1c67628.avif",
+      "desc": "baner po polsku „Technologia Max Crisp”, 240°C, mrożonki; urządzenie w wersji miedziano-czarnej",
+      "width": 1464,
+      "height": 600,
+      "bytes": 133579,
+      "sha256": "6c4bd5426305dfbf427094545aad0997317f6b82e2a2cc362470e198fc6cf439"
+    },
+    {
+      "file": "produkt-05.jpg",
+      "kind": "product",
+      "order": 5,
+      "sourceUrl": "karta amazon.pl B0CZXXVKS7, plik 759e8df7.avif",
+      "desc": "baner po polsku „Air Fry (smażenie gorącym powietrzem)”: frytki",
+      "width": 1464,
+      "height": 600,
+      "bytes": 265522,
+      "sha256": "3c7b2a8a3e3db3df2b7eed1e220176ecdad109e204b77810bed51baacca26b31"
+    },
+    {
+      "file": "produkt-06.jpg",
+      "kind": "product",
+      "order": 6,
+      "sourceUrl": "karta amazon.pl B0CZXXVKS7, plik 9d19a1d6.avif",
+      "desc": "baner po polsku „Roast (pieczenie potraw)”: kurczak; tekst: cały kurczak 1,6 kg lub pół łopatki jagnięcej 1,3 kg",
+      "width": 1464,
+      "height": 600,
+      "bytes": 557002,
+      "sha256": "6df20d7cec7e96c64f8bbc1752d1081145c393c54e4545c5a54d3af899814e7e"
+    },
+    {
+      "file": "produkt-07.jpg",
+      "kind": "product",
+      "order": 7,
+      "sourceUrl": "karta amazon.pl B0CZXXVKS7, plik e7f69a93.avif",
+      "desc": "baner po polsku „Bake (wypieki)”: ciasto",
+      "width": 1464,
+      "height": 600,
+      "bytes": 275843,
+      "sha256": "6fc2069e0bbbd6354ffc7e3d988565925d6a64a29d8e83c948c0faf860244a45"
+    },
+    {
+      "file": "produkt-08.jpg",
+      "kind": "product",
+      "order": 8,
+      "sourceUrl": "karta amazon.pl B0CZXXVKS7, plik cd92e717.avif",
+      "desc": "baner po polsku „Reheat (odgrzewanie)”: sajgonki",
+      "width": 1464,
+      "height": 600,
+      "bytes": 270669,
+      "sha256": "c924cd1be8c154dcfab12e43333cf27214f922965ccafe9534e57dc55808113e"
+    },
+    {
+      "file": "produkt-09.jpg",
+      "kind": "product",
+      "order": 9,
+      "sourceUrl": "karta amazon.pl B0CZXXVKS7, plik e6787d89.avif",
+      "desc": "baner po polsku „Dehydrate (suszenie)”: suszone owoce",
+      "width": 1464,
+      "height": 600,
+      "bytes": 488290,
+      "sha256": "d4fa57194fa12f90a4d19839d3deb6fb98ac02269110402c70892d7f6e65b68c"
+    },
+    {
+      "file": "logo-ninja-plotno.jpg",
+      "kind": "logo",
+      "order": 10,
+      "sourceUrl": "logo/logo-ninja-plotno.jpg",
+      "desc": "logo marki na płótnie 4:1",
+      "width": 1200,
+      "height": 300,
+      "bytes": 17982,
+      "sha256": "444e7099c96e1efb0d66fda0e680a4bff8af0e6026dddb61da070bc07f19709b",
+      "inkRatio": 0.298
+    }
+  ],
+  "dropped": 0
+}
